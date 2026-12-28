@@ -11,12 +11,15 @@
 </head>
 <body>
 <div id="map" role="application" aria-label="Hartă"></div>
-<header id="brand"></header>
+<header><span id="brand"></span><select id="lang" aria-label="Limbă"></select></header>
+<nav id="filters" aria-label="Filtre"></nav>
+<div id="crosshair" hidden aria-hidden="true">＋</div>
 <section id="sheet" hidden aria-live="polite"></section>
-<footer><div id="status" role="status">Se încarcă…</div><button id="near">📍 Cel mai apropiat</button></footer>
+<footer><div id="status" role="status">…</div><div class="bar"><button id="near"></button><button id="add"></button></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin="anonymous"></script>
 <script src="app.config.js"></script>
 <script src="geo.js"></script>
+<script src="i18n.js"></script>
 <script src="nostr.js"></script>
 <script src="app.js"></script>
 </body>

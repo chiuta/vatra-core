@@ -1,23 +1,27 @@
 /* VATRA — motorul comun al aplicațiilor. Apache-2.0 — Alexio.
  * Totul ce diferă între aplicații stă în globalThis.VATRA_APP (app.config.js). */
 'use strict';
-const C = globalThis.VATRA_APP, G = globalThis.VatraGeo;
+const C = globalThis.VATRA_APP, G = globalThis.VatraGeo, L10N = globalThis.VatraI18n;
 const $ = id => document.getElementById(id);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(C.id + ':' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(C.id + ':' + k, JSON.stringify(v)); } catch {} }
 };
-document.title = C.name + ' — ' + C.tagline;
-$('brand').textContent = C.icon + ' ' + C.name;
+let lang = store.get('lang', (navigator.language || 'ro').slice(0, 2));
+if (!L10N[lang]) lang = 'en';
+const t = (k, v = {}) => (L10N[lang][k] ?? L10N.ro[k] ?? k).replace(/\{(\w+)\}/g, (_, n) => v[n] ?? '');
+const app = k => (C.i18n?.[lang]?.[k]) ?? C[k];            // text propriu aplicației
+const reportLabel = k => app('reports')?.[k] ?? C.reports[k] ?? k;
+
 const map = L.map('map', { zoomControl: false }).setView(store.get('view', [44.4268, 26.1025]), 13);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap (ODbL)' }).addTo(map);
 const layer = L.layerGroup().addTo(map);
-const counties = {}, reports = {};
-let index = null, me = null, nostr = null, current = null;
+const counties = {}, reports = {}, active = new Set(store.get('filters', []));
+let added = [], pending = store.get('pending', []), index = null, me = null, nostr = null, current = null, picking = false;
 const say = m => { $('status').textContent = m; };
 
-async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+async function json(url, opt) { const r = await fetch(url, opt); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
 async function loadVisible() {
   if (!index) return;
   const b = map.getBounds();
@@ -29,55 +33,146 @@ async function loadVisible() {
   }));
   render();
 }
-const all = () => Object.values(counties).flat();
+function all() {
+  const known = new Set(added.map(p => p[2]));
+  return [...Object.values(counties).flat(), ...added, ...pending.filter(p => !known.has(p[2]))];
+}
+const isBad = p => (C.bad || []).includes(reports[p[2]]?.type);
+function passes(p) {
+  if (active.has('open') && (G.isOpen(p[4].opening_hours) === false || isBad(p))) return false;
+  for (const f of C.filters || []) {
+    if (!active.has(f.id)) continue;
+    const v = p[4][f.tag];
+    if (f.not !== undefined ? v === f.not : v !== f.value) return false;
+  }
+  return true;
+}
+const CLUSTER_UNTIL = 15, CELL = 70;
+function dot(p) {
+  L.circleMarker([p[0], p[1]], { radius: 7, weight: 2, color: '#fff', fillColor: isBad(p) ? '#d33' : p[4].pending ? '#888' : C.color, fillOpacity: .95 })
+    .on('click', () => show(p)).addTo(layer);
+}
 function render() {
   layer.clearLayers();
-  const b = map.getBounds(), inView = all().filter(p => b.contains([p[0], p[1]]));
-  for (const p of inView.slice(0, 600)) {
-    const bad = (C.bad || []).includes(reports[p[2]]?.type);
-    L.circleMarker([p[0], p[1]], { radius: 7, weight: 2, color: '#fff', fillColor: bad ? '#d33' : C.color, fillOpacity: .95 })
-      .on('click', () => show(p)).addTo(layer);
+  const points = all(), b = map.getBounds(), z = map.getZoom();
+  const inView = points.filter(p => b.contains([p[0], p[1]]) && passes(p));
+  if (z >= CLUSTER_UNTIL) inView.forEach(dot);
+  else {
+    const cells = new Map();
+    for (const p of inView) {
+      const q = map.project([p[0], p[1]], z), k = Math.floor(q.x / CELL) + '_' + Math.floor(q.y / CELL);
+      (cells.get(k) || cells.set(k, []).get(k)).push(p);
+    }
+    for (const g of cells.values()) {
+      if (g.length === 1) { dot(g[0]); continue; }
+      const at = [g.reduce((s, p) => s + p[0], 0) / g.length, g.reduce((s, p) => s + p[1], 0) / g.length];
+      const size = g.length < 10 ? 32 : g.length < 100 ? 40 : 48;
+      L.marker(at, { icon: L.divIcon({ className: 'cl', iconSize: [size, size], html: '<div>' + g.length + '</div>' }), title: String(g.length) })
+        .on('click', () => map.setView(at, Math.min(CLUSTER_UNTIL, z + 2))).addTo(layer);
+    }
   }
-  say(!all().length ? 'Nu există încă date pentru zona aceasta.' : inView.length > 600 ? 'Mărește harta pentru toate punctele.' : inView.length + ' puncte în zonă');
+  say(picking ? t('place') : !points.length ? t('nodata') : t('inview', { n: inView.length }));
 }
+function sheet() {
+  const s = $('sheet'); s.replaceChildren(); s.hidden = false;
+  const close = el('button', '✕', 'close'); close.onclick = closeSheet; s.append(close);
+  return s;
+}
+function closeSheet() { $('sheet').hidden = true; current = null; }
 function show(p) {
-  current = p;
-  const [lat, lon, id, name, tags] = p, s = $('sheet'); s.replaceChildren(); s.hidden = false;
-  const close = el('button', '✕', 'close'); close.onclick = () => { s.hidden = true; current = null; };
-  s.append(close, el('h2', name || C.singular));
-  if (me) s.append(el('p', G.fmtDist(G.dist(me[0], me[1], lat, lon)) + ' · ~' + G.walkMin(G.dist(me[0], me[1], lat, lon)) + ' min pe jos'));
+  const [lat, lon, id, name, tags] = p, s = sheet(); current = p;
+  s.append(el('h2', name || app('singular')));
+  if (me) { const d = G.dist(me[0], me[1], lat, lon); s.append(el('p', G.fmtDist(d) + ' · ' + t('walk', { n: G.walkMin(d) }))); }
   const open = G.isOpen(tags.opening_hours);
-  if (open !== null) s.append(el('p', open ? '🕒 Deschis acum' : '🕒 Închis acum'));
-  for (const [key, label] of Object.entries(C.fields || {})) if (tags[key]) s.append(el('p', label + ': ' + tags[key]));
+  if (open !== null) s.append(el('p', '🕒 ' + t(open ? 'opennow' : 'closednow')));
+  if (id[0] === 'x') s.append(el('p', t(tags.pending ? 'pending' : 'added')));
+  for (const [key, label] of Object.entries(app('fields') || {})) if (tags[key]) s.append(el('p', label + ': ' + tags[key]));
   const r = reports[id];
-  s.append(el('p', r ? (C.reports[r.type] || r.type) + ' · raportat ' + new Date(r.t).toLocaleTimeString('ro-RO', { hour: '2-digit', minute: '2-digit' }) : 'Niciun raport recent.'));
+  s.append(el('p', r ? reportLabel(r.type) + ' · ' + t('reported', { t: new Date(r.t).toLocaleString(lang, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) }) : t('noreport')));
   const row = el('div', '', 'row');
-  for (const [type, label] of Object.entries(C.reports)) { const btn = el('button', label); btn.onclick = () => report(p, type); row.append(btn); }
-  const go = el('a', '🧭 Du-mă acolo'); go.href = 'geo:' + lat + ',' + lon + '?q=' + lat + ',' + lon;
-  const osm = el('a', 'Corectează în OpenStreetMap'); osm.href = 'https://www.openstreetmap.org/' + ({ n: 'node', w: 'way', r: 'relation' })[id[0]] + '/' + id.slice(1);
-  s.append(row, go, osm, el('p', 'Sursa: OpenStreetMap · date din ' + new Date(index.at).toLocaleDateString('ro-RO') + ' · urgențe: 112', 'foot'));
+  for (const type of Object.keys(C.reports)) { const btn = el('button', reportLabel(type)); btn.onclick = () => report(p, type); row.append(btn); }
+  if (tags.pending) { const btn = el('button', t('confirm')); btn.onclick = () => report(p, 'confirm'); row.append(btn); }
+  const go = el('a', t('go')); go.href = 'geo:' + lat + ',' + lon + '?q=' + lat + ',' + lon;
+  s.append(row, go);
+  if (id[0] !== 'x') { const osm = el('a', t('fix')); osm.href = 'https://www.openstreetmap.org/' + ({ n: 'node', w: 'way', r: 'relation' })[id[0]] + '/' + id.slice(1); s.append(osm); }
+  s.append(el('p', t('foot', { d: index ? new Date(index.at).toLocaleDateString(lang) : '—' }), 'foot'));
 }
 function onReport(r) {
-  if (!reports[r.point] || r.t >= reports[r.point].t) reports[r.point] = r;
+  if (r.type === 'new') {
+    if (!all().some(p => p[2] === r.point)) pending.push([r.lat, r.lon, r.point, r.name, { pending: true }]);
+  } else if (r.type !== 'confirm' && (!reports[r.point] || r.t >= reports[r.point].t)) reports[r.point] = r;
   render(); if (current?.[2] === r.point) show(current);
 }
 function connect() { nostr ||= VatraNostr({ tag: C.tag, types: Object.keys(C.reports) }).connect({ onReport }); return nostr; }
-async function report(p, type) {
-  if (!store.get('consent') && !confirm('Raportul pleacă anonim prin relee publice Nostr: doar punctul și starea, fără poziția ta. Trimit?')) return;
-  store.set('consent', true);
-  await connect().publish({ k: type, i: p[2] });
-  onReport({ point: p[2], type, t: Date.now() });
+async function publish(data) {
+  const { sent } = await connect().publish(data);
+  if (!sent) await new Promise(r => setTimeout(r, 4000)); // releele pot fi încă în curs de conectare
+  if (!sent && !connect().open) throw new Error('offline');
 }
+async function report(p, type) {
+  if (!store.get('consent') && !confirm(t('consent'))) return;
+  store.set('consent', true);
+  try { await publish({ k: type, i: p[2] }); onReport({ point: p[2], type, t: Date.now() }); say(t('sent')); } catch { say(t('failed')); }
+}
+function addForm(lat, lon) {
+  const s = sheet(), input = el('input'); input.maxLength = 40; input.placeholder = t('name'); input.setAttribute('aria-label', t('name'));
+  const row = el('div', '', 'row'), ok = el('button', t('send')), no = el('button', t('cancel'));
+  no.onclick = closeSheet;
+  ok.onclick = async () => {
+    ok.disabled = true;
+    const la = +lat.toFixed(5), lo = +lon.toFixed(5), name = input.value.replace(/[<>&"'`]/g, '').trim();
+    store.set('consent', true);
+    try {
+      await publish({ k: 'new', la, lo, n: name });
+      pending.push([la, lo, VatraNostr.newId(la, lo), name, { pending: true }]); store.set('pending', pending.slice(-50));
+      closeSheet(); render(); say(t('sent'));
+    } catch { say(t('failed')); ok.disabled = false; }
+  };
+  row.append(ok, no);
+  s.append(el('h2', t('add')), el('p', lat.toFixed(5) + ', ' + lon.toFixed(5)), input, el('p', t('addinfo'), 'foot'), row);
+}
+$('add').onclick = () => {
+  if (!picking) { closeSheet(); picking = true; $('crosshair').hidden = false; if (map.getZoom() < 17) map.setZoom(17); say(t('place')); return; }
+  picking = false; $('crosshair').hidden = true; const c = map.getCenter(); render(); addForm(c.lat, c.lng);
+};
 $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos => {
   me = [pos.coords.latitude, pos.coords.longitude];
   map.setView(me, 16); await loadVisible();
-  const best = all().filter(p => !(C.bad || []).includes(reports[p[2]]?.type) && G.isOpen(p[4].opening_hours) !== false)
+  const best = all().filter(p => !isBad(p) && !p[4].pending && passes(p) && G.isOpen(p[4].opening_hours) !== false)
     .sort((a, b) => G.dist(me[0], me[1], a[0], a[1]) - G.dist(me[0], me[1], b[0], b[1]))[0];
-  if (best) show(best); else say('Nimic cunoscut în apropiere.');
-}, () => say('Fără localizare: mută harta manual.'), { enableHighAccuracy: true, timeout: 12000 });
+  if (best) show(best); else say(t('nearnone'));
+}, () => say(t('noloc')), { enableHighAccuracy: true, timeout: 12000 });
+
+function texts() {
+  document.documentElement.lang = lang;
+  document.title = C.name + ' — ' + app('tagline');
+  $('brand').textContent = C.icon + ' ' + C.name;
+  $('near').textContent = t('near'); $('add').textContent = '➕'; $('add').title = t('add'); $('add').setAttribute('aria-label', t('add'));
+  const chips = [{ id: 'open', label: t('f_open') }, ...(C.filters || []).map(f => ({ id: f.id, label: C.i18n?.[lang]?.filters?.[f.id] ?? f.label }))];
+  $('filters').replaceChildren(...chips.map(f => {
+    const b = el('button', f.label); b.setAttribute('aria-pressed', active.has(f.id));
+    b.onclick = () => { active.has(f.id) ? active.delete(f.id) : active.add(f.id); b.setAttribute('aria-pressed', active.has(f.id)); store.set('filters', [...active]); render(); };
+    return b;
+  }));
+}
+for (const [code, d] of Object.entries(L10N)) { const o = el('option', d._); o.value = code; $('lang').append(o); }
+$('lang').value = lang;
+$('lang').onchange = () => { lang = $('lang').value; store.set('lang', lang); texts(); render(); if (current) show(current); };
+async function loadReports() {
+  try {
+    const r = await json(C.data + 'reports.json', { cache: 'no-cache' });
+    for (const [id, v] of Object.entries(r.points || {})) if (!reports[id] || v.t > reports[id].t) reports[id] = v;
+    added = r.added || [];
+    const known = new Set(added.map(p => p[2]));
+    pending = pending.filter(p => !known.has(p[2])); store.set('pending', pending.slice(-50));
+    render();
+  } catch { /* încă nu s-a publicat nimic */ }
+}
 map.on('moveend', () => { const c = map.getCenter(); store.set('view', [c.lat, c.lng]); loadVisible(); });
+texts(); say(t('loading'));
 (async () => {
-  try { index = await json(C.data + 'index.json'); await loadVisible(); } catch { say('Datele nu sunt disponibile momentan.'); }
+  try { index = await json(C.data + 'index.json'); await loadVisible(); } catch { say(t('nofile')); }
+  await loadReports();
   if (store.get('consent')) connect();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

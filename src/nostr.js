@@ -1,7 +1,8 @@
 /* VATRA — rapoarte între oameni prin relee Nostr (extras din TRONUL). Apache-2.0 — Alexio.
  * Fără dependențe: BIP-340, NIP-01, NIP-13, NIP-40.
  * VatraNostr({ tag, types }) întoarce un client pentru o singură aplicație.
- * Raport = { k: tip, i: id punct OSM („n123”, „w123”, „r123”) }. */
+ * Raport = { k: tip, i: id punct: OSM („n123”, „w123”, „r123”) sau adăugat de oameni („x…”) }; „confirm” confirmă un punct adăugat.
+ * Punct nou = { k: 'new', la, lo, n (nume ≤ 40) }. */
 (() => {
 'use strict';
 const RELAYS = ['wss://relay.damus.io', 'wss://nos.lol', 'wss://relay.primal.net'];
@@ -57,6 +58,11 @@ async function schnorrVerify(sigHex, msg, pubHex) {
 const eventId = async ev => hex(await sha(new TextEncoder().encode(JSON.stringify([0, ev.pubkey, ev.created_at, ev.kind, ev.tags, ev.content]))));
 function leadingZeros(h) { let n = 0; for (const c of h) { const v = parseInt(c, 16); if (v) return n + Math.clz32(v) - 28; n += 4; } return n; }
 
+/* id derivat din poziție, ca două telefoane să vorbească despre același loc */
+const newId = (la, lo) => 'x' + Math.round(la * 1e4) + '_' + Math.round(lo * 1e4);
+/* SEE + Elveția (Europa continentală și insulele atlantice) */
+const inArea = (la, lo) => (la >= 34.5 && la <= 71.5 && lo >= -25 && lo <= 34.7) || (la >= 27.4 && la <= 40 && lo >= -31.5 && lo <= -13);
+
 function VatraNostr({ tag: TAG, types: TYPES, relays: DEFAULT = RELAYS }) {
 /* cheie nouă pentru fiecare raport: rapoartele aceluiași telefon nu pot fi legate între ele */
 async function makeEvent(data, now = Math.floor(Date.now() / 1000)) {
@@ -76,9 +82,17 @@ async function readEvent(ev, now = Math.floor(Date.now() / 1000)) {
     if (ev.created_at > now + 120 || ev.created_at < now - TTL || ev.content.length > 240) return null;
     if (leadingZeros(ev.id) < POW || await eventId(ev) !== ev.id) return null;
     const d = JSON.parse(ev.content);
-    if (!TYPES.includes(d.k)) return null;
-    if (!/^(n|w|r)\d{1,12}$/.test(d.i)) return null;
-    const out = { id: ev.id, t: ev.created_at * 1000, type: d.k, point: d.i };
+    let out;
+    if (d.k === 'new') {
+      const la = Number(d.la), lo = Number(d.lo);
+      if (!Number.isFinite(la) || !Number.isFinite(lo) || !inArea(la, lo)) return null;
+      const name = String(d.n || '').replace(/[<>&"'`]/g, '').trim().slice(0, 40);
+      out = { id: ev.id, t: ev.created_at * 1000, type: 'new', point: newId(la, lo), lat: +la.toFixed(5), lon: +lo.toFixed(5), name };
+    } else {
+      if (d.k !== 'confirm' && !TYPES.includes(d.k)) return null;
+      if (!/^(n|w|r)\d{1,12}$|^x-?\d{1,7}_-?\d{1,7}$/.test(d.i)) return null;
+      out = { id: ev.id, t: ev.created_at * 1000, type: d.k, point: d.i };
+    }
     if (!await schnorrVerify(ev.sig, unhex(ev.id), ev.pubkey)) return null;
     return out;
   } catch { return null; }
@@ -119,8 +133,9 @@ function connect({ relays = DEFAULT, onReport, onStatus = () => {} }) {
     close() { stopped = true; for (const ws of socks.values()) ws.close(); }
   };
 }
-return { KIND, TAG, POW, TTL, TYPES, makeEvent, readEvent, connect };
+return { KIND, TAG, POW, TTL, TYPES, newId, makeEvent, readEvent, connect };
 }
+VatraNostr.RELAYS = RELAYS; VatraNostr.newId = newId;
 VatraNostr.crypto = { schnorrSign, schnorrVerify };
 globalThis.VatraNostr = VatraNostr;
 })();

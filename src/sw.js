@@ -7,7 +7,7 @@
 importScripts('app.config.js');
 const PREFIX = self.VATRA_APP.id + '-';
 const CACHE = PREFIX + self.VATRA_APP.version;
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app.config.js', './app.js', './app.css', './geo.js', './nostr.js',
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app.config.js', './app.js', './app.css', './geo.js', './i18n.js', './nostr.js',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css', 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'];
 
 self.addEventListener('install', e => {
@@ -23,6 +23,13 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.pathname.includes('/api/') || url.pathname === '/health' || url.pathname.endsWith('/version.json')) return; // doar rețea
   const own = url.origin === self.location.origin;
+  if (url.pathname.endsWith('/reports.json')) { // raportările: rețea întâi, cache doar fără rețea
+    e.respondWith(fetch(req).then(r => {
+      if (r.ok) { const c = r.clone(); caches.open(CACHE).then(ca => ca.put(req, c)); }
+      return r;
+    }).catch(() => caches.match(req)));
+    return;
+  }
   const isApp = own && (req.mode === 'navigate' || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/'));
   if (isApp) {
     e.respondWith(fetch(req).then(r => {
