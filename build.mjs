@@ -1,0 +1,14 @@
+// Asamblează o aplicație: node build.mjs <director-aplicație> <ieșire>
+import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+const [app, out] = process.argv.slice(2);
+if (!app || !out) { console.error('Utilizare: node build.mjs <aplicație> <ieșire>'); process.exit(1); }
+const c = JSON.parse(readFileSync(`${app}/app.json`, 'utf8'));
+for (const k of ['id', 'name', 'tagline', 'singular', 'icon', 'color', 'data', 'tag', 'version', 'reports']) if (!c[k]) throw new Error('lipsește din app.json: ' + k);
+mkdirSync(out, { recursive: true });
+cpSync(fileURLToPath(new URL('./src', import.meta.url)), out, { recursive: true });
+writeFileSync(`${out}/app.config.js`, `globalThis.VATRA_APP = ${JSON.stringify(c, null, 2)};\n`);
+writeFileSync(`${out}/app.css`, readFileSync(`${out}/app.css`, 'utf8') + `:root{--c:${c.color}}\n`);
+writeFileSync(`${out}/icon.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="${c.color}"/><text x="50" y="68" font-size="52" text-anchor="middle">${c.icon}</text></svg>\n`);
+writeFileSync(`${out}/manifest.webmanifest`, JSON.stringify({ name: `${c.name} — ${c.tagline}`, short_name: c.name, lang: 'ro', start_url: './', scope: './', display: 'standalone', background_color: '#ffffff', theme_color: c.color, icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml' }] }, null, 2));
+console.log(`${c.name} → ${out}`);
