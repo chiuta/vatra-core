@@ -43,7 +43,8 @@ function passes(p) {
   for (const f of C.filters || []) {
     if (!active.has(f.id)) continue;
     const v = p[4][f.tag];
-    if (f.not !== undefined ? v === f.not : v !== f.value) return false;
+    if (f.has) { if (!v || v === 'no') return false; }
+    else if (f.not !== undefined ? v === f.not : v !== f.value) return false;
   }
   return true;
 }
@@ -82,6 +83,7 @@ function closeSheet() { $('sheet').hidden = true; current = null; }
 function show(p) {
   const [lat, lon, id, name, tags] = p, s = sheet(); current = p;
   s.append(el('h2', name || app('singular')));
+  if (C.notice) s.append(el('p', app('notice'), 'notice'));
   if (me) { const d = G.dist(me[0], me[1], lat, lon); s.append(el('p', G.fmtDist(d) + ' · ' + t('walk', { n: G.walkMin(d) }))); }
   const open = G.isOpen(tags.opening_hours);
   if (open !== null) s.append(el('p', '🕒 ' + t(open ? 'opennow' : 'closednow')));
