@@ -96,6 +96,13 @@ function show(p) {
   if (open !== null) s.append(el('p', '🕒 ' + t(open ? 'opennow' : 'closednow')));
   if (id[0] === 'x') s.append(el('p', t(tags.pending ? 'pending' : 'added')));
   for (const [key, label] of Object.entries(app('fields') || {})) if (tags[key]) s.append(el('p', label + ': ' + (app('values')?.[tags[key]] ?? tags[key])));
+  if (C.compare && /^https:\/\/upload\.wikimedia\.org\//.test(tags.img || '')) {
+    const img = el('img', '', 'photo'); img.src = tags.img; img.alt = name; img.loading = 'lazy';
+    const credit = el('a', [tags.author, tags.license, 'Wikimedia Commons'].filter(Boolean).join(' · ')); credit.href = tags.page; credit.rel = 'noopener'; credit.target = '_blank';
+    const btn = el('button', t('c_compare'));
+    btn.onclick = () => { btn.replaceWith(VatraCompare.panel(tags.img, t)); };
+    s.append(img, credit, el('div', '', 'row'), btn);
+  }
   const r = reports[id];
   s.append(el('p', r ? reportLabel(r.type) + ' · ' + t('reported', { t: new Date(r.t).toLocaleString(lang, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) }) : t('noreport')));
   const row = el('div', '', 'row');
@@ -169,6 +176,7 @@ function addForm(lat, lon) {
   s.append(el('h2', t('add')), el('p', lat.toFixed(5) + ', ' + lon.toFixed(5)), input, el('p', t('addinfo'), 'foot'), row);
 }
 $('add').onclick = () => {
+  if (C.compare) { const s = sheet(); s.append(el('h2', t('c_mine')), el('p', t('c_info'), 'foot'), VatraCompare.panel(null, t)); return; }
   if (!picking) { closeSheet(); picking = true; $('crosshair').hidden = false; if (map.getZoom() < 17) map.setZoom(17); say(t('place')); return; }
   picking = false; $('crosshair').hidden = true; const c = map.getCenter(); render(); (C.mail ? mailForm : addForm)(c.lat, c.lng);
 };
@@ -187,9 +195,9 @@ function texts() {
   document.documentElement.lang = lang;
   document.title = C.name + ' — ' + app('tagline');
   $('brand').textContent = C.icon + ' ' + C.name; $('brand').href = '../';
-  $('near').textContent = t('near'); const addLabel = C.mail ? app('mail').title : t('add');
-  $('add').textContent = C.mail ? '✉️' : '➕'; $('add').title = addLabel; $('add').setAttribute('aria-label', addLabel);
-  const chips = [{ id: 'open', label: t('f_open') }, ...(C.filters || []).map(f => ({ id: f.id, label: C.i18n?.[lang]?.filters?.[f.id] ?? f.label }))];
+  $('near').textContent = t('near'); const addLabel = C.mail ? app('mail').title : C.compare ? t('c_mine') : t('add');
+  $('add').textContent = C.mail ? '✉️' : C.compare ? '🖼️' : '➕'; $('add').title = addLabel; $('add').setAttribute('aria-label', addLabel);
+  const chips = [...(C.compare ? [] : [{ id: 'open', label: t('f_open') }]), ...(C.filters || []).map(f => ({ id: f.id, label: C.i18n?.[lang]?.filters?.[f.id] ?? f.label }))];
   $('filters').replaceChildren(...chips.map(f => {
     const b = el('button', f.label); b.setAttribute('aria-pressed', active.has(f.id));
     b.onclick = () => { active.has(f.id) ? active.delete(f.id) : active.add(f.id); b.setAttribute('aria-pressed', active.has(f.id)); store.set('filters', [...active]); render(); };

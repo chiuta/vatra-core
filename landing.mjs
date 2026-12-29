@@ -49,7 +49,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '
 const page = Object.fromEntries(Object.entries(T).map(([l, t]) => {
   const own = c.landing?.[l] ?? c.landing?.ro ?? {}, tr = l === 'ro' ? c : { ...c, ...c.i18n?.[l] };
   return [l, { ...t, tagline: tr.tagline, headline: own.headline ?? tr.tagline, lead: own.lead ?? '', notice: tr.notice ?? '', reports: Object.values(tr.reports),
-    cards: [...(own.cards ?? []), ...(c.mail ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...t.faq] }];
+    cards: [...(own.cards ?? []), ...(c.mail || c.compare ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...t.faq] }];
 }));
 // randare identică pe server (pentru română, fără JavaScript) și în browser (la schimbarea limbii)
 const render = (p, e) => ({
@@ -138,7 +138,7 @@ footer{border-top:1px solid #e1e5ea;margin-top:56px;padding:24px 0 44px;color:#6
 <h2>${k('jump')}</h2><div class="pills">${CITIES.map(([n, a, o]) => `<a href="app/?lat=${a}&amp;lon=${o}&amp;z=14">${n}</a>`).join('')}</div>
 <h2>${k('q')}</h2><div ${at('faq')}</div>
 <h2>${k('family')}</h2><div class="pills">${FAMILY.filter(f => f[0] !== c.id).map(([, i, n, u]) => `<a href="${u}">${i} ${n}</a>`).join('')}</div>
-<footer>© OpenStreetMap contributors (ODbL) · Apache-2.0 — Alexio · <a href="https://github.com/chiuta/${esc(c.name.normalize('NFD').replace(/\p{M}/gu, ''))}">${k('code')}</a></footer>
+<footer>© OpenStreetMap contributors (ODbL) · Apache-2.0 — Alexio · <a href="https://github.com/chiuta/${esc(c.repo ?? c.name.normalize('NFD').replace(/\p{M}/gu, ''))}">${k('code')}</a></footer>
 </div>
 <script>
 'use strict';

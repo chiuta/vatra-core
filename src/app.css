@@ -24,3 +24,8 @@ footer{position:fixed;left:10px;right:10px;bottom:calc(20px + env(safe-area-inse
 input,select,textarea{width:100%;margin-top:8px;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid #bbb;font:inherit}
 [hidden]{display:none!important}
 .notice{background:#fde7e7;border-left:5px solid #c62828;padding:8px 12px;font-weight:700}
+.photo{width:100%;border-radius:12px;display:block}
+.pick{display:block;margin-top:10px;font-weight:600}.pick input{display:block;margin-top:4px;max-width:100%}
+.frame{position:relative;margin-top:10px;border-radius:12px;overflow:hidden}
+.frame img{display:block;width:100%}.frame .then{position:absolute;inset:0;height:100%;object-fit:cover}
+.cmp input[type=range]{width:100%}
