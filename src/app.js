@@ -95,7 +95,7 @@ function show(p) {
   const open = G.isOpen(tags.opening_hours);
   if (open !== null) s.append(el('p', '🕒 ' + t(open ? 'opennow' : 'closednow')));
   if (id[0] === 'x') s.append(el('p', t(tags.pending ? 'pending' : 'added')));
-  for (const [key, label] of Object.entries(app('fields') || {})) if (tags[key]) s.append(el('p', label + ': ' + tags[key]));
+  for (const [key, label] of Object.entries(app('fields') || {})) if (tags[key]) s.append(el('p', label + ': ' + (app('values')?.[tags[key]] ?? tags[key])));
   const r = reports[id];
   s.append(el('p', r ? reportLabel(r.type) + ' · ' + t('reported', { t: new Date(r.t).toLocaleString(lang, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) }) : t('noreport')));
   const row = el('div', '', 'row');
