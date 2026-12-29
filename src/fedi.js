@@ -38,44 +38,133 @@
   const t = (lang, k) => (STR[lang] ?? STR.en)[k];
   const hashtag = name => name.normalize('NFD').replace(/\p{M}/gu, '').split(/\s+/).map(w => w[0] + w.slice(1).toLowerCase()).join('');
   const el = (tag, text) => { const e = document.createElement(tag); if (text) e.textContent = text; return e; };
-  // fereastră mică: alegi serverul tău, se deschide editorul lui cu textul pregătit
+  const MORE_KEYS = ['platform', 'posts', 'videos', 'talks', 'copied', 'from'];
+  const MORE = {
+    ro: 'Platforma|Postări|Videoclipuri|Discuții|Text copiat. Lipește-l în postarea nouă.|Din fedivers', en: 'Platform|Posts|Videos|Discussions|Text copied. Paste it into a new post.|From the fediverse',
+    fr: 'Plateforme|Messages|Vidéos|Discussions|Texte copié. Collez-le dans un nouveau message.|Depuis le fédivers', it: 'Piattaforma|Post|Video|Discussioni|Testo copiato. Incollalo in un nuovo post.|Dal fediverso',
+    es: 'Plataforma|Publicaciones|Vídeos|Debates|Texto copiado. Pégalo en una publicación nueva.|Desde el fediverso', pt: 'Plataforma|Publicações|Vídeos|Discussões|Texto copiado. Cole-o numa nova publicação.|Do fediverso',
+    de: 'Plattform|Beiträge|Videos|Diskussionen|Text kopiert. Füge ihn in einen neuen Beitrag ein.|Aus dem Fediverse', hu: 'Platform|Bejegyzések|Videók|Beszélgetések|Szöveg másolva. Illeszd be egy új bejegyzésbe.|A fediverzumból',
+    uk: 'Платформа|Дописи|Відео|Обговорення|Текст скопійовано. Вставте його в новий допис.|З федіверсу', ru: 'Платформа|Посты|Видео|Обсуждения|Текст скопирован. Вставьте его в новый пост.|Из федивёрса',
+    bg: 'Платформа|Публикации|Видеа|Дискусии|Текстът е копиран. Постави го в нова публикация.|От федивселената', sr: 'Платформа|Објаве|Видео|Разговори|Текст је копиран. Налепи га у нову објаву.|Из федиверзума',
+    mk: 'Платформа|Објави|Видеа|Дискусии|Текстот е копиран. Залепи го во нова објава.|Од федиверзумот', pl: 'Platforma|Posty|Filmy|Dyskusje|Tekst skopiowany. Wklej go w nowym poście.|Z fediwersum',
+    cs: 'Platforma|Příspěvky|Videa|Diskuse|Text zkopírován. Vložte ho do nového příspěvku.|Z fediverza', sk: 'Platforma|Príspevky|Videá|Diskusie|Text skopírovaný. Vložte ho do nového príspevku.|Z fediverza',
+    hr: 'Platforma|Objave|Videozapisi|Rasprave|Tekst je kopiran. Zalijepi ga u novu objavu.|Iz fediverzuma', sq: 'Platforma|Postime|Video|Diskutime|Teksti u kopjua. Ngjite në një postim të ri.|Nga fediversi',
+    el: 'Πλατφόρμα|Αναρτήσεις|Βίντεο|Συζητήσεις|Το κείμενο αντιγράφηκε. Επικολλήστε το σε νέα ανάρτηση.|Από το fediverse', hy: 'Հարթակ|Գրառումներ|Տեսանյութեր|Քննարկումներ|Տեքստը պատճենվեց։ Տեղադրեք նոր գրառման մեջ։|Ֆեդիվերսից',
+    tr: 'Platform|Gönderiler|Videolar|Tartışmalar|Metin kopyalandı. Yeni bir gönderiye yapıştırın.|Fediverse’ten', crh: 'Platforma|Yazılar|Videolar|Muzakereler|Metin kopiyalandı. Yañı yazığa yapıştırıñız.|Fediversedan',
+    rmy: 'Platforma|Vorbe|Videoa|Diskusie|Teksto kopirime. Čhu les ande nevi vorba.|Andar o fediverso', rue: 'Платформа|Приспевкы|Відеа|Дебаты|Текст скопірованый. Вложте го до нового приспевку.|З федіверсу',
+    yi: 'פּלאַטפֿאָרמע|פּאָסטן|ווידעאָס|שמועסן|דער טעקסט איז קאָפּירט. קלעפּט אים אַרײַן אין אַ נײַעם פּאָסט.|פֿון פֿעדיווערס', eo: 'Platformo|Afiŝoj|Videoj|Diskutoj|Teksto kopiita. Algluu ĝin en novan afiŝon.|El la fediverso',
+    la: 'Suggestum|Nuntii|Pelliculae|Disputationes|Textus descriptus est. In novum nuntium insere.|Ex fediverso', ja: 'プラットフォーム|投稿|動画|ディスカッション|テキストをコピーしました。新しい投稿に貼り付けてください。|フェディバースから',
+    ko: '플랫폼|게시물|동영상|토론|텍스트를 복사했습니다. 새 게시물에 붙여 넣으세요.|페디버스에서', zh: '平台|帖子|视频|讨论|文本已复制，请粘贴到新帖子中。|来自联邦宇宙'
+  };
+  for (const [l, s] of Object.entries(MORE)) s.split('|').forEach((v, i) => { STR[l][MORE_KEYS[i]] = v; });
+  // cum primește fiecare platformă un text de distribuit (e = codificare URL, u = legătura, h = titlul)
+  const e = encodeURIComponent;
+  const PLATFORMS = {
+    'Mastodon': (x) => `share?text=${e(x.text)}`,
+    'Pleroma / Akkoma': x => `share?message=${e(x.text)}`,
+    'Misskey / Sharkey': x => `share?text=${e(x.text)}`,
+    'Friendica': x => `compose?title=${e(x.title)}&body=${e(x.text)}`,
+    'Hubzilla': x => `rpost?title=${e(x.title)}&body=${e(x.text)}`,
+    'Diaspora': x => `bookmarklet?url=${e(x.url)}&title=${e(x.title)}&notes=${e(x.text)}`,
+    'Lemmy': x => `create_post?url=${e(x.url)}&title=${e(x.title)}`,
+    'Mbin': x => `new/link?url=${e(x.url)}`,
+    'Pixelfed': null // nu are adresă de distribuire: copiem textul și deschidem serverul
+  };
+  function shareUrl(platform, host, text) {
+    const make = PLATFORMS[platform];
+    return `https://${host}/` + (make ? make({ text, title: text.split('\n')[0], url: text.match(/https:\/\/\S+/)?.[0] ?? '' }) : '');
+  }
+  // ce căutăm în fedivers pentru fiecare aplicație: [etichetă Mastodon, expresie pentru videoclipuri și discuții]
+  const TOPICS = {
+    vatra: ['openstreetmap', 'openstreetmap'], banca: ['parkbench', 'park bench'], bancomatul: ['cashless', 'cash machine'], bustul: ['streetart', 'street art'], catelul: ['dogsofmastodon', 'dog park'],
+    cetatea: ['castle', 'castle'], cismeaua: ['drinkingwater', 'drinking water'], defibrilatorul: ['cpr', 'defibrillator'], farmacia: ['pharmacy', 'pharmacy'], ghiseul: ['egovernment', 'public services'],
+    ierisiazi: ['oldphotos', 'old photos'], leaganul: ['playground', 'playground'], peronul: ['trains', 'railway station'], piata: ['farmersmarket', 'farmers market'], plamanul: ['trees', 'urban trees'],
+    pompa: ['fuelprices', 'gas station'], popasul: ['camping', 'camping'], posta: ['postbox', 'post office'], primarul: ['urbanism', 'city council'], priza: ['electricvehicles', 'ev charging'],
+    raftul: ['libraries', 'public library'], rampa: ['accessibility', 'wheelchair'], saua: ['cycling', 'bike parking'], scutul: ['emergencypreparedness', 'emergency preparedness'], semnul: ['accessibility', 'accessibility'],
+    spitalul: ['publichealth', 'hospital'], statia: ['publictransport', 'public transport'], tomberonul: ['recycling', 'recycling'], trecerea: ['walkability', 'pedestrian'], troita: ['woodenchurch', 'wooden church'],
+    wifi: ['freewifi', 'public wifi'], zidul: ['heritage', 'heritage'], liber: ['parking', 'parking'], tronul: ['publictoilets', 'public toilet']
+  };
+  const date = (d, lang) => new Date(d).toLocaleDateString(lang);
+  const plain = html => new DOMParser().parseFromString(String(html).replace(/<\/p>|<br\s*\/?>/g, ' '), 'text/html').body.textContent.trim();
+  const json = async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.json(); };
+  const item = (url, head, body, foot) => {
+    const a = el('a'); a.className = 'post'; a.href = url; a.target = '_blank'; a.rel = 'noopener nofollow';
+    a.append(el('b', head), el('span', body.slice(0, 240)), el('small', foot));
+    return a;
+  };
+  const has = (title, q) => q.split(' ').every(w => title.toLowerCase().includes(w));
+  // numai la apăsare; doar text, fără conținut marcat sensibil, fără roboți
+  const SOURCES = {
+    async posts(tag, topic, lang) {
+      const get = h => json(`https://mastodon.social/api/v1/timelines/tag/${e(h)}?limit=20`).catch(() => []);
+      const [own, more] = await Promise.all([get(tag), get(topic[0])]);
+      return [...new Map([...own, ...more].map(p => [p.url, p])).values()].filter(p => !p.sensitive && !p.spoiler_text && p.visibility === 'public' && !p.account.bot).slice(0, 6)
+        .map(p => item(p.url, '@' + p.account.acct, plain(p.content), date(p.created_at, lang)));
+    },
+    async videos(tag, topic, lang) {
+      const r = await json(`https://sepiasearch.org/api/v1/search/videos?search=${e(topic[1])}&nsfw=false&count=25`);
+      return r.data.filter(v => !v.nsfw && has(v.name, topic[1])).slice(0, 6).map(v => item(v.url, '▶ ' + v.name, v.channel.displayName + ' · ' + v.account.host, date(v.publishedAt, lang)));
+    },
+    async talks(tag, topic, lang) {
+      const r = await json(`https://lemmy.world/api/v3/search?q=${e(topic[1])}&type_=Posts&sort=TopYear&limit=30`);
+      return r.posts.filter(p => !p.post.nsfw && !p.community.nsfw && !p.post.removed && !p.post.deleted && has(p.post.name, topic[1])).slice(0, 6)
+        .map(p => item(p.post.ap_id, p.post.name, p.community.title, `💬 ${p.counts.comments} · ${date(p.post.published, lang)}`));
+    }
+  };
+  function style() {
+    if (document.getElementById('fedi-css')) return;
+    const s = el('style', '.fedi-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}.fedi-tabs button{padding:8px 14px;border-radius:99px;border:1px solid #9d8fdc;background:#fff;color:#3b2596;font:700 .9em system-ui;cursor:pointer}.fedi-tabs button[aria-pressed=true]{background:#563acc;color:#fff}.fedi-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;text-align:left}.fedi-list .post{display:flex;flex-direction:column;gap:5px;background:#f4f2fb;color:#16131f;border-radius:14px;padding:14px;text-decoration:none;font-size:.9em;overflow-wrap:anywhere}.fedi-list small{color:#5c576e}');
+    s.id = 'fedi-css'; document.head.append(s);
+  }
+  const keyOf = tag => tag === 'VatraRO' ? 'vatra' : tag.replace(/^Vatra/, '').toLowerCase();
+  function panel(box, tag, lang) {
+    style();
+    const tabs = el('div'), list = el('div'), topic = TOPICS[keyOf(tag)] ?? TOPICS.vatra;
+    tabs.className = 'fedi-tabs'; list.className = 'fedi-list'; list.setAttribute('aria-live', 'polite');
+    for (const kind of Object.keys(SOURCES)) {
+      const b = el('button', t(lang, kind)); b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+      b.onclick = async () => {
+        for (const x of tabs.children) x.setAttribute('aria-pressed', x === b);
+        list.textContent = '…'; list.dataset.kind = kind;
+        let found = [];
+        try { found = await SOURCES[kind](tag, topic, lang); } catch { /* serverul nu răspunde */ }
+        if (list.dataset.kind !== kind) return;
+        list.replaceChildren(...found);
+        if (!found.length) list.textContent = t(lang, 'none');
+      };
+      tabs.append(b);
+    }
+    box.replaceChildren(tabs, list);
+  }
+  // fereastră: alegi platforma și serverul tău, plus ce se postează în fedivers despre subiect
   function share(text, lang) {
-    const d = el('dialog'), form = el('form'), label = el('label', t(lang, 'server')), input = el('input'), ok = el('button', '🌐 ' + t(lang, 'share')), no = el('button', t(lang, 'cancel'));
-    d.style.cssText = 'border:0;border-radius:18px;padding:20px;width:min(360px,92vw);box-shadow:0 20px 60px #0006';
-    input.style.cssText = 'display:block;width:100%;box-sizing:border-box;margin:8px 0 14px;padding:12px;border:1px solid #bbb;border-radius:10px;font:inherit';
+    const d = el('dialog'), form = el('form'), pick = el('select'), input = el('input'), ok = el('button', '🌐 ' + t(lang, 'share')), no = el('button', t(lang, 'cancel')), note = el('p'), more = el('div');
+    const l1 = el('label', t(lang, 'platform')), l2 = el('label', t(lang, 'server'));
+    const field = 'display:block;width:100%;box-sizing:border-box;margin:6px 0 12px;padding:11px;border:1px solid #bbb;border-radius:10px;font:inherit;background:#fff';
+    d.style.cssText = 'border:0;border-radius:18px;padding:20px;width:min(520px,94vw);max-height:88vh;box-shadow:0 20px 60px #0006;color:#16131f';
+    pick.style.cssText = input.style.cssText = field;
     ok.style.cssText = 'padding:12px 16px;border:0;border-radius:12px;background:#563acc;color:#fff;font:700 1em system-ui;margin-right:8px';
     no.style.cssText = 'padding:12px 14px;border:1px solid #bbb;border-radius:12px;background:#fff;font:inherit'; no.type = 'button';
-    try { input.value = localStorage.getItem('fedi:server') || ''; } catch {}
+    for (const name of Object.keys(PLATFORMS)) pick.append(el('option', name));
+    try { input.value = localStorage.getItem('fedi:server') || ''; pick.value = localStorage.getItem('fedi:platform') || 'Mastodon'; } catch {}
+    if (!pick.value) pick.value = 'Mastodon';
     input.placeholder = 'mastodon.social'; input.autocapitalize = 'off'; input.spellcheck = false;
-    label.append(input); form.append(label, ok, no); d.append(form);
+    l1.append(pick); l2.append(input); form.append(l1, l2, ok, no, note);
+    d.append(form, el('h3', t(lang, 'from')), more);
     no.onclick = () => d.close(); d.onclose = () => d.remove();
-    form.onsubmit = e => {
-      e.preventDefault();
+    form.onsubmit = ev => {
+      ev.preventDefault();
       const host = (input.value.trim() || 'mastodon.social').toLowerCase().replace(/^https?:\/\//, '').replace(/^.*@/, '').replace(/\/.*$/, '');
       if (!/^([a-z0-9-]+\.)+[a-z]{2,}$/.test(host)) { input.focus(); return; }
-      try { localStorage.setItem('fedi:server', host); } catch {}
-      window.open(`https://${host}/share?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-      d.close();
+      try { localStorage.setItem('fedi:server', host); localStorage.setItem('fedi:platform', pick.value); } catch {}
+      if (!PLATFORMS[pick.value]) { navigator.clipboard?.writeText(text).then(() => { note.textContent = t(lang, 'copied'); }, () => { note.textContent = text; }); }
+      window.open(shareUrl(pick.value, host, text), '_blank', 'noopener');
+      if (PLATFORMS[pick.value]) d.close();
     };
+    panel(more, text.match(/#(Vatra\w+)/)?.[1] ?? 'VatraRO', lang);
     document.body.append(d); d.showModal(); input.focus();
-  }
-  // postările publice cu eticheta: doar text, fără cele marcate sensibile; se cer numai la apăsare
-  async function posts(tag, box, lang) {
-    box.textContent = '…';
-    try {
-      const r = await fetch(`https://mastodon.social/api/v1/timelines/tag/${encodeURIComponent(tag)}?limit=12`);
-      if (!r.ok) throw new Error(r.status);
-      const list = (await r.json()).filter(p => !p.sensitive && !p.spoiler_text && p.visibility === 'public' && !p.account.bot).slice(0, 6);
-      box.replaceChildren(...list.map(p => {
-        const a = el('a'); a.className = 'post'; a.href = p.url; a.target = '_blank'; a.rel = 'noopener nofollow';
-        const text = new DOMParser().parseFromString(p.content.replace(/<\/p>|<br\s*\/?>/g, ' '), 'text/html').body.textContent.trim();
-        a.append(el('b', '@' + p.account.acct), el('span', text.slice(0, 280)), el('small', new Date(p.created_at).toLocaleDateString(lang)));
-        return a;
-      }));
-      if (!list.length) box.textContent = t(lang, 'none');
-    } catch { box.textContent = t(lang, 'none'); }
   }
   // etichetă proprie, ca să nu se amestece cu alte postări („banca”, „pompa”…)
   const tagFor = name => name === 'VATRA' ? 'VatraRO' : 'Vatra' + hashtag(name);
-  globalThis.VatraFedi = { STR, t, tagFor, share, posts };
+  globalThis.VatraFedi = { STR, t, tagFor, share, panel, shareUrl };
 })();

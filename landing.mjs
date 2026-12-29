@@ -148,8 +148,7 @@ h2{font-size:clamp(1.8em,4vw,2.8em);line-height:1.1;letter-spacing:-.025em;margi
 .fedi .tag{display:inline-block;font:900 1.5em system-ui;background:#ffffff1f;padding:8px 22px;border-radius:99px;margin-bottom:22px}
 .fedi .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .fedi .btn.fed{background:#fff;color:#3b2596}.fedi .btn.line{background:transparent;color:#fff;border-color:#ffffff66}
-#posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:24px;text-align:left}
-.post{display:flex;flex-direction:column;gap:6px;background:#fff;color:var(--ink);border-radius:16px;padding:16px;text-decoration:none;font-size:.92em;overflow-wrap:anywhere}.post small{color:var(--mut)}
+#posts{margin-top:6px}
 details{margin:10px auto;max-width:760px}summary{font-weight:800;cursor:pointer}details p{margin-top:10px}
 .end{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 45%,#000),var(--c));color:#fff;text-align:center}
 .end .btn{background:#fff;color:var(--ink)}
@@ -181,8 +180,8 @@ ${layers ? `<section class="alt"><div class="wrap"><h2>${k('family')}</h2><div c
 <section${layers ? '' : ' class="alt"'}><div class="wrap"><h2>${F('all')}</h2><div class="cards" ${at('cards')}</div></div></section>
 <section id="how"><div class="wrap"><h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol><p style="text-align:center;color:var(--mut)">${k('install')}</p></div></section>
 <section class="fedi" id="fedi"><div class="wrap"><h2>${F('title')}</h2><p>${F('text')}</p><div class="tag">#${tag}</div>
-<div class="row"><button class="btn fed" data-share>🌐 ${F('share')}</button><button class="btn line" id="show">${F('show')}</button><a class="btn line" href="https://mastodon.social/tags/${tag}" target="_blank" rel="noopener">${F('tag')}</a></div>
-<div id="posts" aria-live="polite"></div>
+<div class="row"><button class="btn fed" data-share>🌐 ${F('share')}</button><a class="btn line" href="https://mastodon.social/tags/${tag}" target="_blank" rel="noopener">${F('tag')}</a></div>
+<h3 style="margin:34px 0 0">${F('from')}</h3><div id="posts"></div>
 <p style="margin-top:26px;font-size:.95em"><a href="https://fediverse.ro/" style="color:#fff">fediverse.ro</a> · <a href="https://peertube.ro/" style="color:#fff">peertube.ro</a></p></div></section>
 <section id="faq"><div class="wrap"><h2>${k('q')}</h2><div ${at('faq')}</div></div></section>
 <section class="end"><div class="wrap"><h2>${F('cta')}</h2><a class="btn" href="app/?near=1">📍 ${k('near')}</a></div></section>
@@ -217,6 +216,7 @@ function set(l) {
   for (const e of document.querySelectorAll('[data-f]')) e.textContent = p.f[e.dataset.f];
   for (const e of document.querySelectorAll('[data-h]')) e.innerHTML = h[e.dataset.h];
   $('lang').value = lang;
+  if ($('posts').childElementCount) VatraFedi.panel($('posts'), ${JSON.stringify(tag)}, lang);
   reveal(); stats();
 }
 const seen = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } })) : null;
@@ -226,7 +226,7 @@ let saved = null; try { saved = JSON.parse(localStorage.getItem(ID + ':lang')); 
 $('lang').onchange = e => { try { localStorage.setItem(ID + ':lang', JSON.stringify(e.target.value)); } catch {} set(e.target.value); };
 set(saved || (navigator.language || 'ro').split('-')[0]);
 for (const b of document.querySelectorAll('[data-share]')) b.onclick = () => VatraFedi.share(NAME + ' — ' + P[lang].tagline + '\\n${site}\\n#${tag}${tag === 'VatraRO' ? '' : ' #VatraRO'}', lang);
-$('show').onclick = () => VatraFedi.posts(${JSON.stringify(tag)}, $('posts'), lang);
+VatraFedi.panel($('posts'), ${JSON.stringify(tag)}, lang);
 // harta vie pornește doar la cerere, ca pagina să rămână ușoară
 $('live').onclick = () => { const f = document.createElement('iframe'); f.src = 'app/'; f.title = NAME; f.allow = 'geolocation'; $('live').replaceWith(f); };
 if (DATA) fetch(DATA + 'index.json').then(r => r.ok ? r.json() : null).then(i => { index = i; stats(); }).catch(() => {});
