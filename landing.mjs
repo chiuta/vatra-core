@@ -1,6 +1,6 @@
 // Pagina de prezentare: node landing.mjs <director-aplicație> <ieșire>   (scrie <ieșire>/index.html)
 // Textele comune sunt aici; cele proprii stau în app.json → landing.{ro,en,hu,de,fr}. Apache-2.0 — Alexio.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { LANGS, extra, mergeApp } from './langs.mjs';
 const [dir, out] = process.argv.slice(2);
@@ -80,6 +80,14 @@ writeFileSync(`${out}/index.html`, `<!DOCTYPE html>
 <meta property="og:description" content="${esc(ro.lead || ro.headline)}">
 <meta name="theme-color" content="${esc(c.color)}">
 <link rel="icon" href="app/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="app/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://${c.id}.fediverse.ro/">
+<meta property="og:image" content="https://${c.id}.fediverse.ro/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(c.name)} — ${esc(c.tagline)}">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--c:${c.color}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -125,7 +133,7 @@ footer{border-top:1px solid #e1e5ea;margin-top:56px;padding:24px 0 44px;color:#6
 </head>
 <body>
 <div class="wrap">
-<nav><span class="brand">${esc(c.icon)} ${esc(c.name)}</span><select id="lang" aria-label="Limbă / Language">${Object.keys(LANGS).filter(l => page[l]).map(l => `<option value="${l}"${l === 'ro' ? ' selected' : ''}>${esc(page[l]._)}</option>`).join('')}</select></nav>
+<nav><span class="brand"><img src="app/icon.svg" alt="" width="34" height="34" style="vertical-align:-9px;margin-right:8px">${esc(c.name)}</span><select id="lang" aria-label="Limbă / Language">${Object.keys(LANGS).filter(l => page[l]).map(l => `<option value="${l}"${l === 'ro' ? ' selected' : ''}>${esc(page[l]._)}</option>`).join('')}</select></nav>
 <p class="notice" ${at('notice')}</p>
 <header class="hero">
 <div>
@@ -177,4 +185,6 @@ fetch(DATA + 'index.json').then(r => r.ok ? r.json() : null).then(i => { index =
 </body>
 </html>
 `);
+const og = `${here}art/${c.id}/og.jpg`;
+if (existsSync(og)) cpSync(og, `${out}/og.jpg`);
 console.log(`prezentare → ${out}/index.html`);
