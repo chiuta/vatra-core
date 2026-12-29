@@ -110,8 +110,8 @@ function show(p) {
   if (tags.pending) { const btn = el('button', t('confirm')); btn.onclick = () => report(p, 'confirm'); row.append(btn); }
   const go = el('a', t('go')); go.href = 'geo:' + lat + ',' + lon + '?q=' + lat + ',' + lon;
   s.append(row, go);
-  if (id[0] !== 'x') { const osm = el('a', t('fix')); osm.href = 'https://www.openstreetmap.org/' + ({ n: 'node', w: 'way', r: 'relation' })[id[0]] + '/' + id.slice(1); s.append(osm); }
-  s.append(el('p', t('foot', { d: index ? new Date(index.at).toLocaleDateString(lang) : '—' }), 'foot'));
+  if (id[0] !== 'x' && !C.compare) { const osm = el('a', t('fix')); osm.href = 'https://www.openstreetmap.org/' + ({ n: 'node', w: 'way', r: 'relation' })[id[0]] + '/' + id.slice(1); s.append(osm); }
+  s.append(el('p', t(C.compare ? 'c_foot' : 'foot', { d: index ? new Date(index.at).toLocaleDateString(lang) : '—' }), 'foot'));
 }
 function onReport(r) {
   if (r.type === 'new') {

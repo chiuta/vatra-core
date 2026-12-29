@@ -49,7 +49,8 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '
 const page = Object.fromEntries(Object.entries(T).map(([l, t]) => {
   const own = c.landing?.[l] ?? c.landing?.ro ?? {}, tr = l === 'ro' ? c : { ...c, ...c.i18n?.[l] };
   return [l, { ...t, tagline: tr.tagline, headline: own.headline ?? tr.tagline, lead: own.lead ?? '', notice: tr.notice ?? '', reports: Object.values(tr.reports),
-    cards: [...(own.cards ?? []), ...(c.mail || c.compare ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...t.faq] }];
+    cards: [...(own.cards ?? []), ...(c.mail || c.compare ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...(c.compare ? t.faq.slice(1) : t.faq)],
+    ...(c.compare ? { s: t.s.map(([a, b]) => [a, b.replaceAll('OpenStreetMap', 'Wikimedia Commons').replaceAll('az Wikimedia', 'a Wikimedia')]) } : {}) }];
 }));
 // randare identică pe server (pentru română, fără JavaScript) și în browser (la schimbarea limbii)
 const render = (p, e) => ({
