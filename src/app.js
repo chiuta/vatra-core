@@ -16,6 +16,12 @@ const reportLabel = k => app('reports')?.[k] ?? C.reports[k] ?? k;
 
 const map = L.map('map', { zoomControl: false }).setView(store.get('view', [44.4268, 26.1025]), 13);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap (ODbL)' }).addTo(map);
+// legături din pagina de prezentare: ?lat=…&lon=…&z=… și ?near=1
+const query = new URLSearchParams(location.search);
+if (query.has('lat') && query.has('lon')) {
+  const la = +query.get('lat'), lo = +query.get('lon');
+  if (Math.abs(la) <= 90 && Math.abs(lo) <= 180) map.setView([la, lo], Math.min(19, Math.max(3, +query.get('z') || 14)));
+}
 const layer = L.layerGroup().addTo(map);
 const counties = {}, reports = {}, active = new Set(store.get('filters', []));
 let added = [], pending = store.get('pending', []), index = null, me = null, nostr = null, current = null, picking = false;
@@ -152,7 +158,7 @@ $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos =>
 function texts() {
   document.documentElement.lang = lang;
   document.title = C.name + ' — ' + app('tagline');
-  $('brand').textContent = C.icon + ' ' + C.name;
+  $('brand').textContent = C.icon + ' ' + C.name; $('brand').href = '../';
   $('near').textContent = t('near'); $('add').textContent = '➕'; $('add').title = t('add'); $('add').setAttribute('aria-label', t('add'));
   const chips = [{ id: 'open', label: t('f_open') }, ...(C.filters || []).map(f => ({ id: f.id, label: C.i18n?.[lang]?.filters?.[f.id] ?? f.label }))];
   $('filters').replaceChildren(...chips.map(f => {
@@ -180,5 +186,6 @@ texts(); say(t('loading'));
   try { index = await json(C.data + 'index.json'); await loadVisible(); } catch { say(t('nofile')); }
   await loadReports();
   if (store.get('consent')) connect();
+  if (query.has('near')) $('near').click();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

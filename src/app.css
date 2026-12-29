@@ -13,6 +13,7 @@ footer{position:fixed;left:10px;right:10px;bottom:calc(20px + env(safe-area-inse
 .row button{padding:10px 14px;border-radius:12px;border:1px solid #bbb;background:#f5f5f5;font:inherit}
 #sheet a{display:inline-block;margin:6px 14px 0 0}
 .foot{color:#666;font-size:.8em}
+#brand{color:inherit;text-decoration:none}
 #lang{margin-left:10px;border:0;background:none;font:600 .85em system-ui}
 #filters{position:fixed;top:58px;left:10px;right:10px;z-index:999;display:flex;gap:6px;overflow-x:auto}
 #filters button{white-space:nowrap;padding:6px 12px;border-radius:99px;border:1px solid #bbb;background:#fff;font:inherit;font-size:.85em}
