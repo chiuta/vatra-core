@@ -22,11 +22,11 @@ let added = [], pending = store.get('pending', []), index = null, me = null, nos
 const say = m => { $('status').textContent = m; };
 
 async function json(url, opt) { const r = await fetch(url, opt); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
-async function loadVisible() {
+async function loadVisible(everywhere) {
   if (!index) return;
   const b = map.getBounds();
   await Promise.all(Object.entries(index.files).map(async ([c, f]) => {
-    const hit = f.b[0] <= b.getNorth() && f.b[2] >= b.getSouth() && f.b[1] <= b.getEast() && f.b[3] >= b.getWest();
+    const hit = everywhere || (f.b[0] <= b.getNorth() && f.b[2] >= b.getSouth() && f.b[1] <= b.getEast() && f.b[3] >= b.getWest());
     if (!hit || counties[c]) return;
     counties[c] = [];
     try { counties[c] = (await json(C.data + c + '.json')).p; } catch { delete counties[c]; }
@@ -72,7 +72,8 @@ function render() {
         .on('click', () => map.setView(at, Math.min(CLUSTER_UNTIL, z + 2))).addTo(layer);
     }
   }
-  say(picking ? t('place') : !points.length ? t('nodata') : t('inview', { n: inView.length }));
+  const known = index && Object.keys(index.files).length;
+  say(picking ? t('place') : !known && !points.length ? t('nodata') : t('inview', { n: inView.length }));
 }
 function sheet() {
   const s = $('sheet'); s.replaceChildren(); s.hidden = false;
@@ -84,7 +85,7 @@ function show(p) {
   const [lat, lon, id, name, tags] = p, s = sheet(); current = p;
   s.append(el('h2', name || app('singular')));
   if (C.notice) s.append(el('p', app('notice'), 'notice'));
-  if (me) { const d = G.dist(me[0], me[1], lat, lon); s.append(el('p', G.fmtDist(d) + ' · ' + t('walk', { n: G.walkMin(d) }))); }
+  if (me) { const d = G.dist(me[0], me[1], lat, lon); s.append(el('p', G.fmtDist(d) + (d <= 5000 ? ' · ' + t('walk', { n: G.walkMin(d) }) : ''))); }
   const open = G.isOpen(tags.opening_hours);
   if (open !== null) s.append(el('p', '🕒 ' + t(open ? 'opennow' : 'closednow')));
   if (id[0] === 'x') s.append(el('p', t(tags.pending ? 'pending' : 'added')));
@@ -140,8 +141,11 @@ $('add').onclick = () => {
 $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos => {
   me = [pos.coords.latitude, pos.coords.longitude];
   map.setView(me, 16); await loadVisible();
-  const best = all().filter(p => !isBad(p) && !p[4].pending && passes(p) && G.isOpen(p[4].opening_hours) !== false)
+  const nearest = () => all().filter(p => !isBad(p) && !p[4].pending && passes(p) && G.isOpen(p[4].opening_hours) !== false)
     .sort((a, b) => G.dist(me[0], me[1], a[0], a[1]) - G.dist(me[0], me[1], b[0], b[1]))[0];
+  let best = nearest();
+  // strat rar (ex. defibrilatoare): dacă nu e nimic aproape, căutăm în toată țara
+  if (!best || G.dist(me[0], me[1], best[0], best[1]) > 2000) { await loadVisible(true); best = nearest(); }
   if (best) show(best); else say(t('nearnone'));
 }, () => say(t('noloc')), { enableHighAccuracy: true, timeout: 12000 });
 
