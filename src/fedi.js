@@ -57,6 +57,7 @@
     ko: '플랫폼|게시물|동영상|토론|텍스트를 복사했습니다. 새 게시물에 붙여 넣으세요.|페디버스에서', zh: '平台|帖子|视频|讨论|文本已复制，请粘贴到新帖子中。|来自联邦宇宙'
   };
   for (const [l, s] of Object.entries(MORE)) s.split('|').forEach((v, i) => { STR[l][MORE_KEYS[i]] = v; });
+  for (const s of 'ro:Nimic de arătat acum.|en:Nothing to show right now.|fr:Rien à afficher pour le moment.|it:Niente da mostrare per ora.|es:Nada que mostrar por ahora.|pt:Nada para mostrar de momento.|de:Derzeit nichts anzuzeigen.|hu:Most nincs mit mutatni.|uk:Зараз нічого показати.|ru:Сейчас нечего показать.|bg:В момента няма какво да се покаже.|sr:Тренутно нема шта да се прикаже.|mk:Моментално нема што да се прикаже.|pl:Na razie nie ma czego pokazać.|cs:Zatím není co zobrazit.|sk:Zatiaľ nie je čo zobraziť.|hr:Trenutačno nema ničega za prikaz.|sq:Asgjë për të shfaqur tani.|el:Τίποτα προς εμφάνιση τώρα.|hy:Այս պահին ցուցադրելու բան չկա։|tr:Şu an gösterilecek bir şey yok.|crh:Şimdi köstermege bir şey yoq.|rmy:Akana naj khanči te sikavas.|rue:Теперь нич на указаня.|yi:איצט איז נישטאָ וואָס צו ווייַזן.|eo:Nenio por montri nun.|la:Nunc nihil est quod ostendatur.|ja:今は表示できるものがありません。|ko:지금은 표시할 내용이 없습니다.|zh:暂时没有可显示的内容。'.split('|')) STR[s.slice(0, s.indexOf(':'))].nothing = s.slice(s.indexOf(':') + 1);
   // cum primește fiecare platformă un text de distribuit (e = codificare URL, u = legătura, h = titlul)
   const e = encodeURIComponent;
   const PLATFORMS = {
@@ -93,27 +94,29 @@
     return a;
   };
   const has = (title, q) => q.split(' ').every(w => title.toLowerCase().includes(w));
+  // titlurile și textele cu vulgarități nu se afișează
+  const rude = text => /\b(shit|fuck|bitch|cunt|asshole|porn|sex|pula|pizd|muie|fute)/i.test(text);
   // numai la apăsare; doar text, fără conținut marcat sensibil, fără roboți
   const SOURCES = {
     async posts(tag, topic, lang) {
       const get = h => json(`https://mastodon.social/api/v1/timelines/tag/${e(h)}?limit=20`).catch(() => []);
       const [own, more] = await Promise.all([get(tag), get(topic[0])]);
-      return [...new Map([...own, ...more].map(p => [p.url, p])).values()].filter(p => !p.sensitive && !p.spoiler_text && p.visibility === 'public' && !p.account.bot).slice(0, 6)
+      return [...new Map([...own, ...more].map(p => [p.url, p])).values()].filter(p => !p.sensitive && !p.spoiler_text && p.visibility === 'public' && !p.account.bot && !rude(plain(p.content))).slice(0, 6)
         .map(p => item(p.url, '@' + p.account.acct, plain(p.content), date(p.created_at, lang)));
     },
     async videos(tag, topic, lang) {
-      const r = await json(`https://sepiasearch.org/api/v1/search/videos?search=${e(topic[1])}&nsfw=false&count=25`);
-      return r.data.filter(v => !v.nsfw && has(v.name, topic[1])).slice(0, 6).map(v => item(v.url, '▶ ' + v.name, v.channel.displayName + ' · ' + v.account.host, date(v.publishedAt, lang)));
+      const r = await json(`https://sepiasearch.org/api/v1/search/videos?search=${e(topic[1])}&nsfw=false&count=50`);
+      return r.data.filter(v => !v.nsfw && !rude(v.name) && has(`${v.name} ${(v.tags ?? []).join(' ')}`, topic[1])).slice(0, 6).map(v => item(v.url, '▶ ' + v.name, v.channel.displayName + ' · ' + v.account.host, date(v.publishedAt, lang)));
     },
     async talks(tag, topic, lang) {
       const r = await json(`https://lemmy.world/api/v3/search?q=${e(topic[1])}&type_=Posts&sort=TopYear&limit=30`);
-      return r.posts.filter(p => !p.post.nsfw && !p.community.nsfw && !p.post.removed && !p.post.deleted && has(p.post.name, topic[1])).slice(0, 6)
+      return r.posts.filter(p => !p.post.nsfw && !p.community.nsfw && !p.post.removed && !p.post.deleted && !rude(p.post.name) && has(p.post.name, topic[1])).slice(0, 6)
         .map(p => item(p.post.ap_id, p.post.name, p.community.title, `💬 ${p.counts.comments} · ${date(p.post.published, lang)}`));
     }
   };
   function style() {
     if (document.getElementById('fedi-css')) return;
-    const s = el('style', '.fedi-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}.fedi-tabs button{padding:8px 14px;border-radius:99px;border:1px solid #9d8fdc;background:#fff;color:#3b2596;font:700 .9em system-ui;cursor:pointer}.fedi-tabs button[aria-pressed=true]{background:#563acc;color:#fff}.fedi-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;text-align:left}.fedi-list .post{display:flex;flex-direction:column;gap:5px;background:#f4f2fb;color:#16131f;border-radius:14px;padding:14px;text-decoration:none;font-size:.9em;overflow-wrap:anywhere}.fedi-list small{color:#5c576e}');
+    const s = el('style', '.fedi-tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:14px 0}.fedi-tabs button{padding:8px 14px;border-radius:99px;border:1px solid #9d8fdc;background:#fff;color:#3b2596;font:700 .9em system-ui;cursor:pointer}.fedi-tabs button[aria-pressed=true]{background:#563acc;color:#fff}.fedi-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;text-align:left}.fedi-list .post{display:flex;flex-direction:column;gap:5px;background:#f4f2fb;color:#16131f;border-radius:14px;padding:14px;text-decoration:none;font-size:.9em;overflow-wrap:anywhere}.fedi-list small{color:#5c576e}.fedi-list:not(:has(a)){display:block;text-align:center}');
     s.id = 'fedi-css'; document.head.append(s);
   }
   const keyOf = tag => tag === 'VatraRO' ? 'vatra' : tag.replace(/^Vatra/, '').toLowerCase();
@@ -130,7 +133,7 @@
         try { found = await SOURCES[kind](tag, topic, lang); } catch { /* serverul nu răspunde */ }
         if (list.dataset.kind !== kind) return;
         list.replaceChildren(...found);
-        if (!found.length) list.textContent = t(lang, 'none');
+        if (!found.length) list.textContent = t(lang, kind === 'posts' ? 'none' : 'nothing');
       };
       tabs.append(b);
     }
