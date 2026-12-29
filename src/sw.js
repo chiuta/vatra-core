@@ -7,7 +7,7 @@
 importScripts('app.config.js');
 const PREFIX = self.VATRA_APP.id + '-';
 const CACHE = PREFIX + self.VATRA_APP.version;
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app.config.js', './app.js', './app.css', './geo.js', './i18n.js', './nostr.js',
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg', './app.config.js', './app.js', './mail.js', './app.css', './geo.js', './i18n.js', './nostr.js',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css', 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'];
 
 self.addEventListener('install', e => {

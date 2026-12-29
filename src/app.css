@@ -21,6 +21,6 @@ footer{position:fixed;left:10px;right:10px;bottom:calc(20px + env(safe-area-inse
 #crosshair{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1000;font-size:48px;pointer-events:none}
 .cl div{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;background:var(--c,#1565c0);border:3px solid #fff;color:#fff;font-weight:700;box-shadow:0 2px 8px #0005}
 .cl{background:none;border:0}
-input{width:100%;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid #bbb;font:inherit}
+input,select,textarea{width:100%;margin-top:8px;box-sizing:border-box;padding:10px;border-radius:10px;border:1px solid #bbb;font:inherit}
 [hidden]{display:none!important}
 .notice{background:#fde7e7;border-left:5px solid #c62828;padding:8px 12px;font-weight:700}

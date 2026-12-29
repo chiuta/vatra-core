@@ -123,6 +123,34 @@ async function report(p, type) {
   store.set('consent', true);
   try { await publish({ k: type, i: p[2] }); onReport({ point: p[2], type, t: Date.now() }); say(t('sent')); } catch { say(t('failed')); }
 }
+async function mailForm(lat, lon) {
+  const s = sheet(); s.append(el('h2', app('mail').title), el('p', t('loading')));
+  let unit = null, failed = false;
+  try { unit = await VatraMail.find(C.mail.base, lat, lon); } catch { failed = true; }
+  if (!s.isConnected || s.hidden) return;
+  s.lastChild.remove();
+  if (!unit) { s.append(el('p', t(failed ? 'nofile' : 'm_none'))); return; }
+  s.append(el('h2', unit.n), el('p', unit.e || t('m_noemail')));
+  if (unit.t) { const a = el('a', '📞 ' + unit.t); a.href = 'tel:' + unit.t.split(/[;,/]/)[0].replace(/\s/g, ''); s.append(a); }
+  if (unit.w) { const a = el('a', '🌐 ' + unit.w); a.href = unit.w; a.rel = 'noopener'; s.append(a); }
+  s.append(el('p', t('m_old'), 'foot'));
+  const field = (tag, label) => { const f = el(tag); f.setAttribute('aria-label', label); f.placeholder = label; return f; };
+  const pick = el('select'); pick.setAttribute('aria-label', t('m_category'));
+  // valoarea rămâne în română (ajunge în e-mail), eticheta e în limba aleasă
+  C.mail.categories.forEach((ro, i) => { const o = el('option', app('mail').categories?.[i] ?? ro); o.value = ro; pick.append(o); });
+  const text = field('textarea', t('m_text')), name = field('input', t('m_name'));
+  text.maxLength = 800; text.rows = 4; name.maxLength = 80; name.value = store.get('name', '');
+  const out = el('p', '', 'foot'), open = el('button', t('m_open')), copy = el('button', t('m_copy'));
+  const make = () => {
+    if (!text.value.trim() || !name.value.trim()) { out.textContent = t('m_need'); return null; }
+    store.set('name', name.value.trim());
+    return VatraMail.compose({ app: C.name, unit, lat, lon, category: pick.value, text: text.value.trim(), name: name.value.trim() });
+  };
+  open.onclick = () => { const m = make(); if (m) { location.href = m.href; out.textContent = t('m_after'); } };
+  copy.onclick = async () => { const m = make(); if (!m) return; try { await navigator.clipboard.writeText(unit.e + '\n' + m.subject + '\n\n' + m.body); out.textContent = t('m_copied'); } catch { out.textContent = m.body; } };
+  const row = el('div', '', 'row'); row.append(open, copy); if (!unit.e) open.hidden = true;
+  s.append(pick, text, name, el('p', t('m_info'), 'foot'), row, out);
+}
 function addForm(lat, lon) {
   const s = sheet(), input = el('input'); input.maxLength = 40; input.placeholder = t('name'); input.setAttribute('aria-label', t('name'));
   const row = el('div', '', 'row'), ok = el('button', t('send')), no = el('button', t('cancel'));
@@ -142,7 +170,7 @@ function addForm(lat, lon) {
 }
 $('add').onclick = () => {
   if (!picking) { closeSheet(); picking = true; $('crosshair').hidden = false; if (map.getZoom() < 17) map.setZoom(17); say(t('place')); return; }
-  picking = false; $('crosshair').hidden = true; const c = map.getCenter(); render(); addForm(c.lat, c.lng);
+  picking = false; $('crosshair').hidden = true; const c = map.getCenter(); render(); (C.mail ? mailForm : addForm)(c.lat, c.lng);
 };
 $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos => {
   me = [pos.coords.latitude, pos.coords.longitude];
@@ -159,7 +187,8 @@ function texts() {
   document.documentElement.lang = lang;
   document.title = C.name + ' — ' + app('tagline');
   $('brand').textContent = C.icon + ' ' + C.name; $('brand').href = '../';
-  $('near').textContent = t('near'); $('add').textContent = '➕'; $('add').title = t('add'); $('add').setAttribute('aria-label', t('add'));
+  $('near').textContent = t('near'); const addLabel = C.mail ? app('mail').title : t('add');
+  $('add').textContent = C.mail ? '✉️' : '➕'; $('add').title = addLabel; $('add').setAttribute('aria-label', addLabel);
   const chips = [{ id: 'open', label: t('f_open') }, ...(C.filters || []).map(f => ({ id: f.id, label: C.i18n?.[lang]?.filters?.[f.id] ?? f.label }))];
   $('filters').replaceChildren(...chips.map(f => {
     const b = el('button', f.label); b.setAttribute('aria-pressed', active.has(f.id));
