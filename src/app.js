@@ -87,6 +87,10 @@ function sheet() {
   return s;
 }
 function closeSheet() { $('sheet').hidden = true; current = null; }
+function shareFedi(what, lat, lon, z) {
+  const url = `https://${C.id}.fediverse.ro/app/?lat=${lat.toFixed(5)}&lon=${lon.toFixed(5)}&z=${z}`;
+  VatraFedi.share(`${what} — ${C.name}\n${url}\n#${VatraFedi.tagFor(C.name)} #VatraRO`, lang);
+}
 function show(p) {
   const [lat, lon, id, name, tags] = p, s = sheet(); current = p;
   s.append(el('h2', name || app('singular')));
@@ -109,7 +113,8 @@ function show(p) {
   for (const type of Object.keys(C.reports)) { const btn = el('button', reportLabel(type)); btn.onclick = () => report(p, type); row.append(btn); }
   if (tags.pending) { const btn = el('button', t('confirm')); btn.onclick = () => report(p, 'confirm'); row.append(btn); }
   const go = el('a', t('go')); go.href = 'geo:' + lat + ',' + lon + '?q=' + lat + ',' + lon;
-  s.append(row, go);
+  const fed = el('button', '🌐 ' + VatraFedi.t(lang, 'share'), 'fedi'); fed.onclick = () => shareFedi(name || app('singular'), lat, lon, 18);
+  s.append(row, go, fed);
   if (id[0] !== 'x' && !C.compare) { const osm = el('a', t('fix')); osm.href = 'https://www.openstreetmap.org/' + ({ n: 'node', w: 'way', r: 'relation' })[id[0]] + '/' + id.slice(1); s.append(osm); }
   s.append(el('p', t(C.compare ? 'c_foot' : 'foot', { d: index ? new Date(index.at).toLocaleDateString(lang) : '—' }), 'foot'));
 }
@@ -227,3 +232,8 @@ texts(); say(t('loading'));
   if (query.has('near')) $('near').click();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
+// buton de distribuire a zonei privite, în antet
+const fediBtn = el('button', '🌐', 'fedi-top');
+fediBtn.title = 'Fediverse'; fediBtn.setAttribute('aria-label', 'Fediverse');
+fediBtn.onclick = () => { const c = map.getCenter(); shareFedi(app('tagline'), c.lat, c.lng, Math.round(map.getZoom())); };
+document.querySelector('header').append(fediBtn);

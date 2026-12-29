@@ -3,6 +3,8 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { LANGS, extra, mergeApp } from './langs.mjs';
+import './src/fedi.js';
+const { STR, tagFor } = globalThis.VatraFedi;
 const [dir, out] = process.argv.slice(2);
 if (!dir || !out) { console.error('Utilizare: node landing.mjs <aplicație> <ieșire>'); process.exit(1); }
 const c = mergeApp(JSON.parse(readFileSync(`${dir}/app.json`, 'utf8')), dir);
@@ -52,21 +54,28 @@ for (const [l, name] of Object.entries(LANGS)) { const t = extra(here, l)?.landi
 const esc = s => String(s ?? '').replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[x]);
 const page = Object.fromEntries(Object.entries(T).map(([l, t]) => {
   const own = c.landing?.[l] ?? c.landing?.en ?? c.landing?.ro ?? {}, tr = l === 'ro' ? c : { ...c, ...c.i18n?.en, ...c.i18n?.[l] };
-  return [l, { ...t, tagline: tr.tagline, headline: own.headline ?? tr.tagline, lead: own.lead ?? '', notice: tr.notice ?? '', reports: Object.values(tr.reports),
+  return [l, { ...t, f: STR[l] ?? STR.en, tagline: tr.tagline, headline: own.headline ?? tr.tagline, lead: own.lead ?? '', notice: tr.notice ?? '', reports: Object.values(tr.reports),
     cards: [...(own.cards ?? []), ...(c.mail || c.compare ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...(c.compare ? t.faq.slice(1) : t.faq)],
     ...(c.compare ? { s: t.s.map(([a, b]) => [a, b.replaceAll('OpenStreetMap', 'Wikimedia Commons').replaceAll('az Wikimedia', 'a Wikimedia')]) } : {}) }];
 }));
 // randare identică pe server (pentru română, fără JavaScript) și în browser (la schimbarea limbii)
-const render = (p, e) => ({
-  headline: e(p.headline), lead: e(p.lead), notice: e(p.notice),
-  chips: p.reports.map(r => `<span>${e(r)}</span>`).join(''),
-  steps: p.s.map(([a, b]) => `<li><b>${e(a)}</b><span>${e(b)}</span></li>`).join(''),
-  cards: p.cards.map(([i, a, b]) => `<div class="card"><div class="ic">${e(i)}</div><h3>${e(a)}</h3><p>${e(b)}</p></div>`).join(''),
-  faq: p.faq.map(([a, b]) => `<details><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join('')
-});
-const ro = page.ro, h = render(ro, esc), k = key => `<span data-t="${key}">${esc(ro[key])}</span>`, at = key => `data-h="${key}">${h[key]}`;
+const render = (p, e) => {
+  const words = String(p.headline).split(' '), k = Math.max(0, words.length - 2);
+  return {
+    headline: (k ? e(words.slice(0, k).join(' ')) + ' ' : '') + `<em>${e(words.slice(k).join(' '))}</em>`,
+    lead: e(p.lead), notice: e(p.notice),
+    steps: p.s.map(([a, b], i) => `<li class="rv"><i>0${i + 1}</i><b>${e(a)}</b><span>${e(b)}</span></li>`).join(''),
+    cards: p.cards.map(([i, a, b]) => `<div class="card rv"><div class="ic">${e(i)}</div><h3>${e(a)}</h3><p>${e(b)}</p></div>`).join(''),
+    faq: p.faq.map(([a, b]) => `<details class="rv"><summary>${e(a)}</summary><p>${e(b)}</p></details>`).join('')
+  };
+};
+const ro = page.ro, h = render(ro, esc), k = key => `<span data-t="${key}">${esc(ro[key])}</span>`, F = key => `<span data-f="${key}">${esc(ro.f[key])}</span>`, at = key => `data-h="${key}">${h[key]}`;
 const data = JSON.stringify(page).replace(/</g, '\\u003c');
-const pins = [[22, 30], [68, 22], [40, 46], [80, 52], [18, 62], [58, 70]].map(([x, y], i) => `<i style="left:${x}%;top:${y}%"${i === 2 ? ' class="on"' : ''}></i>`).join('');
+const tag = tagFor(c.name), site = `https://${c.id}.fediverse.ro/`;
+const repo = c.repo ?? c.name.normalize('NFD').replace(/\p{M}/gu, '');
+const layers = c.layers ?? null; // doar pentru VATRA: toate aplicațiile, cu sigla lor
+const family = FAMILY.filter(f => f[0] !== c.id);
+const logo = id => `https://${id}.fediverse.ro/app/icon.svg`;
 
 mkdirSync(out, { recursive: true });
 writeFileSync(`${out}/index.html`, `<!DOCTYPE html>
@@ -82,105 +91,145 @@ writeFileSync(`${out}/index.html`, `<!DOCTYPE html>
 <link rel="icon" href="app/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="app/icon-180.png">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://${c.id}.fediverse.ro/">
-<meta property="og:image" content="https://${c.id}.fediverse.ro/og.jpg">
+<meta property="og:url" content="${site}">
+<meta property="og:image" content="${site}og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(c.name)} — ${esc(c.tagline)}">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--c:${c.color}}
+:root{--c:${c.color};--ink:#0f1117;--mut:#535a68}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#161a22;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 14%,#fff),#fff 640px)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:16px 0}
-.brand{font-weight:900;letter-spacing:.06em;margin-right:auto;font-size:1.15em}
-#lang{border:1px solid #cdd2da;background:#fff;border-radius:99px;padding:8px 12px;font:600 .9em system-ui;cursor:pointer}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:30px 0}
-h1{font-size:clamp(2.2em,5.5vw,3.8em);line-height:1.06;margin:0 0 14px;letter-spacing:-.02em}
-.lead{font-size:1.2em;color:#4a5160}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 12px}
-.btn{padding:15px 22px;border-radius:16px;font-weight:800;text-decoration:none;border:2px solid var(--c);color:var(--c);background:#fff}
-.btn.main{background:var(--c);color:#fff}
-.small{color:#666f7d;font-size:.9em}
-.notice{background:#fde7e7;border-left:5px solid #c62828;padding:12px 16px;border-radius:8px;font-weight:700}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f7f4f0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:20;background:#f7f4f0e6;backdrop-filter:blur(10px);border-bottom:1px solid #00000010}
+nav{display:flex;gap:18px;align-items:center;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15em;margin-right:auto;color:inherit;text-decoration:none}
+nav a.l{color:var(--mut);text-decoration:none;font-weight:600}
+#lang{border:1px solid #d6d2cc;background:#fff;border-radius:12px;padding:8px 10px;font:600 .9em system-ui;max-width:130px}
+.btn{display:inline-block;padding:14px 24px;border-radius:99px;font:800 1em system-ui;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.main{background:var(--c);color:#fff;box-shadow:0 12px 28px color-mix(in srgb,var(--c) 40%,transparent)}
+.btn.line{border-color:#d6d2cc;background:#fff;color:var(--ink)}
+.btn.fed{background:#563acc;color:#fff}
+.glow{background:radial-gradient(900px 500px at 85% 0,color-mix(in srgb,var(--c) 18%,transparent),transparent),radial-gradient(700px 500px at 0 100%,#563acc14,transparent)}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;padding:64px 0}
+h1{font-size:clamp(2.6em,6vw,4.4em);line-height:1.02;margin:0 0 20px;letter-spacing:-.035em;font-weight:900}
+h1 em{font-style:normal;color:var(--c)}
+.lead{font-size:1.2em;color:var(--mut);margin:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 20px}
+.try{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:.9em}
+.try a{padding:6px 13px;border:1px solid #d6d2cc;border-radius:99px;text-decoration:none;color:inherit;font-weight:600;background:#fff8}
+.win{background:#fff;border-radius:24px;box-shadow:0 40px 90px #0002;overflow:hidden;border:1px solid #0000000f}
+.bar{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1px solid #eee}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ef4444}.bar i+i{background:#f59e0b}.bar i+i+i{background:#10b981}
+.bar code{flex:1;margin-left:8px;background:#f3f2f7;border-radius:8px;padding:4px 12px;font-size:.8em;color:var(--mut);overflow:hidden;white-space:nowrap}
+.screen{height:500px;position:relative;background:#e9edf1}
+.screen iframe{border:0;width:100%;height:100%}
+.poster{position:absolute;inset:0;border:0;width:100%;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:18px;font:800 1.1em system-ui;color:var(--ink);background:linear-gradient(#fff 9px,transparent 9px) 0 40px/100% 82px,linear-gradient(90deg,#fff 7px,transparent 7px) 30px 0/74px 100%,#e9edf1}
+.poster img{width:150px;height:150px;filter:drop-shadow(0 18px 30px #0005)}
+.poster span:last-child{background:var(--c);color:#fff;padding:13px 22px;border-radius:99px}
+.trust{background:#fff;border-block:1px solid #0000000d}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));text-align:center;padding-block:18px;gap:10px;color:var(--mut)}
+.trust b{display:block;font-size:1.6em;color:var(--ink)}
+section{padding:76px 0}
+section.alt{background:linear-gradient(160deg,color-mix(in srgb,var(--c) 9%,#fff),#f4f2fb)}
+h2{font-size:clamp(1.8em,4vw,2.8em);line-height:1.1;letter-spacing:-.025em;margin:0 0 34px;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card,details,.steps li{background:#fff;border:1px solid #00000010;border-radius:22px;padding:24px;box-shadow:0 8px 24px #0000000a}
+.ic{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:1.8em;background:color-mix(in srgb,var(--c) 14%,#fff)}
+.card h3{margin:14px 0 6px}.card p,details p,.steps span{margin:0;color:var(--mut)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.steps li{display:flex;flex-direction:column;gap:8px}.steps i{font:900 2.6em system-ui;font-style:normal;color:color-mix(in srgb,var(--c) 55%,#fff)}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.apps a{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border-radius:22px;padding:20px 10px;text-decoration:none;color:inherit;font-weight:800;font-size:.85em;text-align:center;border:1px solid #00000010;transition:transform .2s,box-shadow .2s}
+.apps a:hover{transform:translateY(-5px);box-shadow:0 18px 36px #0001}
+.fedi{background:linear-gradient(135deg,#1e1452,#563acc);color:#fff;text-align:center}
+.fedi p{max-width:640px;margin:0 auto 22px;font-size:1.15em;opacity:.92}
+.fedi .tag{display:inline-block;font:900 1.5em system-ui;background:#ffffff1f;padding:8px 22px;border-radius:99px;margin-bottom:22px}
+.fedi .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.fedi .btn.fed{background:#fff;color:#3b2596}.fedi .btn.line{background:transparent;color:#fff;border-color:#ffffff66}
+#posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:24px;text-align:left}
+.post{display:flex;flex-direction:column;gap:6px;background:#fff;color:var(--ink);border-radius:16px;padding:16px;text-decoration:none;font-size:.92em;overflow-wrap:anywhere}.post small{color:var(--mut)}
+details{margin:10px auto;max-width:760px}summary{font-weight:800;cursor:pointer}details p{margin-top:10px}
+.end{background:linear-gradient(135deg,color-mix(in srgb,var(--c) 45%,#000),var(--c));color:#fff;text-align:center}
+.end .btn{background:#fff;color:var(--ink)}
+.notice{background:#fde7e7;border-left:5px solid #c62828;padding:12px 16px;border-radius:8px;font-weight:700;margin-top:16px}
 .notice:empty{display:none}
-.phone{justify-self:center;width:270px;height:540px;border-radius:42px;border:10px solid #161a22;position:relative;overflow:hidden;background:#e9edf1;box-shadow:0 30px 70px #0004}
-.phone .map{position:absolute;inset:0;background-image:linear-gradient(#fff 9px,transparent 9px),linear-gradient(90deg,#fff 7px,transparent 7px);background-size:100% 82px,74px 100%;background-position:0 40px,30px 0}
-.phone i{position:absolute;width:22px;height:22px;margin:-11px;border-radius:50%;background:var(--c);border:3px solid #fff;box-shadow:0 2px 8px #0005}
-.phone i.on::after{content:"";position:absolute;inset:-14px;border:3px solid var(--c);border-radius:50%;animation:ring 1.4s ease-out infinite}
-@keyframes ring{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.7);opacity:0}}
-.phone .top{position:absolute;top:14px;left:12px;background:#fff;border-radius:99px;padding:6px 12px;font-weight:800;font-size:12px}
-.phone .sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:22px 22px 0 0;padding:14px;box-shadow:0 -6px 24px #0003;font-size:12px}
-.phone .sheet [data-h] span{display:inline-block;border:1px solid #cdd2da;border-radius:10px;padding:5px 8px;margin:6px 4px 0 0}
-.phone .go{margin-top:10px;background:var(--c);color:#fff;text-align:center;padding:11px;border-radius:13px;font-weight:800}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
-.stat,.card,details,.steps li{background:#fff;border:1px solid #e1e5ea;border-radius:18px;padding:18px}
-.stat{text-align:center}.stat b{display:block;font-size:1.9em;color:var(--c)}
-h2{margin:46px 0 14px;font-size:clamp(1.5em,3vw,2.1em)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.ic{font-size:2em}.card h3{margin:6px 0}.card p,details p,.steps span{margin:0;color:#4a5160}
-.steps{list-style:none;counter-reset:s;padding:0;display:grid;gap:10px}
-.steps li{counter-increment:s;display:grid;grid-template-columns:auto 1fr;column-gap:16px}
-.steps li::before{content:counter(s);grid-row:span 2;width:38px;height:38px;border-radius:50%;background:var(--c);color:#fff;font-weight:900;display:grid;place-items:center}
-details{margin:8px 0}summary{font-weight:700;cursor:pointer}details p{margin-top:8px}
-.pills{display:flex;gap:8px;flex-wrap:wrap}
-.pills a{padding:8px 14px;border-radius:99px;border:1px solid #e1e5ea;background:#fff;text-decoration:none;color:inherit;font-weight:600}
-footer{border-top:1px solid #e1e5ea;margin-top:56px;padding:24px 0 44px;color:#666f7d;font-size:.9em}footer a{color:inherit}
-@media (max-width:820px){.hero{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
+footer{background:#12101c;color:#b9b6c8;padding:48px 0;font-size:.92em}footer a{color:#fff;text-decoration:none}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px}footer h4{margin:0 0 10px;color:#fff}footer ul{list-style:none;padding:0;margin:0}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .rv.in{opacity:1;transform:none}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:36px 0}nav a.l{display:none}section{padding:52px 0}.screen{height:420px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav><span class="brand"><img src="app/icon.svg" alt="" width="34" height="34" style="vertical-align:-9px;margin-right:8px">${esc(c.name)}</span><select id="lang" aria-label="Limbă / Language">${Object.keys(LANGS).filter(l => page[l]).map(l => `<option value="${l}"${l === 'ro' ? ' selected' : ''}>${esc(page[l]._)}</option>`).join('')}</select></nav>
+<div class="top"><nav class="wrap"><a class="brand" href="#"><img src="app/icon.svg" alt="" width="36" height="36">${esc(c.name)}</a><a class="l" href="#how">${k('how')}</a><a class="l" href="#fedi">Fediverse</a><a class="l" href="#faq">${k('q')}</a><select id="lang" aria-label="Limbă / Language">${Object.keys(LANGS).filter(l => page[l]).map(l => `<option value="${l}"${l === 'ro' ? ' selected' : ''}>${esc(page[l]._)}</option>`).join('')}</select></nav></div>
+<div class="glow"><div class="wrap">
 <p class="notice" ${at('notice')}</p>
 <header class="hero">
 <div>
 <h1 ${at('headline')}</h1>
 <p class="lead" ${at('lead')}</p>
-<div class="cta"><a class="btn main" href="app/?near=1">📍 ${k('near')}</a><a class="btn" href="app/">🗺️ ${k('open')}</a></div>
-<p class="small">${k('install')}</p>
+<div class="cta"><a class="btn main" href="app/?near=1">📍 ${k('near')}</a><a class="btn line" href="app/">🗺️ ${k('open')}</a><button class="btn fed" data-share>🌐 ${F('share')}</button></div>
+<div class="try">${F('try')} ${CITIES.slice(0, 6).map(([n, a, o]) => `<a href="app/?lat=${a}&amp;lon=${o}&amp;z=14">${n}</a>`).join('')}</div>
 </div>
-<div class="phone" aria-hidden="true"><div class="map"></div>${pins}<div class="top">${esc(c.icon)} ${esc(c.name)}</div><div class="sheet"><b>${esc(c.icon)} ${esc(c.name)}</b><div ${at('chips')}</div><div class="go">📍 ${k('near')}</div></div></div>
+<div class="win"><div class="bar"><i></i><i></i><i></i><code>${c.id}.fediverse.ro/app</code></div><div class="screen"><button class="poster" id="live" aria-label="${esc(c.name)}"><img src="app/icon.svg" alt="">${F('live')}<span>▶ ${F('start')}</span></button></div></div>
 </header>
-<div class="stats"><div class="stat"><b id="n">…</b>${k('places')}</div><div class="stat"><b id="j">…</b>${k('counties')}</div><div class="stat"><b id="d">…</b>${k('updated')}</div></div>
-<h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol>
-<h2>${k('why')} ${esc(c.name)}</h2><div class="cards" ${at('cards')}</div>
-<h2>${k('jump')}</h2><div class="pills">${CITIES.map(([n, a, o]) => `<a href="app/?lat=${a}&amp;lon=${o}&amp;z=14">${n}</a>`).join('')}</div>
-<h2>${k('q')}</h2><div ${at('faq')}</div>
-<h2>${k('family')}</h2><div class="pills">${FAMILY.filter(f => f[0] !== c.id).map(([, i, n, u]) => `<a href="${u}">${i} ${n}</a>`).join('')}</div>
-<footer>© OpenStreetMap contributors (ODbL) · Apache-2.0 — Alexio · <a href="https://github.com/chiuta/${esc(c.repo ?? c.name.normalize('NFD').replace(/\p{M}/gu, ''))}">${k('code')}</a></footer>
-</div>
+</div></div>
+<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>30</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
+${layers ? `<section class="alt"><div class="wrap"><h2>${k('family')}</h2><div class="apps">${layers.map(([id, n]) => `<a class="rv" href="https://${id}.fediverse.ro/"><img src="${logo(id)}" alt="" width="72" height="72" loading="lazy">${esc(n)}</a>`).join('')}</div></div></section>` : ''}
+<section${layers ? '' : ' class="alt"'}><div class="wrap"><h2>${F('all')}</h2><div class="cards" ${at('cards')}</div></div></section>
+<section id="how"><div class="wrap"><h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol><p style="text-align:center;color:var(--mut)">${k('install')}</p></div></section>
+<section class="fedi" id="fedi"><div class="wrap"><h2>${F('title')}</h2><p>${F('text')}</p><div class="tag">#${tag}</div>
+<div class="row"><button class="btn fed" data-share>🌐 ${F('share')}</button><button class="btn line" id="show">${F('show')}</button><a class="btn line" href="https://mastodon.social/tags/${tag}" target="_blank" rel="noopener">${F('tag')}</a></div>
+<div id="posts" aria-live="polite"></div>
+<p style="margin-top:26px;font-size:.95em"><a href="https://fediverse.ro/" style="color:#fff">fediverse.ro</a> · <a href="https://peertube.ro/" style="color:#fff">peertube.ro</a></p></div></section>
+<section id="faq"><div class="wrap"><h2>${k('q')}</h2><div ${at('faq')}</div></div></section>
+<section class="end"><div class="wrap"><h2>${F('cta')}</h2><a class="btn" href="app/?near=1">📍 ${k('near')}</a></div></section>
+<footer><div class="wrap cols">
+<div><h4>${esc(c.name)}</h4><p data-t="tagline">${esc(ro.tagline)}</p><a href="https://github.com/chiuta/${esc(repo)}">${k('code')}</a></div>
+<div><h4>${k('jump')}</h4><ul>${CITIES.slice(0, 7).map(([n, a, o]) => `<li><a href="app/?lat=${a}&amp;lon=${o}&amp;z=14">${n}</a></li>`).join('')}</ul></div>
+<div style="grid-column:span 2"><h4>${k('family')}</h4>${family.map(([, i, n, u]) => `<a href="${u}" style="display:inline-block;margin:0 12px 6px 0">${i} ${n}</a>`).join('')}</div>
+</div><p class="wrap">© OpenStreetMap contributors (ODbL) · Apache-2.0 — Alexio</p></footer>
+<script src="app/fedi.js"></script>
 <script>
 'use strict';
-const P = ${data}, DATA = ${JSON.stringify(c.data)}, ID = ${JSON.stringify(c.id)};
+document.documentElement.classList.add('js');
+const P = ${data}, DATA = ${JSON.stringify(c.data ?? null)}, ID = ${JSON.stringify(c.id)}, NAME = ${JSON.stringify(c.name).replace(/</g, '\\u003c')};
 const esc = ${esc.toString()};
 const render = ${render.toString()};
+const $ = id => document.getElementById(id);
 let index = null, lang = 'ro';
 function stats() {
-  if (!index) return;
+  if (!index || !$('n')) return;
   const f = Object.values(index.files);
-  document.getElementById('n').textContent = f.reduce((s, x) => s + x.n, 0).toLocaleString(lang);
-  document.getElementById('j').textContent = f.length;
-  document.getElementById('d').textContent = new Date(index.at).toLocaleDateString(lang);
+  $('n').textContent = f.reduce((s, x) => s + x.n, 0).toLocaleString(lang);
+  $('j').textContent = f.length;
+  $('d').textContent = new Date(index.at).toLocaleDateString(lang);
 }
 function set(l) {
   lang = P[l] ? l : 'en';
   const p = P[lang], h = render(p, esc);
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'yi' ? 'rtl' : 'ltr';
-  document.title = ${JSON.stringify(c.name).replace(/</g, '\\u003c')} + ' — ' + p.tagline;
+  document.title = NAME + ' — ' + p.tagline;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = p[e.dataset.t];
+  for (const e of document.querySelectorAll('[data-f]')) e.textContent = p.f[e.dataset.f];
   for (const e of document.querySelectorAll('[data-h]')) e.innerHTML = h[e.dataset.h];
-  document.getElementById('lang').value = lang;
-  stats();
+  $('lang').value = lang;
+  reveal(); stats();
 }
+const seen = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } })) : null;
+function reveal() { for (const e of document.querySelectorAll('.rv:not(.in)')) seen ? seen.observe(e) : e.classList.add('in'); }
 // aceeași cheie ca în aplicație, ca limba aleasă să se păstreze
 let saved = null; try { saved = JSON.parse(localStorage.getItem(ID + ':lang')); } catch {}
-document.getElementById('lang').onchange = e => { try { localStorage.setItem(ID + ':lang', JSON.stringify(e.target.value)); } catch {} set(e.target.value); };
+$('lang').onchange = e => { try { localStorage.setItem(ID + ':lang', JSON.stringify(e.target.value)); } catch {} set(e.target.value); };
 set(saved || (navigator.language || 'ro').split('-')[0]);
-fetch(DATA + 'index.json').then(r => r.ok ? r.json() : null).then(i => { index = i; stats(); }).catch(() => {});
+for (const b of document.querySelectorAll('[data-share]')) b.onclick = () => VatraFedi.share(NAME + ' — ' + P[lang].tagline + '\\n${site}\\n#${tag}${tag === 'VatraRO' ? '' : ' #VatraRO'}', lang);
+$('show').onclick = () => VatraFedi.posts(${JSON.stringify(tag)}, $('posts'), lang);
+// harta vie pornește doar la cerere, ca pagina să rămână ușoară
+$('live').onclick = () => { const f = document.createElement('iframe'); f.src = 'app/'; f.title = NAME; f.allow = 'geolocation'; $('live').replaceWith(f); };
+if (DATA) fetch(DATA + 'index.json').then(r => r.ok ? r.json() : null).then(i => { index = i; stats(); }).catch(() => {});
 </script>
 </body>
 </html>
