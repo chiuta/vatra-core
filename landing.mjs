@@ -1,9 +1,11 @@
 // Pagina de prezentare: node landing.mjs <director-aplicație> <ieșire>   (scrie <ieșire>/index.html)
 // Textele comune sunt aici; cele proprii stau în app.json → landing.{ro,en,hu,de,fr}. Apache-2.0 — Alexio.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { LANGS, extra, mergeApp } from './langs.mjs';
 const [dir, out] = process.argv.slice(2);
 if (!dir || !out) { console.error('Utilizare: node landing.mjs <aplicație> <ieșire>'); process.exit(1); }
-const c = JSON.parse(readFileSync(`${dir}/app.json`, 'utf8'));
+const c = mergeApp(JSON.parse(readFileSync(`${dir}/app.json`, 'utf8')), dir);
 
 const T = {
   ro: { _: 'RO', how: 'Cum merge', open: 'Deschide harta', near: 'Cel mai apropiat', places: 'puncte pe hartă', counties: 'județe cu date', updated: 'date actualizate',
@@ -45,9 +47,11 @@ const T = {
 const FAMILY = [['vatra', '🔥', 'VATRA'], ['cismeaua', '🚰', 'CIȘMEAUA'], ['farmacia', '💊', 'FARMACIA'], ['defibrilatorul', '❤️', 'DEFIBRILATORUL'], ['priza', '🔌', 'PRIZA'], ['rampa', '♿', 'RAMPA'], ['scutul', '🛡️', 'SCUTUL'], ['primarul', '🏛️', 'PRIMARUL'], ['banca', '🪑', 'BANCA'], ['bancomatul', '🏧', 'BANCOMATUL'], ['bustul', '🗿', 'BUSTUL'], ['catelul', '🐕', 'CĂȚELUL'], ['cetatea', '🏰', 'CETATEA'], ['ghiseul', '🗂️', 'GHIȘEUL'], ['leaganul', '🛝', 'LEAGĂNUL'], ['peronul', '🚉', 'PERONUL'], ['piata', '🥕', 'PIAȚA'], ['plamanul', '🌳', 'PLĂMÂNUL'], ['pompa', '⛽', 'POMPA'], ['popasul', '⛺', 'POPASUL'], ['posta', '📮', 'POȘTA'], ['raftul', '📚', 'RAFTUL'], ['saua', '🚲', 'ȘAUA'], ['semnul', '🚦', 'SEMNUL'], ['spitalul', '🏥', 'SPITALUL'], ['statia', '🚏', 'STAȚIA'], ['tomberonul', '♻️', 'TOMBERONUL'], ['trecerea', '🚸', 'TRECEREA'], ['troita', '✝️', 'TROIȚA'], ['wifi', '📶', 'WIFI'], ['zidul', '🧱', 'ZIDUL']].map(([id, i, n]) => [id, i, n, `https://${id}.fediverse.ro/`]).concat([['ieri', '📜', 'IERI ȘI AZI', 'https://ieri.fediverse.ro/'], ['tronul', '🚽', 'TRONUL', 'https://tronul.fediverse.ro/'], ['liber', '🅿️', 'LIBER', 'https://liber.fediverse.ro/']]);
 const CITIES = [['București', 44.4361, 26.1027], ['Cluj-Napoca', 46.7712, 23.6236], ['Timișoara', 45.7489, 21.2087], ['Iași', 47.1585, 27.6014], ['Constanța', 44.1733, 28.6383], ['Brașov', 45.6427, 25.5887], ['Craiova', 44.3302, 23.7949], ['Galați', 45.4353, 28.008], ['Oradea', 47.0722, 21.9211], ['Sibiu', 45.7983, 24.1256], ['Ploiești', 44.9286, 26.03], ['Vălenii de Munte', 45.185, 26.04], ['Fundulea', 44.4533, 26.515], ['Mioveni', 44.956, 24.94]];
 
+const here = fileURLToPath(new URL('.', import.meta.url));
+for (const [l, name] of Object.entries(LANGS)) { const t = extra(here, l)?.landing; if (t) T[l] = { _: name, ...t }; else if (T[l]) T[l]._ = name; }
 const esc = s => String(s ?? '').replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[x]);
 const page = Object.fromEntries(Object.entries(T).map(([l, t]) => {
-  const own = c.landing?.[l] ?? c.landing?.ro ?? {}, tr = l === 'ro' ? c : { ...c, ...c.i18n?.[l] };
+  const own = c.landing?.[l] ?? c.landing?.en ?? c.landing?.ro ?? {}, tr = l === 'ro' ? c : { ...c, ...c.i18n?.en, ...c.i18n?.[l] };
   return [l, { ...t, tagline: tr.tagline, headline: own.headline ?? tr.tagline, lead: own.lead ?? '', notice: tr.notice ?? '', reports: Object.values(tr.reports),
     cards: [...(own.cards ?? []), ...(c.mail || c.compare ? t.cards.slice(1) : t.cards)], faq: [...(own.faq ?? []), ...(c.compare ? t.faq.slice(1) : t.faq)],
     ...(c.compare ? { s: t.s.map(([a, b]) => [a, b.replaceAll('OpenStreetMap', 'Wikimedia Commons').replaceAll('az Wikimedia', 'a Wikimedia')]) } : {}) }];
@@ -83,8 +87,7 @@ body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-seri
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:16px 0}
 .brand{font-weight:900;letter-spacing:.06em;margin-right:auto;font-size:1.15em}
-.lang button{border:1px solid #cdd2da;background:#fff;border-radius:99px;padding:6px 10px;font:600 .85em system-ui;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+#lang{border:1px solid #cdd2da;background:#fff;border-radius:99px;padding:8px 12px;font:600 .9em system-ui;cursor:pointer}
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:30px 0}
 h1{font-size:clamp(2.2em,5.5vw,3.8em);line-height:1.06;margin:0 0 14px;letter-spacing:-.02em}
 .lead{font-size:1.2em;color:#4a5160}
@@ -122,7 +125,7 @@ footer{border-top:1px solid #e1e5ea;margin-top:56px;padding:24px 0 44px;color:#6
 </head>
 <body>
 <div class="wrap">
-<nav><span class="brand">${esc(c.icon)} ${esc(c.name)}</span><span class="lang">${Object.entries(page).map(([l, p]) => `<button data-l="${l}" aria-pressed="${l === 'ro'}">${p._}</button>`).join(' ')}</span></nav>
+<nav><span class="brand">${esc(c.icon)} ${esc(c.name)}</span><select id="lang" aria-label="Limbă / Language">${Object.keys(LANGS).filter(l => page[l]).map(l => `<option value="${l}"${l === 'ro' ? ' selected' : ''}>${esc(page[l]._)}</option>`).join('')}</select></nav>
 <p class="notice" ${at('notice')}</p>
 <header class="hero">
 <div>
@@ -158,16 +161,17 @@ function set(l) {
   lang = P[l] ? l : 'en';
   const p = P[lang], h = render(p, esc);
   document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'yi' ? 'rtl' : 'ltr';
   document.title = ${JSON.stringify(c.name).replace(/</g, '\\u003c')} + ' — ' + p.tagline;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = p[e.dataset.t];
   for (const e of document.querySelectorAll('[data-h]')) e.innerHTML = h[e.dataset.h];
-  for (const b of document.querySelectorAll('[data-l]')) b.setAttribute('aria-pressed', b.dataset.l === lang);
+  document.getElementById('lang').value = lang;
   stats();
 }
 // aceeași cheie ca în aplicație, ca limba aleasă să se păstreze
 let saved = null; try { saved = JSON.parse(localStorage.getItem(ID + ':lang')); } catch {}
-for (const b of document.querySelectorAll('[data-l]')) b.onclick = () => { try { localStorage.setItem(ID + ':lang', JSON.stringify(b.dataset.l)); } catch {} set(b.dataset.l); };
-set(saved || (navigator.language || 'ro').slice(0, 2));
+document.getElementById('lang').onchange = e => { try { localStorage.setItem(ID + ':lang', JSON.stringify(e.target.value)); } catch {} set(e.target.value); };
+set(saved || (navigator.language || 'ro').split('-')[0]);
 fetch(DATA + 'index.json').then(r => r.ok ? r.json() : null).then(i => { index = i; stats(); }).catch(() => {});
 </script>
 </body>

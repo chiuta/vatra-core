@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto: Wikimedia Commons · të dhëna nga {d}",
+  "c_compare": "🔀 Krahaso me një foto të sotme",
+  "c_mine": "Atëherë dhe tani",
+  "c_info": "Zgjidh një foto të vjetër (p.sh. nga albumi familjar) dhe një të sotme nga i njëjti vend. Fotot mbeten në telefon.",
+  "c_old": "Foto e vjetër",
+  "c_new": "Foto e sotme",
+  "c_slide": "Rrëshqitësi atëherë – tani",
+  "m_none": "Pika nuk gjendet në një komunë të njohur (ose të dhënat s'kanë mbërritur ende).",
+  "m_noemail": "Nuk njihet e-mail. Telefono ose shiko faqen e internetit.",
+  "m_old": "Kontaktet janë të vitit 2020: kontrollo adresën para se ta dërgosh.",
+  "m_category": "Lloji i problemit",
+  "m_text": "Përshkruaj problemin",
+  "m_name": "Emri yt (i detyrueshëm)",
+  "m_open": "✉️ Hap e-mailin",
+  "m_copy": "📋 Kopjo tekstin",
+  "m_need": "Plotëso përshkrimin dhe emrin.",
+  "m_after": "Bashkëngjit një foto, shto adresën tënde dhe shtyp Dërgo në programin e e-mailit.",
+  "m_copied": "U kopjua.",
+  "m_info": "E-mailin e dërgon vetë ti, i shkruar në rumanisht; aplikacioni nuk dërgon dhe nuk ruan asgjë në asnjë server. Peticionet anonime nuk marrin përgjigje.",
+  "near": "📍 Më i afërti",
+  "add": "Shto një vend",
+  "loading": "Po ngarkohet…",
+  "inview": "{n} vende në pamje",
+  "nodata": "Ende s'ka të dhëna për këtë zonë.",
+  "nofile": "Të dhënat nuk janë të disponueshme për momentin.",
+  "nearnone": "Asgjë e njohur afër.",
+  "noloc": "Pa vendndodhje: lëvize hartën me dorë.",
+  "walk": "~{n} min në këmbë",
+  "opennow": "Hapur tani",
+  "closednow": "Mbyllur tani",
+  "f_open": "Hapur tani",
+  "reported": "raportuar {t}",
+  "noreport": "S'ka raporte të fundit.",
+  "go": "🧭 Më ço atje",
+  "fix": "Korrigjoje në OpenStreetMap",
+  "foot": "Burimi: OpenStreetMap · të dhëna nga {d} · urgjenca: 112",
+  "added": "Shtuar nga përdoruesit",
+  "pending": "Në pritje të konfirmimit",
+  "confirm": "✅ Konfirmoj që ekziston",
+  "consent": "Raporti dërgohet në mënyrë anonime përmes releve publike Nostr: vetëm vendi dhe gjendja e tij, kurrë pozicioni yt. Ta dërgoj?",
+  "place": "Lëvize hartën derisa + të jetë mbi vend, pastaj shtyp përsëri.",
+  "name": "Emri (opsional, shfaqet publikisht)",
+  "send": "Dërgo",
+  "cancel": "Anulo",
+  "addinfo": "Pozicioni dhe emri bëhen publikë. Vendi shfaqet në hartë pas 3 konfirmimeve në të paktën 2 ditë.",
+  "sent": "U dërgua. Faleminderit!",
+  "failed": "Nuk u dërgua dot. Provo më vonë."
+ },
+ "landing": {
+  "how": "Si funksionon",
+  "open": "Hap hartën",
+  "near": "Më i afërti",
+  "places": "vende në hartë",
+  "counties": "qarqe me të dhëna",
+  "updated": "të dhënat u përditësuan",
+  "install": "Instalohet si aplikacion në Android dhe iPhone, direkt nga shfletuesi.",
+  "s": [
+   [
+    "Hap hartën",
+    "Ose shtyp „Më i afërti”. Pozicioni yt përdoret vetëm në telefon."
+   ],
+   [
+    "Shiko hollësitë",
+    "Çfarë thotë OpenStreetMap për vendin dhe çfarë kanë raportuar vizitorët e fundit."
+   ],
+   [
+    "Shko atje",
+    "Një buton hap aplikacionin tënd të navigimit."
+   ],
+   [
+    "Lër një fjalë",
+    "Raporto gjendjen me një prekje, në mënyrë anonime, pa llogari."
+   ]
+  ],
+  "why": "Pse",
+  "cards": [
+   [
+    "➕",
+    "Mungon diçka?",
+    "Shto vendin në hartë. Të gjithë e shohin pas 3 konfirmimeve në të paktën 2 ditë."
+   ],
+   [
+    "🔐",
+    "Pa gjurmim",
+    "Pa llogari, pa reklama. Raporti përmban vetëm vendin dhe gjendjen e tij."
+   ],
+   [
+    "📴",
+    "E instalueshme",
+    "Aplikacioni dhe të dhënat e zonave që ke vizituar mbeten në telefon. Harta e sfondit kërkon internet."
+   ]
+  ],
+  "q": "Pyetje",
+  "faq": [
+   [
+    "Nga vijnë të dhënat?",
+    "Nga OpenStreetMap (© kontribuesit e OSM, ODbL), të shkarkuara automatikisht qark pas qarku. Gabimet mund t'i korrigjosh direkt në OpenStreetMap."
+   ],
+   [
+    "Çfarë del nga telefoni im?",
+    "Aplikacioni nuk e dërgon pozicionin tënd. Harta e sfondit ngarkohet nga serverët e OpenStreetMap, të cilët shohin zonën që po shikon. Raporti dërgohet në mënyrë anonime përmes releve publike Nostr, vetëm pasi të japësh pëlqimin."
+   ],
+   [
+    "Sa kushton?",
+    "Asgjë. Me kod të hapur, Apache-2.0."
+   ]
+  ],
+  "jump": "Kalo te",
+  "code": "Kodi burimor",
+  "family": "Nga e njëjta familje"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Imagines: Wikimedia Commons · data ex {d}",
+  "c_compare": "🔀 Compara cum imagine hodierna",
+  "c_mine": "Tunc et nunc",
+  "c_info": "Elige imaginem veterem (e.g. ex albo familiae) et hodiernam ex eodem loco. Imagines in telephono manent.",
+  "c_old": "Imago vetus",
+  "c_new": "Imago hodierna",
+  "c_slide": "Cursor tunc – nunc",
+  "m_none": "Punctum non est in communi noto (aut data nondum advenerunt).",
+  "m_noemail": "Nulla inscriptio electronica nota. Telephona aut situm inspice.",
+  "m_old": "Inscriptiones anni 2020 sunt: inspice antequam mittas.",
+  "m_category": "Genus difficultatis",
+  "m_text": "Difficultatem describe",
+  "m_name": "Nomen tuum (necessarium)",
+  "m_open": "✉️ Aperi epistulam",
+  "m_copy": "📋 Exscribe textum",
+  "m_need": "Descriptionem et nomen imple.",
+  "m_after": "Imaginem adiunge, inscriptionem domus tuae adde et in programmate epistulari Mitte preme.",
+  "m_copied": "Exscriptum.",
+  "m_info": "Epistulam electronicam tu ipse mittis, lingua Dacoromanica scriptam; applicatio nihil in ullo servitro mittit neque servat. Petitionibus sine nomine non respondetur.",
+  "near": "📍 Proximum",
+  "add": "Adde locum",
+  "loading": "Oneratur…",
+  "inview": "Loci in conspectu: {n}",
+  "nodata": "Nulla adhuc data de hac regione.",
+  "nofile": "Data nunc praesto non sunt.",
+  "nearnone": "Nihil notum in vicinia.",
+  "noloc": "Situs ignotus: tabulam manu move.",
+  "walk": "~{n} min. pedibus",
+  "opennow": "Nunc apertum",
+  "closednow": "Nunc clausum",
+  "f_open": "Nunc apertum",
+  "reported": "nuntiatum {t}",
+  "noreport": "Nullus nuntius recens.",
+  "go": "🧭 Duc me illuc",
+  "fix": "Corrige in OpenStreetMap",
+  "foot": "Fons: OpenStreetMap · data ex {d} · in periculo: 112",
+  "added": "Ab usoribus additum",
+  "pending": "Confirmationem exspectat",
+  "confirm": "✅ Confirmo exstare",
+  "consent": "Nuntius sine nomine per publicos repetitores Nostr mittitur: tantum locus et eius status, numquam situs tuus. Mittamne?",
+  "place": "Move tabulam donec signum + in loco sit, deinde iterum tange.",
+  "name": "Nomen (ad libitum, palam ostenditur)",
+  "send": "Mitte",
+  "cancel": "Desiste",
+  "addinfo": "Situs et nomen publica fiunt. Locus in tabula apparet post 3 confirmationes per saltem 2 dies.",
+  "sent": "Missum. Gratias!",
+  "failed": "Mitti non potuit. Postea iterum conare."
+ },
+ "landing": {
+  "how": "Quomodo fungatur",
+  "open": "Aperi tabulam",
+  "near": "Proximum",
+  "places": "loci in tabula",
+  "counties": "comitatus cum datis",
+  "updated": "data renovata",
+  "install": "Ut applicatio in Android et iPhone ex ipso navigatro instituitur.",
+  "s": [
+   [
+    "Aperi tabulam",
+    "Aut tange “Proximum”. Situs tuus tantum in telephono adhibetur."
+   ],
+   [
+    "Vide singula",
+    "Quid OpenStreetMap de loco dicat et quid recentes visitatores nuntiaverint."
+   ],
+   [
+    "Perge illuc",
+    "Uno tactu applicatio itineraria aperitur."
+   ],
+   [
+    "Verbum relinque",
+    "Statum uno tactu nuntia, sine nomine, sine ratione."
+   ]
+  ],
+  "why": "Cur",
+  "cards": [
+   [
+    "➕",
+    "Aliquid deest?",
+    "Adde locum in tabula. Omnibus apparet post 3 confirmationes per saltem 2 dies."
+   ],
+   [
+    "🔐",
+    "Nulla vestigatio",
+    "Nullae rationes, nulla praeconia. Nuntius tantum locum et eius statum continet."
+   ],
+   [
+    "📴",
+    "Institui potest",
+    "Applicatio et data regionum iam visitatarum in telephono manent. Tabula subiecta interrete requirit."
+   ]
+  ],
+  "q": "Quaestiones",
+  "faq": [
+   [
+    "Unde data veniunt?",
+    "Ex OpenStreetMap (© OSM contributors, ODbL), sua sponte per singulos comitatus deprompta. Errores in ipso OpenStreetMap corrigere potes."
+   ],
+   [
+    "Quid ex telephono meo exit?",
+    "Applicatio situm tuum non mittit. Tabula subiecta ex servitris OpenStreetMap oneratur, qui regionem a te spectatam vident. Nuntius sine nomine per publicos repetitores Nostr it, tantum te consentiente."
+   ],
+   [
+    "Quanti constat?",
+    "Nihili. Fons apertus, Apache-2.0."
+   ]
+  ],
+  "jump": "Sali ad",
+  "code": "Codex fontalis",
+  "family": "Eadem familia"
+ }
+}

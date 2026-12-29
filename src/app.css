@@ -29,3 +29,5 @@ input,select,textarea{width:100%;margin-top:8px;box-sizing:border-box;padding:10
 .frame{position:relative;margin-top:10px;border-radius:12px;overflow:hidden}
 .frame img{display:block;width:100%}.frame .then{position:absolute;inset:0;height:100%;object-fit:cover}
 .cmp input[type=range]{width:100%}
+header{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#lang{margin:0;width:auto;max-width:9.5em;flex:none}

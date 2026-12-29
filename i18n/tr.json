@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotoğraflar: Wikimedia Commons · veri tarihi: {d}",
+  "c_compare": "🔀 Bugünkü fotoğrafla karşılaştır",
+  "c_mine": "Dün ve bugün",
+  "c_info": "Eski bir fotoğraf (örneğin aile albümünden) ve aynı noktadan bugün çekilmiş bir fotoğraf seç. Fotoğraflar telefonda kalır.",
+  "c_old": "Eski fotoğraf",
+  "c_new": "Bugünkü fotoğraf",
+  "c_slide": "Dün – bugün kaydırıcısı",
+  "m_none": "Nokta bilinen bir belde içinde değil (ya da veriler henüz gelmedi).",
+  "m_noemail": "Bilinen e-posta yok. Ara ya da web sitesine bak.",
+  "m_old": "İletişim bilgileri 2020 tarihli: göndermeden önce adresi kontrol et.",
+  "m_category": "Sorun türü",
+  "m_text": "Sorunu anlat",
+  "m_name": "Adın (zorunlu)",
+  "m_open": "✉️ E-postayı aç",
+  "m_copy": "📋 Metni kopyala",
+  "m_need": "Açıklamayı ve adını yaz.",
+  "m_after": "Bir fotoğraf ekle, adresini yaz ve e-posta programında Gönder'e bas.",
+  "m_copied": "Kopyalandı.",
+  "m_info": "E-postayı sen gönderirsin, metin Rumence yazılır; uygulama hiçbir sunucuya bir şey göndermez ve saklamaz. İsimsiz dilekçelere yanıt verilmez.",
+  "near": "📍 En yakın",
+  "add": "Yer ekle",
+  "loading": "Yükleniyor…",
+  "inview": "Görünümde {n} yer",
+  "nodata": "Bu bölge için henüz veri yok.",
+  "nofile": "Veriler şu anda kullanılamıyor.",
+  "nearnone": "Yakında bilinen bir şey yok.",
+  "noloc": "Konum yok: haritayı elle kaydır.",
+  "walk": "Yürüyerek ~{n} dk",
+  "opennow": "Şu an açık",
+  "closednow": "Şu an kapalı",
+  "f_open": "Şu an açık",
+  "reported": "bildirim: {t}",
+  "noreport": "Yakın zamanda bildirim yok.",
+  "go": "🧭 Beni oraya götür",
+  "fix": "OpenStreetMap'te düzelt",
+  "foot": "Kaynak: OpenStreetMap · veri tarihi: {d} · acil durum: 112",
+  "added": "Kullanıcıların eklediği",
+  "pending": "Onay bekliyor",
+  "confirm": "✅ Var olduğunu onaylıyorum",
+  "consent": "Bildirim, herkese açık Nostr aktarıcıları üzerinden anonim gönderilir: yalnızca yer ve durumu, konumun asla. Gönderilsin mi?",
+  "place": "+ işareti yerin üzerine gelene kadar haritayı kaydır, sonra tekrar dokun.",
+  "name": "Ad (isteğe bağlı, herkese görünür)",
+  "send": "Gönder",
+  "cancel": "Vazgeç",
+  "addinfo": "Konum ve ad herkese açık olur. Yer, en az 2 farklı günde 3 onay aldıktan sonra haritada görünür.",
+  "sent": "Gönderildi. Teşekkürler!",
+  "failed": "Gönderilemedi. Daha sonra tekrar dene."
+ },
+ "landing": {
+  "how": "Nasıl çalışır",
+  "open": "Haritayı aç",
+  "near": "En yakın",
+  "places": "haritadaki yer",
+  "counties": "verisi olan il",
+  "updated": "veriler güncellendi",
+  "install": "Android ve iPhone'a doğrudan tarayıcıdan uygulama olarak kurulur.",
+  "s": [
+   [
+    "Haritayı aç",
+    "Ya da “En yakın”a dokun. Konumun yalnızca telefonda kullanılır."
+   ],
+   [
+    "Ayrıntılara bak",
+    "OpenStreetMap'in yer hakkında söyledikleri ve son ziyaretçilerin bildirdikleri."
+   ],
+   [
+    "Oraya git",
+    "Tek düğme navigasyon uygulamanı açar."
+   ],
+   [
+    "Haber bırak",
+    "Durumu tek dokunuşla, anonim olarak, hesap açmadan bildir."
+   ]
+  ],
+  "why": "Neden",
+  "cards": [
+   [
+    "➕",
+    "Eksik bir şey mi var?",
+    "Yeri haritaya ekle. En az 2 farklı günde 3 onaydan sonra herkes görür."
+   ],
+   [
+    "🔐",
+    "Takip yok",
+    "Hesap yok, reklam yok. Bildirimde yalnızca yer ve durumu bulunur."
+   ],
+   [
+    "📴",
+    "Kurulabilir",
+    "Uygulama ve ziyaret ettiğin bölgelerin verileri telefonda kalır. Arka plan haritası internet ister."
+   ]
+  ],
+  "q": "Sorular",
+  "faq": [
+   [
+    "Veriler nereden geliyor?",
+    "OpenStreetMap'ten (© OSM katkıcıları, ODbL); il il otomatik indirilir. Hataları doğrudan OpenStreetMap'te düzeltebilirsin."
+   ],
+   [
+    "Telefonumdan ne çıkıyor?",
+    "Uygulama konumunu göndermez. Arka plan haritası, baktığın bölgeyi gören OpenStreetMap sunucularından yüklenir. Bildirim, yalnızca sen onayladıktan sonra, herkese açık Nostr aktarıcıları üzerinden anonim gider."
+   ],
+   [
+    "Ücreti ne?",
+    "Ücretsiz. Açık kaynak, Apache-2.0."
+   ]
+  ],
+  "jump": "Şuraya geç",
+  "code": "Kaynak kodu",
+  "family": "Aynı aileden"
+ }
+}

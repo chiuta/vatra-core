@@ -1,0 +1,15 @@
+// Limbile familiei (aceleași 30 ca pe chiuta.ro) și încărcarea traducerilor. Apache-2.0 — Alexio.
+import { existsSync, readFileSync } from 'node:fs';
+export const LANGS = { ro: 'Română', en: 'English', fr: 'Français', it: 'Italiano', es: 'Español', pt: 'Português', de: 'Deutsch', hu: 'Magyar', uk: 'Українська', ru: 'Русский', bg: 'Български', sr: 'Српски', mk: 'Македонски', pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hr: 'Hrvatski', sq: 'Shqip', el: 'Ελληνικά', hy: 'Հայերեն', tr: 'Türkçe', crh: 'Qırımtatarca', rmy: 'Romani', rue: 'Русиньскый', yi: 'ייִדיש', eo: 'Esperanto', la: 'Latina', ja: '日本語', ko: '한국어', zh: '中文' };
+// <dir>/i18n/<limbă>.json, dacă există
+export const extra = (dir, l) => existsSync(`${dir}/i18n/${l}.json`) ? JSON.parse(readFileSync(`${dir}/i18n/${l}.json`, 'utf8')) : null;
+export function mergeApp(c, dir) {
+  for (const l of Object.keys(LANGS)) {
+    const x = extra(dir, l);
+    if (!x) continue;
+    const { landing, ...own } = x;
+    (c.i18n ??= {})[l] = own;
+    if (landing) (c.landing ??= {})[l] = landing;
+  }
+  return c;
+}

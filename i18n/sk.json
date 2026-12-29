@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotky: Wikimedia Commons · údaje z {d}",
+  "c_compare": "🔀 Porovnať s dnešnou fotkou",
+  "c_mine": "Vtedy a teraz",
+  "c_info": "Vyber starú fotku (napríklad z rodinného albumu) a dnešnú z toho istého miesta. Fotky zostávajú v telefóne.",
+  "c_old": "Stará fotka",
+  "c_new": "Dnešná fotka",
+  "c_slide": "Posuvník vtedy – teraz",
+  "m_none": "Bod neleží v žiadnej známej obci (alebo údaje ešte neprišli).",
+  "m_noemail": "E-mail nepoznáme. Zavolaj alebo pozri na web.",
+  "m_old": "Kontakty sú z roku 2020: pred odoslaním si over adresu.",
+  "m_category": "Druh problému",
+  "m_text": "Opíš problém",
+  "m_name": "Tvoje meno (povinné)",
+  "m_open": "✉️ Otvoriť e-mail",
+  "m_copy": "📋 Kopírovať text",
+  "m_need": "Vyplň opis a svoje meno.",
+  "m_after": "Prilož fotku, doplň svoju adresu a v e-mailovom programe stlač Odoslať.",
+  "m_copied": "Skopírované.",
+  "m_info": "E-mail posielaš ty a je napísaný po rumunsky; aplikácia nič neposiela ani neukladá na žiadny server. Na anonymné podania sa neodpovedá.",
+  "near": "📍 Najbližšie",
+  "add": "Pridať miesto",
+  "loading": "Načítava sa…",
+  "inview": "Miest v zobrazení: {n}",
+  "nodata": "Pre túto oblasť zatiaľ nie sú údaje.",
+  "nofile": "Údaje sú momentálne nedostupné.",
+  "nearnone": "V okolí nič nepoznáme.",
+  "noloc": "Bez polohy: posuň mapu ručne.",
+  "walk": "~{n} min pešo",
+  "opennow": "Teraz otvorené",
+  "closednow": "Teraz zatvorené",
+  "f_open": "Teraz otvorené",
+  "reported": "nahlásené {t}",
+  "noreport": "Žiadne nedávne hlásenie.",
+  "go": "🧭 Zaveď ma tam",
+  "fix": "Opraviť v OpenStreetMap",
+  "foot": "Zdroj: OpenStreetMap · údaje z {d} · tiesňová linka: 112",
+  "added": "Pridané používateľmi",
+  "pending": "Čaká na potvrdenie",
+  "confirm": "✅ Potvrdzujem, že existuje",
+  "consent": "Hlásenie sa posiela anonymne cez verejné relé Nostr: iba miesto a jeho stav, nikdy tvoja poloha. Odoslať?",
+  "place": "Posúvaj mapu, kým nebude + na danom mieste, potom ťukni znova.",
+  "name": "Názov (nepovinný, zobrazí sa verejne)",
+  "send": "Odoslať",
+  "cancel": "Zrušiť",
+  "addinfo": "Poloha a názov budú verejné. Miesto sa na mape zobrazí po 3 potvrdeniach aspoň v 2 rôznych dňoch.",
+  "sent": "Odoslané. Ďakujeme!",
+  "failed": "Nepodarilo sa odoslať. Skús to neskôr."
+ },
+ "landing": {
+  "how": "Ako to funguje",
+  "open": "Otvoriť mapu",
+  "near": "Najbližšie",
+  "places": "miest na mape",
+  "counties": "žúp s údajmi",
+  "updated": "údaje aktualizované",
+  "install": "Nainštaluje sa ako aplikácia na Android aj iPhone, priamo z prehliadača.",
+  "s": [
+   [
+    "Otvor mapu",
+    "Alebo ťukni na „Najbližšie“. Tvoja poloha sa používa iba v telefóne."
+   ],
+   [
+    "Pozri podrobnosti",
+    "Čo o mieste hovorí OpenStreetMap a čo nahlásili poslední návštevníci."
+   ],
+   [
+    "Choď tam",
+    "Jedno tlačidlo otvorí tvoju navigáciu."
+   ],
+   [
+    "Nechaj odkaz",
+    "Nahlás stav jedným ťuknutím, anonymne a bez účtu."
+   ]
+  ],
+  "why": "Prečo",
+  "cards": [
+   [
+    "➕",
+    "Niečo chýba?",
+    "Pridaj miesto na mapu. Všetkým sa zobrazí po 3 potvrdeniach aspoň v 2 rôznych dňoch."
+   ],
+   [
+    "🔐",
+    "Žiadne sledovanie",
+    "Žiadne účty, žiadne reklamy. Hlásenie obsahuje iba miesto a jeho stav."
+   ],
+   [
+    "📴",
+    "Dá sa nainštalovať",
+    "Aplikácia a údaje o navštívených oblastiach zostávajú v telefóne. Mapový podklad potrebuje internet."
+   ]
+  ],
+  "q": "Otázky",
+  "faq": [
+   [
+    "Odkiaľ sú údaje?",
+    "Z OpenStreetMap (© prispievatelia OSM, ODbL), sťahujú sa automaticky župu po župe. Chyby môžeš opraviť priamo v OpenStreetMap."
+   ],
+   [
+    "Čo odchádza z môjho telefónu?",
+    "Aplikácia tvoju polohu neposiela. Mapový podklad sa načítava zo serverov OpenStreetMap, ktoré vidia oblasť, ktorú si prezeráš. Hlásenie odchádza anonymne cez verejné relé Nostr, a to iba s tvojím súhlasom."
+   ],
+   [
+    "Koľko to stojí?",
+    "Nič. Otvorený kód, Apache-2.0."
+   ]
+  ],
+  "jump": "Prejsť na",
+  "code": "Zdrojový kód",
+  "family": "Z tej istej rodiny"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotky: Wikimedia Commons · data z {d}",
+  "c_compare": "🔀 Porovnat s dnešní fotkou",
+  "c_mine": "Tehdy a dnes",
+  "c_info": "Vyberte starou fotku (třeba z rodinného alba) a dnešní ze stejného místa. Fotky zůstávají v telefonu.",
+  "c_old": "Stará fotka",
+  "c_new": "Dnešní fotka",
+  "c_slide": "Posuvník tehdy – dnes",
+  "m_none": "Bod neleží v žádné známé obci (nebo ještě nedorazila data).",
+  "m_noemail": "E-mail neznáme. Zavolejte nebo se podívejte na web.",
+  "m_old": "Kontakty jsou z roku 2020: před odesláním ověřte adresu.",
+  "m_category": "Typ problému",
+  "m_text": "Popište problém",
+  "m_name": "Vaše jméno (povinné)",
+  "m_open": "✉️ Otevřít e-mail",
+  "m_copy": "📋 Kopírovat text",
+  "m_need": "Vyplňte popis a své jméno.",
+  "m_after": "Přiložte fotku, doplňte svou adresu a v poštovním programu stiskněte Odeslat.",
+  "m_copied": "Zkopírováno.",
+  "m_info": "E-mail odesíláte vy a je napsaný rumunsky; aplikace nic neposílá ani neukládá na žádný server. Na anonymní petice se neodpovídá.",
+  "near": "📍 Nejbližší",
+  "add": "Přidat místo",
+  "loading": "Načítání…",
+  "inview": "Míst v zobrazení: {n}",
+  "nodata": "Pro tuto oblast zatím nejsou data.",
+  "nofile": "Data teď nejsou dostupná.",
+  "nearnone": "V okolí nic známého.",
+  "noloc": "Poloha není k dispozici: posuňte mapu ručně.",
+  "walk": "~{n} min pěšky",
+  "opennow": "Teď otevřeno",
+  "closednow": "Teď zavřeno",
+  "f_open": "Teď otevřeno",
+  "reported": "nahlášeno {t}",
+  "noreport": "Žádné nedávné hlášení.",
+  "go": "🧭 Navigovat",
+  "fix": "Opravit v OpenStreetMap",
+  "foot": "Zdroj: OpenStreetMap · data z {d} · tísňová linka: 112",
+  "added": "Přidáno uživateli",
+  "pending": "Čeká na potvrzení",
+  "confirm": "✅ Potvrzuji, že existuje",
+  "consent": "Hlášení se posílá anonymně přes veřejné relaye Nostr: jen místo a jeho stav, nikdy vaše poloha. Odeslat?",
+  "place": "Posuňte mapu tak, aby značka + byla na místě, a klepněte znovu.",
+  "name": "Název (nepovinný, zobrazí se veřejně)",
+  "send": "Odeslat",
+  "cancel": "Zrušit",
+  "addinfo": "Poloha a název budou veřejné. Místo se na mapě objeví po 3 potvrzeních alespoň ve 2 různých dnech.",
+  "sent": "Odesláno. Děkujeme!",
+  "failed": "Odeslání se nezdařilo. Zkuste to později."
+ },
+ "landing": {
+  "how": "Jak to funguje",
+  "open": "Otevřít mapu",
+  "near": "Nejbližší",
+  "places": "míst na mapě",
+  "counties": "žup s daty",
+  "updated": "aktualizace dat",
+  "install": "Nainstaluje se jako aplikace na Android i iPhone přímo z prohlížeče.",
+  "s": [
+   [
+    "Otevřete mapu",
+    "Nebo klepněte na „Nejbližší“. Vaše poloha se používá jen v telefonu."
+   ],
+   [
+    "Podívejte se na detaily",
+    "Co o místě říká OpenStreetMap a co nahlásili poslední návštěvníci."
+   ],
+   [
+    "Vydejte se tam",
+    "Jedno tlačítko otevře vaši navigační aplikaci."
+   ],
+   [
+    "Dejte vědět",
+    "Nahlaste stav jedním klepnutím, anonymně a bez účtu."
+   ]
+  ],
+  "why": "Proč",
+  "cards": [
+   [
+    "➕",
+    "Něco chybí?",
+    "Přidejte místo na mapu. Všem se zobrazí po 3 potvrzeních alespoň ve 2 různých dnech."
+   ],
+   [
+    "🔐",
+    "Bez sledování",
+    "Žádné účty, žádné reklamy. Hlášení obsahuje jen místo a jeho stav."
+   ],
+   [
+    "📴",
+    "Instalovatelná",
+    "Aplikace a data navštívených oblastí zůstávají v telefonu. Mapový podklad potřebuje internet."
+   ]
+  ],
+  "q": "Otázky",
+  "faq": [
+   [
+    "Odkud jsou data?",
+    "Z OpenStreetMap (© přispěvatelé OSM, ODbL), stahují se automaticky po jednotlivých župách. Chyby můžete opravit přímo v OpenStreetMap."
+   ],
+   [
+    "Co odchází z mého telefonu?",
+    "Aplikace vaši polohu neodesílá. Mapový podklad se načítá ze serverů OpenStreetMap, které vidí zobrazenou oblast. Hlášení odchází anonymně přes veřejné relaye Nostr, a to jen s vaším souhlasem."
+   ],
+   [
+    "Kolik to stojí?",
+    "Nic. Otevřený kód, Apache-2.0."
+   ]
+  ],
+  "jump": "Přejít na",
+  "code": "Zdrojový kód",
+  "family": "Ze stejné rodiny"
+ }
+}

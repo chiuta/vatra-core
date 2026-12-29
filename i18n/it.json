@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto: Wikimedia Commons · dati del {d}",
+  "c_compare": "🔀 Confronta con una foto di oggi",
+  "c_mine": "Ieri e oggi",
+  "c_info": "Scegli una foto vecchia (per esempio dall’album di famiglia) e una di oggi, scattata dallo stesso punto. Le foto restano sul telefono.",
+  "c_old": "Foto vecchia",
+  "c_new": "Foto di oggi",
+  "c_slide": "Cursore ieri – oggi",
+  "m_none": "Il punto non è in un comune noto (o i dati non sono ancora arrivati).",
+  "m_noemail": "Nessuna e-mail nota. Chiama o controlla il sito.",
+  "m_old": "I contatti risalgono al 2020: verifica l’indirizzo prima di inviare.",
+  "m_category": "Tipo di problema",
+  "m_text": "Descrivi il problema",
+  "m_name": "Il tuo nome (obbligatorio)",
+  "m_open": "✉️ Apri l’e-mail",
+  "m_copy": "📋 Copia il testo",
+  "m_need": "Compila la descrizione e il tuo nome.",
+  "m_after": "Allega una foto, aggiungi il tuo indirizzo e premi Invia nel programma di posta.",
+  "m_copied": "Copiato.",
+  "m_info": "L’e-mail la invii tu, ed è scritta in romeno; l’app non invia e non conserva nulla su alcun server. Le petizioni anonime non ricevono risposta.",
+  "near": "📍 Il più vicino",
+  "add": "Aggiungi un luogo",
+  "loading": "Caricamento…",
+  "inview": "{n} luoghi nella vista",
+  "nodata": "Ancora nessun dato per questa zona.",
+  "nofile": "I dati non sono disponibili al momento.",
+  "nearnone": "Niente di noto nelle vicinanze.",
+  "noloc": "Posizione assente: sposta la mappa a mano.",
+  "walk": "~{n} min a piedi",
+  "opennow": "Aperto ora",
+  "closednow": "Chiuso ora",
+  "f_open": "Aperto ora",
+  "reported": "segnalato {t}",
+  "noreport": "Nessuna segnalazione recente.",
+  "go": "🧭 Portami lì",
+  "fix": "Correggi in OpenStreetMap",
+  "foot": "Fonte: OpenStreetMap · dati del {d} · emergenze: 112",
+  "added": "Aggiunto dagli utenti",
+  "pending": "In attesa di conferma",
+  "confirm": "✅ Confermo che c’è",
+  "consent": "La segnalazione viene inviata in forma anonima tramite relay pubblici Nostr: solo il luogo e il suo stato, mai la tua posizione. Inviare?",
+  "place": "Sposta la mappa finché il + è sul luogo, poi tocca di nuovo.",
+  "name": "Nome (facoltativo, visibile a tutti)",
+  "send": "Invia",
+  "cancel": "Annulla",
+  "addinfo": "La posizione e il nome diventano pubblici. Il luogo compare sulla mappa dopo 3 conferme in almeno 2 giorni.",
+  "sent": "Inviato. Grazie!",
+  "failed": "Invio non riuscito. Riprova più tardi."
+ },
+ "landing": {
+  "how": "Come funziona",
+  "open": "Apri la mappa",
+  "near": "Il più vicino",
+  "places": "luoghi sulla mappa",
+  "counties": "distretti con dati",
+  "updated": "dati aggiornati",
+  "install": "Si installa come app su Android e iPhone, direttamente dal browser.",
+  "s": [
+   [
+    "Apri la mappa",
+    "Oppure tocca “Il più vicino”. La tua posizione è usata solo sul telefono."
+   ],
+   [
+    "Guarda i dettagli",
+    "Cosa dice OpenStreetMap del luogo e cosa hanno segnalato i visitatori recenti."
+   ],
+   [
+    "Vai lì",
+    "Un pulsante apre la tua app di navigazione."
+   ],
+   [
+    "Lascia un avviso",
+    "Segnala lo stato con un tocco, in forma anonima, senza account."
+   ]
+  ],
+  "why": "Perché",
+  "cards": [
+   [
+    "➕",
+    "Manca qualcosa?",
+    "Aggiungi il luogo sulla mappa. Tutti lo vedono dopo 3 conferme in almeno 2 giorni."
+   ],
+   [
+    "🔐",
+    "Nessun tracciamento",
+    "Niente account, niente pubblicità. Una segnalazione contiene solo il luogo e il suo stato."
+   ],
+   [
+    "📴",
+    "Installabile",
+    "L’app e i dati delle zone visitate restano sul telefono. La mappa di sfondo richiede internet."
+   ]
+  ],
+  "q": "Domande",
+  "faq": [
+   [
+    "Da dove vengono i dati?",
+    "Da OpenStreetMap (© contributori OSM, ODbL), scaricati automaticamente distretto per distretto. Puoi correggere gli errori direttamente in OpenStreetMap."
+   ],
+   [
+    "Cosa esce dal mio telefono?",
+    "L’app non invia la tua posizione. La mappa di sfondo viene caricata dai server di OpenStreetMap, che vedono l’area che guardi. Una segnalazione parte in forma anonima tramite relay pubblici Nostr, solo dopo il tuo consenso."
+   ],
+   [
+    "Quanto costa?",
+    "Niente. Codice aperto, Apache-2.0."
+   ]
+  ],
+  "jump": "Vai a",
+  "code": "Codice sorgente",
+  "family": "Stessa famiglia"
+ }
+}

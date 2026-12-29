@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Resimler: Wikimedia Commons · malümat: {d}",
+  "c_compare": "🔀 Bugünki resimnen teñeştir",
+  "c_mine": "O vaqıt ve şimdi",
+  "c_info": "Eski bir resim (meselâ, aile albomından) ve aynı yerden bugünki bir resim sayla. Resimler telefonda qala.",
+  "c_old": "Eski resim",
+  "c_new": "Bugünki resim",
+  "c_slide": "O vaqıt – şimdi sürgüsi",
+  "m_none": "Noqta belli bir köy-qasabada degil (yaki malümat daa kelmedi).",
+  "m_noemail": "Belli e-mail yoq. Telefon et yaki saytqa baq.",
+  "m_old": "Bağlantı malümatı 2020 senesinden: yollamazdan evel adresni teşker.",
+  "m_category": "Problema çeşiti",
+  "m_text": "Problemanı añlat",
+  "m_name": "Adıñ (mecburiy)",
+  "m_open": "✉️ E-mailni aç",
+  "m_copy": "📋 Metinni kopiyala",
+  "m_need": "Tasvirni ve adıñnı yaz.",
+  "m_after": "Bir resim qoş, adresiñni yaz ve poçta programmañda Yolla tüymesine bas.",
+  "m_copied": "Kopiyalandı.",
+  "m_info": "E-mailni sen yollaysıñ, o rumın tilinde yazıla; programma iç bir serverge bir şey yollamay ve saqlamay. Adsız muracaatlarğa cevap berilmey.",
+  "near": "📍 Eñ yaqını",
+  "add": "Yer qoş",
+  "loading": "Yüklene…",
+  "inview": "Körünişte {n} yer",
+  "nodata": "Bu rayon içün daa malümat yoq.",
+  "nofile": "Malümat şimdilik mevcut degil.",
+  "nearnone": "Yaqında belli bir şey yoq.",
+  "noloc": "Yer belgilenmedi: haritanı elnen çek.",
+  "walk": "yayan ~{n} daqqa",
+  "opennow": "Şimdi açıq",
+  "closednow": "Şimdi qapalı",
+  "f_open": "Şimdi açıq",
+  "reported": "{t} bildirildi",
+  "noreport": "Soñki vaqıtta haber yoq.",
+  "go": "🧭 Meni anda alıp bar",
+  "fix": "OpenStreetMap'te tüzet",
+  "foot": "Menba: OpenStreetMap · malümat: {d} · aşığıç hal: 112",
+  "added": "Qullanıcılar qoşqan",
+  "pending": "Tasdıq beklene",
+  "confirm": "✅ Bar olğanını tasdıqlayım",
+  "consent": "Haber umumiy Nostr releleri vastasınen adsız yollana: yalıñız yer ve onıñ alı, seniñ turğan yeriñ iç bir vaqıt. Yollayımmı?",
+  "place": "+ işareti yerniñ üstünde turğance haritanı çek, soñra kene bas.",
+  "name": "Ad (istesen, er kes körer)",
+  "send": "Yolla",
+  "cancel": "Vazgeç",
+  "addinfo": "Yer ve ad umumğa açıq ola. Yer haritada eñ azı 2 ayrı künde 3 tasdıqtan soñ peyda ola.",
+  "sent": "Yollandı. Sağ ol!",
+  "failed": "Yollap olmadı. Soñra tekrar tırış."
+ },
+ "landing": {
+  "how": "Nasıl çalışa",
+  "open": "Haritanı aç",
+  "near": "Eñ yaqını",
+  "places": "haritada yer",
+  "counties": "malümatlı vilâyet",
+  "updated": "malümat yañartıldı",
+  "install": "Android ve iPhone'da doğrudan brauzerden programma kibi qurula.",
+  "s": [
+   [
+    "Haritanı aç",
+    "Yaki “Eñ yaqını” tüymesine bas. Turğan yeriñ tek telefonda qullanıla."
+   ],
+   [
+    "Tafsilâtnı kör",
+    "OpenStreetMap yer aqqında ne ayta ve soñki kelgenler ne bildirgen."
+   ],
+   [
+    "Anda bar",
+    "Bir tüyme yol kösterici programmañnı aça."
+   ],
+   [
+    "Bir söz qaldır",
+    "Alını bir basuvnen bildir, adsız, esapsız."
+   ]
+  ],
+  "why": "Niçün",
+  "cards": [
+   [
+    "➕",
+    "Bir şey eksikmi?",
+    "Yerni haritağa qoş. Eñ azı 2 ayrı künde 3 tasdıqtan soñ er kes körer."
+   ],
+   [
+    "🔐",
+    "Taqip yoq",
+    "Esap yoq, reklama yoq. Haberde tek yer ve onıñ alı bar."
+   ],
+   [
+    "📴",
+    "Qurula",
+    "Programma ve kirgen rayonlarıñnıñ malümatı telefonda qala. Arqa haritağa internet kerek."
+   ]
+  ],
+  "q": "Sualler",
+  "faq": [
+   [
+    "Malümat qaydan kele?",
+    "OpenStreetMap'ten (© OSM iştirakçileri, ODbL), vilâyet-vilâyet avtomatik endirile. Hatalarnı doğrudan OpenStreetMap'te tüzetip olasıñ."
+   ],
+   [
+    "Telefonımdan ne çıqa?",
+    "Programma turğan yeriñni yollamay. Arqa harita OpenStreetMap serverlerinden yüklene, olar baqqan rayonıñnı köre. Haber umumiy Nostr releleri vastasınen adsız kete, tek sen razı olsañ."
+   ],
+   [
+    "Fiyatı nasıl?",
+    "Parasız. Açıq kod, Apache-2.0."
+   ]
+  ],
+  "jump": "Keç:",
+  "code": "Menba kodu",
+  "family": "Aynı aile"
+ }
+}

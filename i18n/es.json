@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotos: Wikimedia Commons · datos del {d}",
+  "c_compare": "🔀 Comparar con una foto de hoy",
+  "c_mine": "Antes y ahora",
+  "c_info": "Elige una foto antigua (por ejemplo, del álbum familiar) y una de hoy del mismo sitio. Las fotos se quedan en el teléfono.",
+  "c_old": "Foto antigua",
+  "c_new": "Foto de hoy",
+  "c_slide": "Deslizador antes – ahora",
+  "m_none": "El punto no está en ningún municipio conocido (o los datos aún no han llegado).",
+  "m_noemail": "No se conoce ningún correo. Llama o consulta la web.",
+  "m_old": "Los contactos son de 2020: comprueba la dirección antes de enviar.",
+  "m_category": "Tipo de problema",
+  "m_text": "Describe el problema",
+  "m_name": "Tu nombre (obligatorio)",
+  "m_open": "✉️ Abrir el correo",
+  "m_copy": "📋 Copiar el texto",
+  "m_need": "Escribe la descripción y tu nombre.",
+  "m_after": "Adjunta una foto, añade tu dirección y pulsa Enviar en tu programa de correo.",
+  "m_copied": "Copiado.",
+  "m_info": "El correo lo envías tú, redactado en rumano; la aplicación no envía ni guarda nada en ningún servidor. Las peticiones anónimas no reciben respuesta.",
+  "near": "📍 Más cercano",
+  "add": "Añadir un lugar",
+  "loading": "Cargando…",
+  "inview": "{n} lugares a la vista",
+  "nodata": "Aún no hay datos de esta zona.",
+  "nofile": "Los datos no están disponibles ahora mismo.",
+  "nearnone": "No se conoce nada cerca.",
+  "noloc": "Sin ubicación: mueve el mapa a mano.",
+  "walk": "~{n} min a pie",
+  "opennow": "Abierto ahora",
+  "closednow": "Cerrado ahora",
+  "f_open": "Abierto ahora",
+  "reported": "informado {t}",
+  "noreport": "Sin avisos recientes.",
+  "go": "🧭 Llévame allí",
+  "fix": "Corregir en OpenStreetMap",
+  "foot": "Fuente: OpenStreetMap · datos del {d} · emergencias: 112",
+  "added": "Añadido por usuarios",
+  "pending": "Pendiente de confirmación",
+  "confirm": "✅ Confirmo que existe",
+  "consent": "El aviso se envía de forma anónima por relés públicos de Nostr: solo el lugar y su estado, nunca tu posición. ¿Enviar?",
+  "place": "Mueve el mapa hasta que el + quede sobre el lugar y vuelve a tocar.",
+  "name": "Nombre (opcional, se muestra en público)",
+  "send": "Enviar",
+  "cancel": "Cancelar",
+  "addinfo": "La posición y el nombre se hacen públicos. El lugar aparece en el mapa tras 3 confirmaciones en al menos 2 días.",
+  "sent": "Enviado. ¡Gracias!",
+  "failed": "No se pudo enviar. Inténtalo más tarde."
+ },
+ "landing": {
+  "how": "Cómo funciona",
+  "open": "Abrir el mapa",
+  "near": "Más cercano",
+  "places": "lugares en el mapa",
+  "counties": "distritos con datos",
+  "updated": "datos actualizados",
+  "install": "Se instala como app en Android y iPhone, directamente desde el navegador.",
+  "s": [
+   [
+    "Abre el mapa",
+    "O toca «Más cercano». Tu posición solo se usa en el teléfono."
+   ],
+   [
+    "Mira los detalles",
+    "Lo que dice OpenStreetMap del lugar y lo que han contado visitantes recientes."
+   ],
+   [
+    "Ve hasta allí",
+    "Un botón abre tu app de navegación."
+   ],
+   [
+    "Deja un aviso",
+    "Informa del estado con un toque, de forma anónima y sin cuenta."
+   ]
+  ],
+  "why": "Por qué",
+  "cards": [
+   [
+    "➕",
+    "¿Falta algo?",
+    "Añade el lugar al mapa. Todos lo verán tras 3 confirmaciones en al menos 2 días."
+   ],
+   [
+    "🔐",
+    "Sin rastreo",
+    "Sin cuentas ni anuncios. Un aviso solo contiene el lugar y su estado."
+   ],
+   [
+    "📴",
+    "Instalable",
+    "La app y los datos de las zonas que visitaste se quedan en el teléfono. El mapa de fondo necesita internet."
+   ]
+  ],
+  "q": "Preguntas",
+  "faq": [
+   [
+    "¿De dónde salen los datos?",
+    "De OpenStreetMap (© colaboradores de OSM, ODbL), descargados automáticamente distrito por distrito. Puedes corregir errores directamente en OpenStreetMap."
+   ],
+   [
+    "¿Qué sale de mi teléfono?",
+    "La app no envía tu posición. El mapa de fondo se carga desde los servidores de OpenStreetMap, que ven la zona que miras. Un aviso se envía de forma anónima por relés públicos de Nostr, solo si aceptas."
+   ],
+   [
+    "¿Cuánto cuesta?",
+    "Nada. Código abierto, Apache-2.0."
+   ]
+  ],
+  "jump": "Ir a",
+  "code": "Código fuente",
+  "family": "Misma familia"
+ }
+}

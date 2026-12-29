@@ -1,12 +1,16 @@
 // Asamblează o aplicație: node build.mjs <director-aplicație> <ieșire>
 import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { LANGS, extra, mergeApp } from './langs.mjs';
 const [app, out] = process.argv.slice(2);
 if (!app || !out) { console.error('Utilizare: node build.mjs <aplicație> <ieșire>'); process.exit(1); }
-const c = JSON.parse(readFileSync(`${app}/app.json`, 'utf8'));
+const c = mergeApp(JSON.parse(readFileSync(`${app}/app.json`, 'utf8')), app);
+const here = fileURLToPath(new URL('.', import.meta.url));
 for (const k of ['id', 'name', 'tagline', 'singular', 'icon', 'color', 'data', 'tag', 'version', 'reports']) if (!c[k]) throw new Error('lipsește din app.json: ' + k);
 mkdirSync(out, { recursive: true });
 cpSync(fileURLToPath(new URL('./src', import.meta.url)), out, { recursive: true });
+const more = Object.entries(LANGS).map(([l, name]) => [l, name, extra(here, l)?.common]).filter(x => x[2]);
+writeFileSync(`${out}/i18n.js`, readFileSync(`${out}/i18n.js`, 'utf8') + more.map(([l, name, t]) => `VatraI18n.${l} = ${JSON.stringify({ _: name, ...t })};\n`).join(''));
 writeFileSync(`${out}/app.config.js`, `globalThis.VATRA_APP = ${JSON.stringify(c, null, 2)};\n`);
 writeFileSync(`${out}/app.css`, readFileSync(`${out}/app.css`, 'utf8') + `:root{--c:${c.color}}\n`);
 writeFileSync(`${out}/icon.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="${c.color}"/><text x="50" y="68" font-size="52" text-anchor="middle">${c.icon}</text></svg>\n`);

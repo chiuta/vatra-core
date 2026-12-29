@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Zdjęcia: Wikimedia Commons · dane z {d}",
+  "c_compare": "🔀 Porównaj z dzisiejszym zdjęciem",
+  "c_mine": "Wtedy i dziś",
+  "c_info": "Wybierz stare zdjęcie (np. z rodzinnego albumu) i dzisiejsze z tego samego miejsca. Zdjęcia zostają w telefonie.",
+  "c_old": "Stare zdjęcie",
+  "c_new": "Dzisiejsze zdjęcie",
+  "c_slide": "Suwak wtedy – dziś",
+  "m_none": "Punkt nie leży w żadnej znanej gminie (albo dane jeszcze nie dotarły).",
+  "m_noemail": "Brak znanego e-maila. Zadzwoń lub sprawdź stronę.",
+  "m_old": "Dane kontaktowe są z 2020 r.: sprawdź adres przed wysłaniem.",
+  "m_category": "Rodzaj problemu",
+  "m_text": "Opisz problem",
+  "m_name": "Imię i nazwisko (wymagane)",
+  "m_open": "✉️ Otwórz e-mail",
+  "m_copy": "📋 Kopiuj tekst",
+  "m_need": "Uzupełnij opis oraz imię i nazwisko.",
+  "m_after": "Dołącz zdjęcie, dodaj swój adres i kliknij „Wyślij” w programie pocztowym.",
+  "m_copied": "Skopiowano.",
+  "m_info": "E-mail wysyłasz samodzielnie, jest napisany po rumuńsku; aplikacja niczego nie wysyła ani nie przechowuje na żadnym serwerze. Anonimowe petycje pozostają bez odpowiedzi.",
+  "near": "📍 Najbliższe",
+  "add": "Dodaj miejsce",
+  "loading": "Ładowanie…",
+  "inview": "Miejsca w widoku: {n}",
+  "nodata": "Brak jeszcze danych dla tego obszaru.",
+  "nofile": "Dane są teraz niedostępne.",
+  "nearnone": "Nic znanego w pobliżu.",
+  "noloc": "Brak lokalizacji: przesuń mapę ręcznie.",
+  "walk": "~{n} min pieszo",
+  "opennow": "Teraz otwarte",
+  "closednow": "Teraz zamknięte",
+  "f_open": "Otwarte teraz",
+  "reported": "zgłoszono {t}",
+  "noreport": "Brak niedawnych zgłoszeń.",
+  "go": "🧭 Prowadź mnie tam",
+  "fix": "Popraw w OpenStreetMap",
+  "foot": "Źródło: OpenStreetMap · dane z {d} · numer alarmowy: 112",
+  "added": "Dodane przez użytkowników",
+  "pending": "Czeka na potwierdzenie",
+  "confirm": "✅ Potwierdzam, że istnieje",
+  "consent": "Zgłoszenie jest wysyłane anonimowo przez publiczne przekaźniki Nostr: tylko miejsce i jego stan, nigdy twoje położenie. Wysłać?",
+  "place": "Przesuń mapę tak, aby + był na miejscu, i dotknij ponownie.",
+  "name": "Nazwa (opcjonalnie, widoczna publicznie)",
+  "send": "Wyślij",
+  "cancel": "Anuluj",
+  "addinfo": "Położenie i nazwa staną się publiczne. Miejsce pojawi się na mapie po 3 potwierdzeniach z co najmniej 2 różnych dni.",
+  "sent": "Wysłano. Dziękujemy!",
+  "failed": "Nie udało się wysłać. Spróbuj później."
+ },
+ "landing": {
+  "how": "Jak to działa",
+  "open": "Otwórz mapę",
+  "near": "Najbliższe",
+  "places": "miejsc na mapie",
+  "counties": "okręgów z danymi",
+  "updated": "aktualizacja danych",
+  "install": "Instaluje się jak aplikacja na Android i iPhone, prosto z przeglądarki.",
+  "s": [
+   [
+    "Otwórz mapę",
+    "Albo dotknij „Najbliższe”. Twoje położenie jest używane tylko w telefonie."
+   ],
+   [
+    "Zobacz szczegóły",
+    "Co OpenStreetMap mówi o miejscu i co zgłosili ostatni odwiedzający."
+   ],
+   [
+    "Idź tam",
+    "Jeden przycisk otwiera twoją nawigację."
+   ],
+   [
+    "Zostaw wiadomość",
+    "Zgłoś stan jednym dotknięciem, anonimowo, bez konta."
+   ]
+  ],
+  "why": "Dlaczego",
+  "cards": [
+   [
+    "➕",
+    "Czegoś brakuje?",
+    "Dodaj miejsce na mapie. Wszyscy je zobaczą po 3 potwierdzeniach z co najmniej 2 różnych dni."
+   ],
+   [
+    "🔐",
+    "Bez śledzenia",
+    "Bez kont i reklam. Zgłoszenie zawiera tylko miejsce i jego stan."
+   ],
+   [
+    "📴",
+    "Do zainstalowania",
+    "Aplikacja i dane odwiedzonych obszarów zostają w telefonie. Mapa w tle wymaga internetu."
+   ]
+  ],
+  "q": "Pytania",
+  "faq": [
+   [
+    "Skąd pochodzą dane?",
+    "Z OpenStreetMap (© autorzy OSM, ODbL), pobierane automatycznie okręg po okręgu. Błędy możesz poprawić bezpośrednio w OpenStreetMap."
+   ],
+   [
+    "Co opuszcza mój telefon?",
+    "Aplikacja nie wysyła twojego położenia. Mapa w tle ładuje się z serwerów OpenStreetMap, które widzą oglądany obszar. Zgłoszenie jest wysyłane anonimowo przez publiczne przekaźniki Nostr, tylko za twoją zgodą."
+   ],
+   [
+    "Ile to kosztuje?",
+    "Nic. Otwarty kod, Apache-2.0."
+   ]
+  ],
+  "jump": "Przejdź do",
+  "code": "Kod źródłowy",
+  "family": "Z tej samej rodziny"
+ }
+}

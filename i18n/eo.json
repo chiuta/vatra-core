@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotoj: Wikimedia Commons · datumoj de {d}",
+  "c_compare": "🔀 Komparu kun hodiaŭa foto",
+  "c_mine": "Tiam kaj nun",
+  "c_info": "Elektu malnovan foton (ekzemple el la familia albumo) kaj hodiaŭan el la sama loko. La fotoj restas en la telefono.",
+  "c_old": "Malnova foto",
+  "c_new": "Hodiaŭa foto",
+  "c_slide": "Glitilo tiam – nun",
+  "m_none": "La punkto ne estas en konata komunumo (aŭ la datumoj ankoraŭ ne alvenis).",
+  "m_noemail": "Neniu konata retadreso. Telefonu aŭ kontrolu la retejon.",
+  "m_old": "La kontaktoj datas de 2020: kontrolu la adreson antaŭ ol sendi.",
+  "m_category": "Speco de problemo",
+  "m_text": "Priskribu la problemon",
+  "m_name": "Via nomo (deviga)",
+  "m_open": "✉️ Malfermi la retmesaĝon",
+  "m_copy": "📋 Kopii la tekston",
+  "m_need": "Plenigu la priskribon kaj vian nomon.",
+  "m_after": "Alfiksu foton, aldonu vian adreson kaj premu Sendi en via retpoŝtprogramo.",
+  "m_copied": "Kopiita.",
+  "m_info": "Vi mem sendas la retmesaĝon, skribitan en la rumana; la aplikaĵo nenion sendas nek konservas en iu ajn servilo. Anonimaj petskriboj ne ricevas respondon.",
+  "near": "📍 Plej proksima",
+  "add": "Aldoni lokon",
+  "loading": "Ŝargado…",
+  "inview": "{n} lokoj videblaj",
+  "nodata": "Ankoraŭ neniuj datumoj pri ĉi tiu areo.",
+  "nofile": "La datumoj nun ne estas disponeblaj.",
+  "nearnone": "Nenio konata proksime.",
+  "noloc": "Sen loko: movu la mapon mane.",
+  "walk": "~{n} min piede",
+  "opennow": "Nun malfermita",
+  "closednow": "Nun fermita",
+  "f_open": "Nun malfermita",
+  "reported": "raportita {t}",
+  "noreport": "Neniu freŝa raporto.",
+  "go": "🧭 Gvidu min tien",
+  "fix": "Korekti en OpenStreetMap",
+  "foot": "Fonto: OpenStreetMap · datumoj de {d} · krizoj: 112",
+  "added": "Aldonita de uzantoj",
+  "pending": "Atendas konfirmon",
+  "confirm": "✅ Mi konfirmas, ke ĝi ekzistas",
+  "consent": "La raporto estas sendata anonime per publikaj Nostr-relajsoj: nur la loko kaj ĝia stato, neniam via pozicio. Ĉu sendi?",
+  "place": "Movu la mapon ĝis la signo + estos sur la loko, poste tuŝu denove.",
+  "name": "Nomo (nedeviga, publike videbla)",
+  "send": "Sendi",
+  "cancel": "Nuligi",
+  "addinfo": "La pozicio kaj la nomo fariĝas publikaj. La loko aperas sur la mapo post 3 konfirmoj en almenaŭ 2 tagoj.",
+  "sent": "Sendita. Dankon!",
+  "failed": "Ne eblis sendi. Reprovu poste."
+ },
+ "landing": {
+  "how": "Kiel ĝi funkcias",
+  "open": "Malfermi la mapon",
+  "near": "Plej proksima",
+  "places": "lokoj sur la mapo",
+  "counties": "distriktoj kun datumoj",
+  "updated": "datumoj ĝisdatigitaj",
+  "install": "Instaleblas kiel aplikaĵo sur Android kaj iPhone, rekte el la retumilo.",
+  "s": [
+   [
+    "Malfermu la mapon",
+    "Aŭ tuŝu „Plej proksima”. Via pozicio estas uzata nur en la telefono."
+   ],
+   [
+    "Vidu la detalojn",
+    "Kion OpenStreetMap diras pri la loko kaj kion raportis lastatempaj vizitantoj."
+   ],
+   [
+    "Iru tien",
+    "Unu butono malfermas vian navigan aplikaĵon."
+   ],
+   [
+    "Lasu noton",
+    "Raportu la staton per unu tuŝo, anonime, sen konto."
+   ]
+  ],
+  "why": "Kial",
+  "cards": [
+   [
+    "➕",
+    "Ĉu io mankas?",
+    "Aldonu la lokon sur la mapon. Ĉiuj vidos ĝin post 3 konfirmoj en almenaŭ 2 tagoj."
+   ],
+   [
+    "🔐",
+    "Sen spurado",
+    "Neniuj kontoj, neniuj reklamoj. Raporto enhavas nur la lokon kaj ĝian staton."
+   ],
+   [
+    "📴",
+    "Instalebla",
+    "La aplikaĵo kaj la datumoj de vizititaj areoj restas en la telefono. La fona mapo bezonas interreton."
+   ]
+  ],
+  "q": "Demandoj",
+  "faq": [
+   [
+    "De kie venas la datumoj?",
+    "El OpenStreetMap (© kontribuantoj de OSM, ODbL), aŭtomate elŝutataj distrikton post distrikto. Vi povas korekti erarojn rekte en OpenStreetMap."
+   ],
+   [
+    "Kio forlasas mian telefonon?",
+    "La aplikaĵo ne sendas vian pozicion. La fona mapo ŝargiĝas el la serviloj de OpenStreetMap, kiuj vidas la rigardatan areon. Raporto iras anonime per publikaj Nostr-relajsoj, nur post via konsento."
+   ],
+   [
+    "Kiom ĝi kostas?",
+    "Nenion. Malfermita fontkodo, Apache-2.0."
+   ]
+  ],
+  "jump": "Salti al",
+  "code": "Fontkodo",
+  "family": "El la sama familio"
+ }
+}

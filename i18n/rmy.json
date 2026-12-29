@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Patretură: Wikimedia Commons · datură katar {d}",
+  "c_compare": "🔀 Dikh paśal jekh patreto avdivesutno",
+  "c_mine": "Atunć thaj akana",
+  "c_info": "Alosar jekh purano patreto (te phenas, andar e familiaqo albumo) thaj jekh avdivesutno andar o korkorro than. E patretură aćhen po telefono.",
+  "c_old": "Purano patreto",
+  "c_new": "Avdivesutno patreto",
+  "c_slide": "Slider atunć – akana",
+  "m_none": "O punkto naj ande jekh prinʒardi komuna (vaj e datură inke na aresline).",
+  "m_noemail": "Naj prinʒardo e-mail. Akhar vaj dikh e rig.",
+  "m_old": "E kontaktură si andar 2020: dikh i adresa anglal te bićhales.",
+  "m_category": "Savo problemo",
+  "m_text": "Phen savo si o problemo",
+  "m_name": "Ćiro anav (trubul)",
+  "m_open": "✉️ Phuter o e-mail",
+  "m_copy": "📋 Kopisar o teksto",
+  "m_need": "Pher o phenipen thaj ćiro anav.",
+  "m_after": "Thov jekh patreto, ćiri adresa thaj pićin Bićhal ande ćiro e-mail programo.",
+  "m_copied": "Kopisardo.",
+  "m_info": "O e-mail bićhales les tu, ramome rumunikanes; i aplikàcia na bićhalel thaj na garavel khanć po serverur. E petìcie bi anavesqe na len anglal.",
+  "near": "📍 Maj paśutno",
+  "add": "Thov jekh than",
+  "loading": "Ladavel pes…",
+  "inview": "{n} thana ande dikhimata",
+  "nodata": "Inke naj datură vaś akava than.",
+  "nofile": "E datură naj akana.",
+  "nearnone": "Naj khanć prinʒardo paśe.",
+  "noloc": "Naj lokàcia: cirde i harta vastesa.",
+  "walk": "~{n} min pe punrre",
+  "opennow": "Phuterdo akana",
+  "closednow": "Phandlo akana",
+  "f_open": "Phuterdo akana",
+  "reported": "phendo {t}",
+  "noreport": "Naj nevo raporto.",
+  "go": "🧭 Inger man othe",
+  "fix": "Lacchar ande OpenStreetMap",
+  "foot": "Źrolo: OpenStreetMap · datură katar {d} · urʒènce: 112",
+  "added": "Thodine katar e manuśa",
+  "pending": "Aźukerel konfirmàcia",
+  "confirm": "✅ Phenav kaj si",
+  "consent": "O raporto ʒal bi anavesqo prdal publikane Nostr relèe: numa o than thaj lesqo halo, ćhi data ćiro than. Te bićhalas?",
+  "place": "Cirde i harta ʒi kana o + beśel po than, palal pićin pale.",
+  "name": "Anav (te kames, dićhol sarenqe)",
+  "send": "Bićhal",
+  "cancel": "Mukh",
+  "addinfo": "O than thaj o anav aven publikane. O than dićhol pe harta palal 3 konfirmàcie ande maj xari 2 dives.",
+  "sent": "Bićhaldo. Nais tuqe!",
+  "failed": "Naśtisardăm te bićhalas. Probisar maj palal."
+ },
+ "landing": {
+  "how": "Sar kerel buti",
+  "open": "Phuter i harta",
+  "near": "Maj paśutno",
+  "places": "thana pe harta",
+  "counties": "ʒudèci daturença",
+  "updated": "datură nevime",
+  "install": "Thovel pes sar aplikàcia po Android thaj iPhone, vortă andar o browser.",
+  "s": [
+   [
+    "Phuter i harta",
+    "Vaj pićin „Maj paśutno”. Ćiro than labărel pes numa po telefono."
+   ],
+   [
+    "Dikh e detàlie",
+    "So phenel OpenStreetMap vaś o than thaj so phendine e paluneder manuśa."
+   ],
+   [
+    "Ʒa othe",
+    "Jekh butono phuterel ćiri navigàciaqi aplikàcia."
+   ],
+   [
+    "Muk jekh vorba",
+    "Phen o halo jekhe pićimnaça, bi anavesqo, bi kontosqo."
+   ]
+  ],
+  "why": "Soske",
+  "cards": [
+   [
+    "➕",
+    "Falil vareso?",
+    "Thov o than pe harta. Sarore dikhen les palal 3 konfirmàcie ande maj xari 2 dives."
+   ],
+   [
+    "🔐",
+    "Bi dikhimasqo pala tute",
+    "Bi kontenqo, bi reklamenqo. O raporto si les numa o than thaj lesqo halo."
+   ],
+   [
+    "📴",
+    "Śaj thovel pes",
+    "I aplikàcia thaj e datură e thanenqe save dikhlian aćhen po telefono. I harta palal trubul internet."
+   ]
+  ],
+  "q": "Pućhimata",
+  "faq": [
+   [
+    "Katar aven e datură?",
+    "Andar OpenStreetMap (© OSM contributors, ODbL), line korkorre ʒudèco pala ʒudèco. Śaj laććhares e dośa vortă ande OpenStreetMap."
+   ],
+   [
+    "So inklel andar muro telefono?",
+    "I aplikàcia na bićhalel ćiro than. I harta palal ladavel pes katar e OpenStreetMap serverur, save dikhen o than savo dikhes. O raporto ʒal bi anavesqo prdal publikane Nostr relèe, numa palal so phenes va."
+   ],
+   [
+    "Kozom mol?",
+    "Khanć. Phuterdo kodo, Apache-2.0."
+   ]
+  ],
+  "jump": "Xut karing",
+  "code": "Źroloqo kodo",
+  "family": "Andar i korkorri familia"
+ }
+}

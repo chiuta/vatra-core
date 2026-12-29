@@ -8,10 +8,10 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(C.id + ':' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(C.id + ':' + k, JSON.stringify(v)); } catch {} }
 };
-let lang = store.get('lang', (navigator.language || 'ro').slice(0, 2));
+let lang = store.get('lang', (navigator.language || 'ro').split('-')[0]);
 if (!L10N[lang]) lang = 'en';
-const t = (k, v = {}) => (L10N[lang][k] ?? L10N.ro[k] ?? k).replace(/\{(\w+)\}/g, (_, n) => v[n] ?? '');
-const app = k => (C.i18n?.[lang]?.[k]) ?? C[k];            // text propriu aplicației
+const t = (k, v = {}) => (L10N[lang][k] ?? L10N.en[k] ?? L10N.ro[k] ?? k).replace(/\{(\w+)\}/g, (_, n) => v[n] ?? '');
+const app = k => C.i18n?.[lang]?.[k] ?? (lang === 'ro' ? null : C.i18n?.en?.[k]) ?? C[k];            // text propriu aplicației
 const reportLabel = k => app('reports')?.[k] ?? C.reports[k] ?? k;
 
 const map = L.map('map', { zoomControl: false }).setView(store.get('view', [44.4268, 26.1025]), 13);
@@ -193,6 +193,7 @@ $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos =>
 
 function texts() {
   document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'yi' ? 'rtl' : 'ltr';
   document.title = C.name + ' — ' + app('tagline');
   $('brand').textContent = C.icon + ' ' + C.name; $('brand').href = '../';
   $('near').textContent = t('near'); const addLabel = C.mail ? app('mail').title : C.compare ? t('c_mine') : t('add');

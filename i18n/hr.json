@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotografije: Wikimedia Commons · podaci od {d}",
+  "c_compare": "🔀 Usporedi s današnjom fotografijom",
+  "c_mine": "Nekad i danas",
+  "c_info": "Odaberi staru fotografiju (npr. iz obiteljskog albuma) i današnju s istog mjesta. Fotografije ostaju na telefonu.",
+  "c_old": "Stara fotografija",
+  "c_new": "Današnja fotografija",
+  "c_slide": "Klizač nekad – danas",
+  "m_none": "Točka nije u poznatoj općini (ili podaci još nisu stigli).",
+  "m_noemail": "Nema poznate e-adrese. Nazovi ili provjeri web-stranicu.",
+  "m_old": "Kontakti su iz 2020.: provjeri adresu prije slanja.",
+  "m_category": "Vrsta problema",
+  "m_text": "Opiši problem",
+  "m_name": "Tvoje ime (obavezno)",
+  "m_open": "✉️ Otvori e-poruku",
+  "m_copy": "📋 Kopiraj tekst",
+  "m_need": "Upiši opis i svoje ime.",
+  "m_after": "Priloži fotografiju, dodaj svoju adresu i pritisni Pošalji u programu za e-poštu.",
+  "m_copied": "Kopirano.",
+  "m_info": "E-poruku šalješ ti, a napisana je na rumunjskom; aplikacija ništa ne šalje i ne pohranjuje ni na kakvom poslužitelju. Na anonimne predstavke ne odgovara se.",
+  "near": "📍 Najbliže",
+  "add": "Dodaj mjesto",
+  "loading": "Učitavanje…",
+  "inview": "Mjesta u prikazu: {n}",
+  "nodata": "Za ovo područje još nema podataka.",
+  "nofile": "Podaci trenutačno nisu dostupni.",
+  "nearnone": "U blizini nema ničega poznatog.",
+  "noloc": "Nema lokacije: pomakni kartu ručno.",
+  "walk": "~{n} min hoda",
+  "opennow": "Sada otvoreno",
+  "closednow": "Sada zatvoreno",
+  "f_open": "Sada otvoreno",
+  "reported": "prijavljeno {t}",
+  "noreport": "Nema nedavnih prijava.",
+  "go": "🧭 Odvedi me tamo",
+  "fix": "Ispravi u OpenStreetMap",
+  "foot": "Izvor: OpenStreetMap · podaci od {d} · hitni slučajevi: 112",
+  "added": "Dodali korisnici",
+  "pending": "Čeka potvrdu",
+  "confirm": "✅ Potvrđujem da postoji",
+  "consent": "Prijava se šalje anonimno preko javnih Nostr releja: samo mjesto i njegovo stanje, nikad tvoj položaj. Poslati?",
+  "place": "Pomiči kartu dok + ne bude na mjestu, pa ponovno dodirni.",
+  "name": "Naziv (neobavezno, javno vidljiv)",
+  "send": "Pošalji",
+  "cancel": "Odustani",
+  "addinfo": "Položaj i naziv postaju javni. Mjesto se pojavljuje na karti nakon 3 potvrde u najmanje 2 dana.",
+  "sent": "Poslano. Hvala!",
+  "failed": "Slanje nije uspjelo. Pokušaj poslije."
+ },
+ "landing": {
+  "how": "Kako radi",
+  "open": "Otvori kartu",
+  "near": "Najbliže",
+  "places": "mjesta na karti",
+  "counties": "županije s podacima",
+  "updated": "podaci ažurirani",
+  "install": "Instalira se kao aplikacija na Android i iPhone, izravno iz preglednika.",
+  "s": [
+   [
+    "Otvori kartu",
+    "Ili dodirni „Najbliže”. Tvoj položaj koristi se samo na telefonu."
+   ],
+   [
+    "Pogledaj pojedinosti",
+    "Što OpenStreetMap kaže o mjestu i što su prijavili nedavni posjetitelji."
+   ],
+   [
+    "Kreni tamo",
+    "Jedan gumb otvara tvoju navigacijsku aplikaciju."
+   ],
+   [
+    "Ostavi poruku",
+    "Prijavi stanje jednim dodirom, anonimno, bez računa."
+   ]
+  ],
+  "why": "Zašto",
+  "cards": [
+   [
+    "➕",
+    "Nešto nedostaje?",
+    "Dodaj mjesto na kartu. Svi ga vide nakon 3 potvrde u najmanje 2 dana."
+   ],
+   [
+    "🔐",
+    "Bez praćenja",
+    "Bez računa, bez oglasa. Prijava sadrži samo mjesto i njegovo stanje."
+   ],
+   [
+    "📴",
+    "Može se instalirati",
+    "Aplikacija i podaci područja koja si posjetio ostaju na telefonu. Pozadinska karta treba internet."
+   ]
+  ],
+  "q": "Pitanja",
+  "faq": [
+   [
+    "Odakle dolaze podaci?",
+    "Iz OpenStreetMap (© suradnici OSM-a, ODbL), automatski se preuzimaju županiju po županiju. Pogreške možeš ispraviti izravno u OpenStreetMap."
+   ],
+   [
+    "Što odlazi s mog telefona?",
+    "Aplikacija ne šalje tvoj položaj. Pozadinska karta učitava se s poslužitelja OpenStreetMap, koji vide područje koje gledaš. Prijava ide anonimno preko javnih Nostr releja, tek nakon tvog pristanka."
+   ],
+   [
+    "Koliko košta?",
+    "Ništa. Otvoreni kod, Apache-2.0."
+   ]
+  ],
+  "jump": "Skoči na",
+  "code": "Izvorni kod",
+  "family": "Ista obitelj"
+ }
+}
