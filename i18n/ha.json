@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Hotuna: Wikimedia Commons · bayanai daga {d}",
+  "c_compare": "🔀 Kwatanta da hoton yau",
+  "c_mine": "Da da yanzu",
+  "c_info": "Zaɓi tsohon hoto (misali daga kundin hotunan iyali) da na yau daga wuri ɗaya. Hotunan suna kan waya kawai.",
+  "c_old": "Tsohon hoto",
+  "c_new": "Hoton yau",
+  "c_slide": "Zamiyar da – yanzu",
+  "m_none": "Wurin ba ya cikin sananniyar gunduma (ko bayanan ba su iso ba tukuna).",
+  "m_noemail": "Babu sanannen imel. Kira waya ko duba shafin yanar gizo.",
+  "m_old": "Bayanan tuntuɓa na shekarar 2020 ne: duba adireshin kafin aikawa.",
+  "m_category": "Irin matsalar",
+  "m_text": "Bayyana matsalar",
+  "m_name": "Sunanka (dole ne)",
+  "m_open": "✉️ Buɗe imel ɗin",
+  "m_copy": "📋 Kwafi rubutun",
+  "m_need": "Cika bayanin da sunanka.",
+  "m_after": "Haɗa hoto, ƙara adireshinka sannan ka danna Aika a manhajar imel ɗinka.",
+  "m_copied": "An kwafa.",
+  "m_info": "Kai ne kake aika imel ɗin, a rubuce da harshen Romaniyanci; manhajar ba ta aika ko adana komai a wata sabar. Ƙorafin da ba suna ba a amsa shi.",
+  "near": "📍 Mafi kusa",
+  "add": "Ƙara wuri",
+  "loading": "Ana lodawa…",
+  "inview": "Wurare {n} a cikin gani",
+  "nodata": "Babu bayanai na wannan yanki tukuna.",
+  "nofile": "Ba a samun bayanai a yanzu.",
+  "nearnone": "Babu wani abu da aka sani a kusa.",
+  "noloc": "Babu wurinka: matsar da taswira da hannu.",
+  "walk": "~minti {n} a ƙafa",
+  "opennow": "A buɗe yake yanzu",
+  "closednow": "A rufe yake yanzu",
+  "f_open": "A buɗe yake yanzu",
+  "reported": "an ba da rahoto {t}",
+  "noreport": "Babu rahoto na kwanan nan.",
+  "go": "🧭 Kai ni wurin",
+  "fix": "Gyara shi a OpenStreetMap",
+  "foot": "Tushe: OpenStreetMap · bayanai daga {d} · gaggawa: 112",
+  "added": "Masu amfani suka ƙara",
+  "pending": "Ana jiran tabbatarwa",
+  "confirm": "✅ Na tabbatar akwai shi",
+  "consent": "Ana aika rahoton ba tare da suna ba ta hanyar relay na jama'a na Nostr: wurin da yanayinsa kawai, ban da inda kake. A aika?",
+  "place": "Matsar da taswira har + ya zauna kan wurin, sannan ka sake dannawa.",
+  "name": "Suna (na zaɓi, ana nunawa a fili)",
+  "send": "Aika",
+  "cancel": "Soke",
+  "addinfo": "Matsayin wurin da sunan za su zama na jama'a. Wurin zai bayyana a taswira bayan tabbatarwa 3 cikin aƙalla kwanaki 2.",
+  "sent": "An aika. Mun gode!",
+  "failed": "An kasa aikawa. Sake gwadawa anjima."
+ },
+ "landing": {
+  "how": "Yadda yake aiki",
+  "open": "Buɗe taswira",
+  "near": "Mafi kusa",
+  "places": "wurare a kan taswira",
+  "counties": "gundumomi masu bayanai",
+  "updated": "an sabunta bayanai",
+  "install": "Yana shigowa a matsayin manhaja a Android da iPhone, kai tsaye daga burauza.",
+  "s": [
+   [
+    "Buɗe taswira",
+    "Ko ka danna “Mafi kusa”. Ana amfani da inda kake a kan waya kawai."
+   ],
+   [
+    "Duba cikakken bayani",
+    "Abin da OpenStreetMap ya ce game da wurin da abin da baƙin kwanan nan suka ruwaito."
+   ],
+   [
+    "Je wurin",
+    "Maɓalli ɗaya zai buɗe manhajarka ta kewayawa."
+   ],
+   [
+    "Bar saƙo",
+    "Ba da rahoton yanayin da dannawa ɗaya, ba tare da suna ko asusu ba."
+   ]
+  ],
+  "why": "Me ya sa",
+  "cards": [
+   [
+    "➕",
+    "Akwai abin da ya ɓace?",
+    "Ƙara wurin a taswira. Kowa zai gan shi bayan tabbatarwa 3 cikin aƙalla kwanaki 2."
+   ],
+   [
+    "🔐",
+    "Babu bin diddigi",
+    "Babu asusu, babu talla. Rahoto yana ɗauke da wurin da yanayinsa kawai."
+   ],
+   [
+    "📴",
+    "Ana iya girkawa",
+    "Manhajar da bayanan yankunan da ka ziyarta suna kan waya. Taswirar baya tana buƙatar intanet."
+   ]
+  ],
+  "q": "Tambayoyi",
+  "faq": [
+   [
+    "Daga ina bayanan suke fitowa?",
+    "Daga OpenStreetMap (© OSM contributors, ODbL), ana saukewa ta atomatik gunduma bayan gunduma. Za ka iya gyara kurakurai kai tsaye a OpenStreetMap."
+   ],
+   [
+    "Me yake fita daga wayata?",
+    "Manhajar ba ta aika inda kake. Taswirar baya tana lodawa daga sabobin OpenStreetMap, waɗanda ke ganin yankin da kake kallo. Rahoto yana tafiya ba tare da suna ba ta relay na jama'a na Nostr, sai bayan ka yarda."
+   ],
+   [
+    "Nawa ne kuɗinsa?",
+    "Kyauta ne. Buɗaɗɗen tushe, Apache-2.0."
+   ]
+  ],
+  "jump": "Tsallaka zuwa",
+  "code": "Lambar tushe",
+  "family": "Iyali ɗaya"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotolar: Wikimedia Commons · məlumat tarixi: {d}",
+  "c_compare": "🔀 Bugünkü foto ilə müqayisə et",
+  "c_mine": "O vaxt və indi",
+  "c_info": "Köhnə bir foto (məsələn, ailə albomundan) və eyni yerdən çəkilmiş bugünkü foto seçin. Fotolar telefonda qalır.",
+  "c_old": "Köhnə foto",
+  "c_new": "Bugünkü foto",
+  "c_slide": "O vaxt – indi sürüngəci",
+  "m_none": "Nöqtə məlum kommunada deyil (və ya məlumat hələ gəlməyib).",
+  "m_noemail": "Məlum e-poçt yoxdur. Zəng edin və ya sayta baxın.",
+  "m_old": "Əlaqə məlumatları 2020-ci ilə aiddir: göndərməzdən əvvəl ünvanı yoxlayın.",
+  "m_category": "Problemin növü",
+  "m_text": "Problemi təsvir edin",
+  "m_name": "Adınız (mütləqdir)",
+  "m_open": "✉️ E-məktubu aç",
+  "m_copy": "📋 Mətni kopyala",
+  "m_need": "Təsviri və adınızı yazın.",
+  "m_after": "Foto əlavə edin, ünvanınızı yazın və poçt proqramınızda Göndər düyməsini basın.",
+  "m_copied": "Kopyalandı.",
+  "m_info": "E-məktubu siz özünüz rumın dilində yazılmış halda göndərirsiniz; tətbiq heç nə göndərmir və heç bir serverdə saxlamır. Anonim müraciətlərə cavab verilmir.",
+  "near": "📍 Ən yaxın",
+  "add": "Yer əlavə et",
+  "loading": "Yüklənir…",
+  "inview": "Görünən sahədə {n} yer",
+  "nodata": "Bu ərazi üçün hələ məlumat yoxdur.",
+  "nofile": "Məlumat hazırda əlçatan deyil.",
+  "nearnone": "Yaxınlıqda məlum heç nə yoxdur.",
+  "noloc": "Məkan yoxdur: xəritəni əl ilə hərəkət etdirin.",
+  "walk": "~{n} dəq piyada",
+  "opennow": "İndi açıqdır",
+  "closednow": "İndi bağlıdır",
+  "f_open": "İndi açıqdır",
+  "reported": "{t} bildirilib",
+  "noreport": "Son vaxtlar bildiriş yoxdur.",
+  "go": "🧭 Məni ora apar",
+  "fix": "OpenStreetMap-də düzəlt",
+  "foot": "Mənbə: OpenStreetMap · məlumat tarixi: {d} · təcili yardım: 112",
+  "added": "İstifadəçilər əlavə edib",
+  "pending": "Təsdiq gözlənilir",
+  "confirm": "✅ Mövcud olduğunu təsdiq edirəm",
+  "consent": "Bildiriş açıq Nostr releləri vasitəsilə anonim göndərilir: yalnız yer və onun vəziyyəti, sizin mövqeyiniz isə heç vaxt göndərilmir. Göndərilsin?",
+  "place": "+ işarəsi yerin üstünə gələnə qədər xəritəni hərəkət etdirin, sonra yenidən toxunun.",
+  "name": "Ad (istəyə bağlı, hamıya görünür)",
+  "send": "Göndər",
+  "cancel": "Ləğv et",
+  "addinfo": "Mövqe və ad hamıya açıq olur. Yer ən azı 2 gün ərzində 3 təsdiqdən sonra xəritədə görünür.",
+  "sent": "Göndərildi. Təşəkkür edirik!",
+  "failed": "Göndərmək alınmadı. Sonra yenidən cəhd edin."
+ },
+ "landing": {
+  "how": "Necə işləyir",
+  "open": "Xəritəni aç",
+  "near": "Ən yaxın",
+  "places": "xəritədəki yerlər",
+  "counties": "məlumat olan qəzalar",
+  "updated": "məlumat yenilənib",
+  "install": "Android və iPhone-da birbaşa brauzerdən tətbiq kimi quraşdırılır.",
+  "s": [
+   [
+    "Xəritəni aç",
+    "Və ya “Ən yaxın” düyməsinə toxunun. Mövqeyiniz yalnız telefonda istifadə olunur."
+   ],
+   [
+    "Təfərrüatlara baxın",
+    "OpenStreetMap-in yer haqqında dedikləri və son ziyarətçilərin bildirdikləri."
+   ],
+   [
+    "Ora gedin",
+    "Bir düymə naviqasiya tətbiqinizi açır."
+   ],
+   [
+    "Söz buraxın",
+    "Vəziyyəti bir toxunuşla, anonim və hesabsız bildirin."
+   ]
+  ],
+  "why": "Niyə",
+  "cards": [
+   [
+    "➕",
+    "Nəsə çatışmır?",
+    "Yeri xəritəyə əlavə edin. Ən azı 2 gün ərzində 3 təsdiqdən sonra hamı onu görür."
+   ],
+   [
+    "🔐",
+    "İzləmə yoxdur",
+    "Hesab yoxdur, reklam yoxdur. Bildirişdə yalnız yer və onun vəziyyəti olur."
+   ],
+   [
+    "📴",
+    "Quraşdırıla bilir",
+    "Tətbiq və getdiyiniz ərazilərin məlumatı telefonda qalır. Fon xəritəsi üçün internet lazımdır."
+   ]
+  ],
+  "q": "Suallar",
+  "faq": [
+   [
+    "Məlumat haradan gəlir?",
+    "OpenStreetMap-dən (© OSM contributors, ODbL), qəza-qəza avtomatik yüklənir. Səhvləri birbaşa OpenStreetMap-də düzəldə bilərsiniz."
+   ],
+   [
+    "Telefonumdan nə çıxır?",
+    "Tətbiq mövqeyinizi göndərmir. Fon xəritəsi OpenStreetMap serverlərindən yüklənir və onlar baxdığınız ərazini görür. Bildiriş yalnız siz razılıq verdikdən sonra açıq Nostr releləri vasitəsilə anonim göndərilir."
+   ],
+   [
+    "Qiyməti nə qədərdir?",
+    "Pulsuzdur. Açıq mənbə, Apache-2.0."
+   ]
+  ],
+  "jump": "Keçid",
+  "code": "Mənbə kodu",
+  "family": "Eyni ailədən"
+ }
+}

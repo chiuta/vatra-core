@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Lluniau: Wikimedia Commons · data o {d}",
+  "c_compare": "🔀 Cymharu â llun o heddiw",
+  "c_mine": "Ddoe a heddiw",
+  "c_info": "Dewiswch hen lun (o albwm y teulu, er enghraifft) ac un o heddiw o'r un man. Mae'r lluniau'n aros ar y ffôn.",
+  "c_old": "Hen lun",
+  "c_new": "Llun o heddiw",
+  "c_slide": "Llithrydd ddoe – heddiw",
+  "m_none": "Nid yw'r pwynt mewn cymuned hysbys (neu nid yw'r data wedi cyrraedd eto).",
+  "m_noemail": "Dim e-bost hysbys. Ffoniwch neu edrychwch ar y wefan.",
+  "m_old": "Mae'r manylion cyswllt yn dyddio o 2020: gwiriwch y cyfeiriad cyn anfon.",
+  "m_category": "Math o broblem",
+  "m_text": "Disgrifiwch y broblem",
+  "m_name": "Eich enw (gofynnol)",
+  "m_open": "✉️ Agor yr e-bost",
+  "m_copy": "📋 Copïo'r testun",
+  "m_need": "Llenwch y disgrifiad a'ch enw.",
+  "m_after": "Atodwch lun, ychwanegwch eich cyfeiriad a phwyswch Anfon yn eich rhaglen e-bost.",
+  "m_copied": "Wedi'i gopïo.",
+  "m_info": "Chi sy'n anfon yr e-bost, wedi'i ysgrifennu yn Rwmaneg; nid yw'r ap yn anfon nac yn storio dim ar unrhyw weinydd. Ni chaiff deisebau dienw ateb.",
+  "near": "📍 Agosaf",
+  "add": "Ychwanegu lle",
+  "loading": "Wrthi'n llwytho…",
+  "inview": "{n} o leoedd yn y golwg",
+  "nodata": "Dim data ar gyfer yr ardal hon eto.",
+  "nofile": "Nid yw'r data ar gael ar hyn o bryd.",
+  "nearnone": "Dim byd hysbys gerllaw.",
+  "noloc": "Dim lleoliad: symudwch y map â llaw.",
+  "walk": "~{n} mun ar droed",
+  "opennow": "Ar agor nawr",
+  "closednow": "Ar gau nawr",
+  "f_open": "Ar agor nawr",
+  "reported": "adroddwyd {t}",
+  "noreport": "Dim adroddiad diweddar.",
+  "go": "🧭 Ewch â fi yno",
+  "fix": "Cywiro yn OpenStreetMap",
+  "foot": "Ffynhonnell: OpenStreetMap · data o {d} · argyfyngau: 112",
+  "added": "Ychwanegwyd gan ddefnyddwyr",
+  "pending": "Yn aros am gadarnhad",
+  "confirm": "✅ Rwy'n cadarnhau ei fod yn bodoli",
+  "consent": "Anfonir yr adroddiad yn ddienw drwy rasys cyfnewid Nostr cyhoeddus: dim ond y lle a'i gyflwr, byth eich safle chi. Anfon?",
+  "place": "Symudwch y map nes bod y + ar y lle, yna tapiwch eto.",
+  "name": "Enw (dewisol, dangosir yn gyhoeddus)",
+  "send": "Anfon",
+  "cancel": "Canslo",
+  "addinfo": "Daw'r safle a'r enw'n gyhoeddus. Mae'r lle'n ymddangos ar y map ar ôl 3 chadarnhad ar o leiaf 2 ddiwrnod.",
+  "sent": "Anfonwyd. Diolch!",
+  "failed": "Methwyd anfon. Rhowch gynnig arall arni nes ymlaen."
+ },
+ "landing": {
+  "how": "Sut mae'n gweithio",
+  "open": "Agor y map",
+  "near": "Agosaf",
+  "places": "o leoedd ar y map",
+  "counties": "o siroedd â data",
+  "updated": "diweddarwyd y data",
+  "install": "Mae'n gosod fel ap ar Android ac iPhone, yn syth o'r porwr.",
+  "s": [
+   [
+    "Agor y map",
+    "Neu tapiwch “Agosaf”. Defnyddir eich safle ar y ffôn yn unig."
+   ],
+   [
+    "Gweld y manylion",
+    "Yr hyn mae OpenStreetMap yn ei ddweud am y lle a'r hyn a adroddodd ymwelwyr diweddar."
+   ],
+   [
+    "Mynd yno",
+    "Mae un botwm yn agor eich ap llywio."
+   ],
+   [
+    "Gadael gair",
+    "Adroddwch y cyflwr ag un tap, yn ddienw, heb gyfrif."
+   ]
+  ],
+  "why": "Pam",
+  "cards": [
+   [
+    "➕",
+    "Rhywbeth ar goll?",
+    "Ychwanegwch y lle ar y map. Bydd pawb yn ei weld ar ôl 3 chadarnhad ar o leiaf 2 ddiwrnod."
+   ],
+   [
+    "🔐",
+    "Dim tracio",
+    "Dim cyfrifon, dim hysbysebion. Dim ond y lle a'i gyflwr sydd mewn adroddiad."
+   ],
+   [
+    "📴",
+    "Gellir ei osod",
+    "Mae'r ap a data'r ardaloedd yr ymweloch â nhw yn aros ar y ffôn. Mae angen y rhyngrwyd ar y map cefndir."
+   ]
+  ],
+  "q": "Cwestiynau",
+  "faq": [
+   [
+    "O ble daw'r data?",
+    "O OpenStreetMap (© cyfranwyr OSM, ODbL), wedi'i lawrlwytho'n awtomatig fesul sir. Gallwch gywiro gwallau'n uniongyrchol yn OpenStreetMap."
+   ],
+   [
+    "Beth sy'n gadael fy ffôn?",
+    "Nid yw'r ap yn anfon eich safle. Mae'r map cefndir yn llwytho o weinyddion OpenStreetMap, sy'n gweld yr ardal rydych yn edrych arni. Mae adroddiad yn mynd yn ddienw drwy rasys cyfnewid Nostr cyhoeddus, a hynny dim ond ar ôl i chi gytuno."
+   ],
+   [
+    "Faint mae'n ei gostio?",
+    "Dim. Cod agored, Apache-2.0."
+   ]
+  ],
+  "jump": "Neidio i",
+  "code": "Cod ffynhonnell",
+  "family": "O'r un teulu"
+ }
+}

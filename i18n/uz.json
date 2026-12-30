@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Suratlar: Wikimedia Commons · maʼlumotlar sanasi: {d}",
+  "c_compare": "🔀 Bugungi surat bilan solishtiring",
+  "c_mine": "Oʻsha paytda va hozir",
+  "c_info": "Eski suratni (masalan, oilaviy albomdan) va oʻsha joyning bugungi suratini tanlang. Suratlar telefonda qoladi.",
+  "c_old": "Eski surat",
+  "c_new": "Bugungi surat",
+  "c_slide": "Oʻsha payt – hozir slayderi",
+  "m_none": "Nuqta maʼlum kommunada emas (yoki maʼlumotlar hali kelmagan).",
+  "m_noemail": "Maʼlum e-mail yoʻq. Qoʻngʻiroq qiling yoki veb-saytni tekshiring.",
+  "m_old": "Aloqa maʼlumotlari 2020-yilga oid: yuborishdan oldin manzilni tekshiring.",
+  "m_category": "Muammo turi",
+  "m_text": "Muammoni tasvirlang",
+  "m_name": "Ismingiz (majburiy)",
+  "m_open": "✉️ E-mailni ochish",
+  "m_copy": "📋 Matnni nusxalash",
+  "m_need": "Tavsif va ismingizni kiriting.",
+  "m_after": "Pochta dasturingizda surat biriktiring, manzilingizni qoʻshing va Yuborish tugmasini bosing.",
+  "m_copied": "Nusxalandi.",
+  "m_info": "E-mailni siz yuborasiz, u rumin tilida yozilgan; ilova hech qanday serverga hech narsa yubormaydi va saqlamaydi. Anonim murojaatlarga javob berilmaydi.",
+  "near": "📍 Eng yaqini",
+  "add": "Joy qoʻshish",
+  "loading": "Yuklanmoqda…",
+  "inview": "Koʻrinayotgan joylar: {n}",
+  "nodata": "Bu hudud uchun hali maʼlumot yoʻq.",
+  "nofile": "Hozircha maʼlumotlar mavjud emas.",
+  "nearnone": "Yaqin atrofda maʼlum hech narsa yoʻq.",
+  "noloc": "Joylashuv yoʻq: xaritani qoʻlda suring.",
+  "walk": "~{n} daqiqalik piyoda yoʻl",
+  "opennow": "Hozir ochiq",
+  "closednow": "Hozir yopiq",
+  "f_open": "Hozir ochiq",
+  "reported": "xabar berilgan: {t}",
+  "noreport": "Soʻnggi xabar yoʻq.",
+  "go": "🧭 U yerga olib boring",
+  "fix": "OpenStreetMapʼda tuzating",
+  "foot": "Manba: OpenStreetMap · maʼlumotlar sanasi: {d} · favqulodda holatlar: 112",
+  "added": "Foydalanuvchilar qoʻshgan",
+  "pending": "Tasdiqlanishi kutilmoqda",
+  "confirm": "✅ Mavjudligini tasdiqlayman",
+  "consent": "Xabar ochiq Nostr relelari orqali anonim yuboriladi: faqat joy va uning holati, sizning joylashuvingiz hech qachon yuborilmaydi. Yuborilsinmi?",
+  "place": "+ belgisi joy ustiga tushguncha xaritani suring, soʻng yana bosing.",
+  "name": "Nomi (ixtiyoriy, hammaga koʻrinadi)",
+  "send": "Yuborish",
+  "cancel": "Bekor qilish",
+  "addinfo": "Joylashuv va nom ommaga ochiq boʻladi. Joy kamida 2 xil kunda 3 ta tasdiqdan keyin xaritada paydo boʻladi.",
+  "sent": "Yuborildi. Rahmat!",
+  "failed": "Yuborib boʻlmadi. Keyinroq qayta urinib koʻring."
+ },
+ "landing": {
+  "how": "Qanday ishlaydi",
+  "open": "Xaritani ochish",
+  "near": "Eng yaqini",
+  "places": "xaritadagi joylar",
+  "counties": "maʼlumotga ega okruglar",
+  "updated": "maʼlumotlar yangilangan",
+  "install": "Android va iPhoneʼda toʻgʻridan-toʻgʻri brauzerdan ilova sifatida oʻrnatiladi.",
+  "s": [
+   [
+    "Xaritani ochish",
+    "Yoki “Eng yaqini” tugmasini bosing. Joylashuvingiz faqat telefonda ishlatiladi."
+   ],
+   [
+    "Tafsilotlarni koʻring",
+    "OpenStreetMap joy haqida nima deydi va yaqinda tashrif buyurganlar nima xabar qilgan."
+   ],
+   [
+    "U yerga boring",
+    "Bitta tugma navigatsiya ilovangizni ochadi."
+   ],
+   [
+    "Xabar qoldiring",
+    "Holatni bir bosishda, anonim va hisobsiz xabar qiling."
+   ]
+  ],
+  "why": "Nega",
+  "cards": [
+   [
+    "➕",
+    "Nimadir yetishmayaptimi?",
+    "Joyni xaritaga qoʻshing. Kamida 2 xil kunda 3 ta tasdiqdan keyin uni hamma koʻradi."
+   ],
+   [
+    "🔐",
+    "Kuzatuvsiz",
+    "Hisob ham, reklama ham yoʻq. Xabarda faqat joy va uning holati boʻladi."
+   ],
+   [
+    "📴",
+    "Oʻrnatsa boʻladi",
+    "Ilova va siz koʻrgan hududlar maʼlumotlari telefonda qoladi. Fon xaritasi uchun internet kerak."
+   ]
+  ],
+  "q": "Savollar",
+  "faq": [
+   [
+    "Maʼlumotlar qayerdan olinadi?",
+    "OpenStreetMapʼdan (© OSM contributors, ODbL), har bir okrug boʻyicha avtomatik yuklab olinadi. Xatolarni toʻgʻridan-toʻgʻri OpenStreetMapʼda tuzatishingiz mumkin."
+   ],
+   [
+    "Telefonimdan nima chiqib ketadi?",
+    "Ilova joylashuvingizni yubormaydi. Fon xaritasi OpenStreetMap serverlaridan yuklanadi va ular siz koʻrayotgan hududni koʻradi. Xabar faqat siz rozi boʻlganingizdan keyin ochiq Nostr relelari orqali anonim yuboriladi."
+   ],
+   [
+    "Narxi qancha?",
+    "Bepul. Ochiq kodli, Apache-2.0."
+   ]
+  ],
+  "jump": "Boʻlimga oʻtish",
+  "code": "Manba kodi",
+  "family": "Shu turkumdagi ilovalar"
+ }
+}

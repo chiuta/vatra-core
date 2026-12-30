@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Argazkiak: Wikimedia Commons · datuen data: {d}",
+  "c_compare": "🔀 Alderatu gaurko argazki batekin",
+  "c_mine": "Orduan eta orain",
+  "c_info": "Aukeratu argazki zahar bat (adibidez, familia-albumekoa) eta leku bereko gaurko bat. Argazkiak telefonoan geratzen dira.",
+  "c_old": "Argazki zaharra",
+  "c_new": "Gaurko argazkia",
+  "c_slide": "Orduan – orain graduatzailea",
+  "m_none": "Puntua ez dago udalerri ezagun batean (edo datuak ez dira oraindik iritsi).",
+  "m_noemail": "Ez da helbide elektronikorik ezagutzen. Deitu edo begiratu webgunea.",
+  "m_old": "Harremanetarako datuak 2020koak dira: egiaztatu helbidea bidali aurretik.",
+  "m_category": "Arazo mota",
+  "m_text": "Deskribatu arazoa",
+  "m_name": "Zure izena (nahitaezkoa)",
+  "m_open": "✉️ Ireki mezu elektronikoa",
+  "m_copy": "📋 Kopiatu testua",
+  "m_need": "Bete deskribapena eta zure izena.",
+  "m_after": "Erantsi argazki bat, gehitu zure helbidea eta sakatu Bidali zure posta-programan.",
+  "m_copied": "Kopiatuta.",
+  "m_info": "Mezu elektronikoa zuk bidaltzen duzu, errumanieraz idatzita; aplikazioak ez du ezer bidaltzen ez gordetzen inongo zerbitzaritan. Eskaera anonimoek ez dute erantzunik jasotzen.",
+  "near": "📍 Hurbilena",
+  "add": "Gehitu leku bat",
+  "loading": "Kargatzen…",
+  "inview": "{n} leku ikusgai",
+  "nodata": "Oraindik ez dago daturik eremu honetarako.",
+  "nofile": "Datuak ez daude erabilgarri une honetan.",
+  "nearnone": "Ez da ezer ezagutzen inguruan.",
+  "noloc": "Kokapenik ez: mugitu mapa eskuz.",
+  "walk": "~{n} min oinez",
+  "opennow": "Orain irekita",
+  "closednow": "Orain itxita",
+  "f_open": "Orain irekita",
+  "reported": "jakinarazpenaren data: {t}",
+  "noreport": "Ez dago azken aldiko jakinarazpenik.",
+  "go": "🧭 Eraman nazazu",
+  "fix": "Zuzendu OpenStreetMap-en",
+  "foot": "Iturria: OpenStreetMap · datuen data: {d} · larrialdiak: 112",
+  "added": "Erabiltzaileek gehitua",
+  "pending": "Berrespenaren zain",
+  "confirm": "✅ Badagoela berresten dut",
+  "consent": "Jakinarazpena modu anonimoan bidaltzen da Nostr errele publikoen bidez: lekua eta haren egoera soilik, inoiz ez zure kokapena. Bidali?",
+  "place": "Mugitu mapa + ikurra lekuaren gainean jarri arte, eta sakatu berriro.",
+  "name": "Izena (aukerakoa, publikoki erakusten da)",
+  "send": "Bidali",
+  "cancel": "Utzi",
+  "addinfo": "Kokapena eta izena publiko bihurtzen dira. Lekua mapan agertzen da gutxienez 2 egun desberdinetan 3 berrespen jaso ondoren.",
+  "sent": "Bidalita. Eskerrik asko!",
+  "failed": "Ezin izan da bidali. Saiatu berriro geroago."
+ },
+ "landing": {
+  "how": "Nola funtzionatzen duen",
+  "open": "Ireki mapa",
+  "near": "Hurbilena",
+  "places": "leku mapan",
+  "counties": "konderri datuekin",
+  "updated": "datuak eguneratuta",
+  "install": "Aplikazio gisa instalatzen da Android eta iPhone gailuetan, zuzenean nabigatzailetik.",
+  "s": [
+   [
+    "Ireki mapa",
+    "Edo sakatu “Hurbilena”. Zure kokapena telefonoan bakarrik erabiltzen da."
+   ],
+   [
+    "Ikusi xehetasunak",
+    "OpenStreetMap-ek lekuari buruz dioena eta azken bisitariek jakinarazi dutena."
+   ],
+   [
+    "Joan hara",
+    "Botoi batek zure nabigazio-aplikazioa irekitzen du."
+   ],
+   [
+    "Utzi ohar bat",
+    "Jakinarazi egoera sakatze bakarrarekin, anonimoki, konturik gabe."
+   ]
+  ],
+  "why": "Zergatik",
+  "cards": [
+   [
+    "➕",
+    "Zerbait falta da?",
+    "Gehitu lekua mapan. Guztiek ikusten dute gutxienez 2 egun desberdinetan 3 berrespen jaso ondoren."
+   ],
+   [
+    "🔐",
+    "Jarraipenik ez",
+    "Ez konturik, ez iragarkirik. Jakinarazpen batek lekua eta haren egoera baino ez ditu."
+   ],
+   [
+    "📴",
+    "Instalagarria",
+    "Aplikazioa eta bisitatu dituzun eremuetako datuak telefonoan geratzen dira. Atzeko mapak internet behar du."
+   ]
+  ],
+  "q": "Galderak",
+  "faq": [
+   [
+    "Nondik datoz datuak?",
+    "OpenStreetMap-etik (© OSM laguntzaileak, ODbL), automatikoki deskargatuta konderriz konderri. Akatsak zuzenean OpenStreetMap-en zuzen ditzakezu."
+   ],
+   [
+    "Zer ateratzen da nire telefonotik?",
+    "Aplikazioak ez du zure kokapena bidaltzen. Atzeko mapa OpenStreetMap-en zerbitzarietatik kargatzen da, eta horiek ikusten duzun eremua ikusten dute. Jakinarazpen bat anonimoki doa Nostr errele publikoen bidez, zuk onartu ondoren bakarrik."
+   ],
+   [
+    "Zenbat balio du?",
+    "Ezer ez. Kode irekia, Apache-2.0."
+   ]
+  ],
+  "jump": "Joan hona",
+  "code": "Iturburu-kodea",
+  "family": "Familia berekoak"
+ }
+}

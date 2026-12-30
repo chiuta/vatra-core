@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotografije: Wikimedia Commons · podaci od {d}",
+  "c_compare": "🔀 Uporedi s današnjom fotografijom",
+  "c_mine": "Nekad i sad",
+  "c_info": "Odaberite staru fotografiju (npr. iz porodičnog albuma) i današnju s istog mjesta. Fotografije ostaju na telefonu.",
+  "c_old": "Stara fotografija",
+  "c_new": "Današnja fotografija",
+  "c_slide": "Klizač nekad – sad",
+  "m_none": "Tačka nije u poznatoj općini (ili podaci još nisu stigli).",
+  "m_noemail": "Nema poznate e-mail adrese. Nazovite ili provjerite web stranicu.",
+  "m_old": "Kontakti su iz 2020.: provjerite adresu prije slanja.",
+  "m_category": "Vrsta problema",
+  "m_text": "Opišite problem",
+  "m_name": "Vaše ime (obavezno)",
+  "m_open": "✉️ Otvori e-mail",
+  "m_copy": "📋 Kopiraj tekst",
+  "m_need": "Unesite opis i svoje ime.",
+  "m_after": "Priložite fotografiju, dodajte svoju adresu i pritisnite Pošalji u svom programu za e-poštu.",
+  "m_copied": "Kopirano.",
+  "m_info": "E-mail šaljete vi, napisan je na rumunskom; aplikacija ništa ne šalje i ne čuva ni na jednom serveru. Na anonimne predstavke se ne odgovara.",
+  "near": "📍 Najbliže",
+  "add": "Dodaj mjesto",
+  "loading": "Učitavanje…",
+  "inview": "Mjesta u prikazu: {n}",
+  "nodata": "Za ovo područje još nema podataka.",
+  "nofile": "Podaci trenutno nisu dostupni.",
+  "nearnone": "Ništa poznato u blizini.",
+  "noloc": "Nema lokacije: pomjerajte kartu ručno.",
+  "walk": "~{n} min hoda",
+  "opennow": "Trenutno otvoreno",
+  "closednow": "Trenutno zatvoreno",
+  "f_open": "Trenutno otvoreno",
+  "reported": "prijavljeno {t}",
+  "noreport": "Nema nedavnih prijava.",
+  "go": "🧭 Odvedi me tamo",
+  "fix": "Ispravi u OpenStreetMap",
+  "foot": "Izvor: OpenStreetMap · podaci od {d} · hitni slučajevi: 112",
+  "added": "Dodali korisnici",
+  "pending": "Čeka potvrdu",
+  "confirm": "✅ Potvrđujem da postoji",
+  "consent": "Prijava se šalje anonimno preko javnih Nostr releja: samo mjesto i njegovo stanje, nikada vaš položaj. Poslati?",
+  "place": "Pomjerajte kartu dok + ne bude na mjestu, zatim ponovo dodirnite.",
+  "name": "Naziv (neobavezno, javno se prikazuje)",
+  "send": "Pošalji",
+  "cancel": "Otkaži",
+  "addinfo": "Položaj i naziv postaju javni. Mjesto se pojavljuje na karti nakon 3 potvrde u najmanje 2 dana.",
+  "sent": "Poslano. Hvala!",
+  "failed": "Slanje nije uspjelo. Pokušajte ponovo kasnije."
+ },
+ "landing": {
+  "how": "Kako radi",
+  "open": "Otvori kartu",
+  "near": "Najbliže",
+  "places": "mjesta na karti",
+  "counties": "županije s podacima",
+  "updated": "podaci ažurirani",
+  "install": "Instalira se kao aplikacija na Android i iPhone, direktno iz preglednika.",
+  "s": [
+   [
+    "Otvori kartu",
+    "Ili dodirnite „Najbliže“. Vaš položaj koristi se samo na telefonu."
+   ],
+   [
+    "Pogledajte detalje",
+    "Šta OpenStreetMap kaže o mjestu i šta su nedavni posjetioci prijavili."
+   ],
+   [
+    "Krenite tamo",
+    "Jedno dugme otvara vašu aplikaciju za navigaciju."
+   ],
+   [
+    "Ostavite poruku",
+    "Prijavite stanje jednim dodirom, anonimno, bez računa."
+   ]
+  ],
+  "why": "Zašto",
+  "cards": [
+   [
+    "➕",
+    "Nešto nedostaje?",
+    "Dodajte mjesto na kartu. Svi ga vide nakon 3 potvrde u najmanje 2 dana."
+   ],
+   [
+    "🔐",
+    "Bez praćenja",
+    "Bez računa, bez reklama. Prijava sadrži samo mjesto i njegovo stanje."
+   ],
+   [
+    "📴",
+    "Može se instalirati",
+    "Aplikacija i podaci o područjima koja ste posjetili ostaju na telefonu. Za pozadinsku kartu potreban je internet."
+   ]
+  ],
+  "q": "Pitanja",
+  "faq": [
+   [
+    "Odakle dolaze podaci?",
+    "Iz OpenStreetMap (© OSM saradnici, ODbL), automatski se preuzimaju županija po županija. Greške možete ispraviti direktno u OpenStreetMap."
+   ],
+   [
+    "Šta izlazi iz mog telefona?",
+    "Aplikacija ne šalje vaš položaj. Pozadinska karta učitava se sa OpenStreetMap servera, koji vide područje koje gledate. Prijava se šalje anonimno preko javnih Nostr releja, i to tek nakon vašeg pristanka."
+   ],
+   [
+    "Koliko košta?",
+    "Ništa. Otvoreni kôd, Apache-2.0."
+   ]
+  ],
+  "jump": "Idi na",
+  "code": "Izvorni kôd",
+  "family": "Ista porodica"
+ }
+}

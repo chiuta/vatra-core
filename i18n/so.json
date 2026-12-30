@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Sawirro: Wikimedia Commons · xog laga bilaabo {d}",
+  "c_compare": "🔀 Barbar dhig sawir maanta ah",
+  "c_mine": "Waagii hore iyo hadda",
+  "c_info": "Dooro sawir duug ah (tusaale albamka qoyska) iyo mid maanta laga qaaday isla goobta. Sawirradu waxay ku hadhayaan telefoonka.",
+  "c_old": "Sawir duug ah",
+  "c_new": "Sawirka maanta",
+  "c_slide": "Slaydhka waagii – hadda",
+  "m_none": "Barta kuma taal degmo la yaqaan (ama xogtu weli ma soo gaadhin).",
+  "m_noemail": "Ma jiro iimayl la yaqaan. Soo wac ama eeg mareegta.",
+  "m_old": "Xiriirrada waxay ka yihiin 2020: hubi cinwaanka intaadan dirin.",
+  "m_category": "Nooca dhibaatada",
+  "m_text": "Sharax dhibaatada",
+  "m_name": "Magacaaga (waa waajib)",
+  "m_open": "✉️ Fur iimaylka",
+  "m_copy": "📋 Koobiyee qoraalka",
+  "m_need": "Buuxi sharaxaadda iyo magacaaga.",
+  "m_after": "Ku lifaaq sawir, ku dar cinwaankaaga, kadibna riix Dir barnaamijkaaga boostada.",
+  "m_copied": "Waa la koobiyeeyay.",
+  "m_info": "Iimaylka adiga ayaa diraya, waxaana lagu qoraa Af-Romaaniya; app-ku waxba kuma diro, kumana kaydiyo server. Cabashooyinka aan magaca lahayn jawaab ma helaan.",
+  "near": "📍 Ugu dhow",
+  "add": "Ku dar goob",
+  "loading": "Waa la soo rarayaa…",
+  "inview": "{n} goobood ayaa muuqda",
+  "nodata": "Weli xog looma hayo aaggan.",
+  "nofile": "Xogta hadda lama heli karo.",
+  "nearnone": "Wax la yaqaan oo dhow ma jiraan.",
+  "noloc": "Goob lama helin: khariidadda gacanta ku dhaqaaji.",
+  "walk": "~{n} daqiiqo oo lug ah",
+  "opennow": "Hadda wuu furan yahay",
+  "closednow": "Hadda wuu xiran yahay",
+  "f_open": "Hadda wuu furan yahay",
+  "reported": "la soo sheegay {t}",
+  "noreport": "Ma jiro warbixin dhowaan ah.",
+  "go": "🧭 I gee halkaas",
+  "fix": "Ku sax OpenStreetMap",
+  "foot": "Xigasho: OpenStreetMap · xog laga bilaabo {d} · xaaladaha degdegga ah: 112",
+  "added": "Ay isticmaalayaashu ku dareen",
+  "pending": "Sugaya xaqiijin",
+  "confirm": "✅ Waan xaqiijinayaa inuu jiro",
+  "consent": "Warbixinta waxaa si qarsoodi ah loogu diraa relay-yada dadweynaha ee Nostr: kaliya goobta iyo xaaladdeeda, marna meesha aad joogto. Ma dirtaa?",
+  "place": "Dhaqaaji khariidadda ilaa + uu ku dul fariisto goobta, kadibna mar kale taabo.",
+  "name": "Magac (ikhtiyaari, si guud ayaa loo muujinayaa)",
+  "send": "Dir",
+  "cancel": "Jooji",
+  "addinfo": "Booska iyo magacu waxay noqonayaan kuwo dadweyne. Goobtu waxay khariidadda ka soo muuqataa kadib 3 xaqiijin oo ugu yaraan 2 maalmood ah.",
+  "sent": "Waa la diray. Mahadsanid!",
+  "failed": "Lama diri karin. Dib u isku day hadhow."
+ },
+ "landing": {
+  "how": "Sida ay u shaqeyso",
+  "open": "Fur khariidadda",
+  "near": "Ugu dhow",
+  "places": "goobood oo khariidadda ku jira",
+  "counties": "gobol oo xog leh",
+  "updated": "xogta la cusboonaysiiyay",
+  "install": "Waxay ugu rakibantaa sidii app Android iyo iPhone, toos uga timid browser-ka.",
+  "s": [
+   [
+    "Fur khariidadda",
+    "Ama taabo “Ugu dhow”. Meesha aad joogto waxaa lagu isticmaalaa telefoonka oo kaliya."
+   ],
+   [
+    "Eeg faahfaahinta",
+    "Waxa OpenStreetMap ka sheegayso goobta iyo waxa booqdayaashii dhowaa ay soo sheegeen."
+   ],
+   [
+    "Halkaas tag",
+    "Hal badhan ayaa furaya app-kaaga jihaynta."
+   ],
+   [
+    "Eray uga tag",
+    "Xaaladda ku soo sheeg hal taabasho, adigoo qarsoon, akoon la'aan."
+   ]
+  ],
+  "why": "Sababta",
+  "cards": [
+   [
+    "➕",
+    "Ma wax baa maqan?",
+    "Goobta ku dar khariidadda. Qof walba wuu arkayaa kadib 3 xaqiijin oo ugu yaraan 2 maalmood ah."
+   ],
+   [
+    "🔐",
+    "Lama socod la'aan",
+    "Akoon ma jiro, xayeysiis ma jiro. Warbixintu waxay sidaa kaliya goobta iyo xaaladdeeda."
+   ],
+   [
+    "📴",
+    "Waa la rakibi karaa",
+    "App-ka iyo xogta aagagga aad booqatay waxay ku hadhayaan telefoonka. Khariidadda gadaasha waxay u baahan tahay internet."
+   ]
+  ],
+  "q": "Su'aalo",
+  "faq": [
+   [
+    "Xogtu xaggee bay ka timaaddaa?",
+    "Waxay ka timaaddaa OpenStreetMap (© OSM contributors, ODbL), oo si toos ah loo soo dejiyo gobol gobol. Khaladaadka waxaad si toos ah ugu saxi kartaa OpenStreetMap."
+   ],
+   [
+    "Maxaa telefoonkayga ka baxaya?",
+    "App-ku ma diro meesha aad joogto. Khariidadda gadaasha waxaa laga soo raraa server-yada OpenStreetMap, kuwaas oo arka aagga aad eegayso. Warbixintu si qarsoodi ah ayay ugu baxdaa relay-yada dadweynaha ee Nostr, kaliya kadib markaad ogolaato."
+   ],
+   [
+    "Immisa ayay ku kacaysaa?",
+    "Waxba. Il furan, Apache-2.0."
+   ]
+  ],
+  "jump": "U bood",
+  "code": "Koodka asalka",
+  "family": "Isla qoyska"
+ }
+}

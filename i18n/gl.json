@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotos: Wikimedia Commons · datos do {d}",
+  "c_compare": "🔀 Comparar cunha foto actual",
+  "c_mine": "Antes e agora",
+  "c_info": "Escolle unha foto antiga (por exemplo, do álbum familiar) e unha de hoxe desde o mesmo lugar. As fotos quedan no teléfono.",
+  "c_old": "Foto antiga",
+  "c_new": "Foto actual",
+  "c_slide": "Control desprazable antes – agora",
+  "m_none": "O punto non está nun concello coñecido (ou os datos aínda non chegaron).",
+  "m_noemail": "Non se coñece ningún correo electrónico. Chama ou consulta o sitio web.",
+  "m_old": "Os contactos son de 2020: comproba o enderezo antes de enviar.",
+  "m_category": "Tipo de problema",
+  "m_text": "Describe o problema",
+  "m_name": "O teu nome (obrigatorio)",
+  "m_open": "✉️ Abrir o correo",
+  "m_copy": "📋 Copiar o texto",
+  "m_need": "Enche a descrición e o teu nome.",
+  "m_after": "Achega unha foto, engade o teu enderezo e preme Enviar no teu programa de correo.",
+  "m_copied": "Copiado.",
+  "m_info": "O correo envíalo ti, escrito en romanés; a aplicación non envía nin garda nada en ningún servidor. As peticións anónimas non reciben resposta.",
+  "near": "📍 Máis próximo",
+  "add": "Engadir un lugar",
+  "loading": "Cargando…",
+  "inview": "{n} lugares á vista",
+  "nodata": "Aínda non hai datos desta zona.",
+  "nofile": "Os datos non están dispoñibles neste momento.",
+  "nearnone": "Non se coñece nada preto.",
+  "noloc": "Sen localización: move o mapa á man.",
+  "walk": "~{n} min a pé",
+  "opennow": "Aberto agora",
+  "closednow": "Pechado agora",
+  "f_open": "Aberto agora",
+  "reported": "comunicado {t}",
+  "noreport": "Non hai avisos recentes.",
+  "go": "🧭 Lévame alí",
+  "fix": "Corrixilo en OpenStreetMap",
+  "foot": "Fonte: OpenStreetMap · datos do {d} · emerxencias: 112",
+  "added": "Engadidos por persoas usuarias",
+  "pending": "Pendente de confirmación",
+  "confirm": "✅ Confirmo que existe",
+  "consent": "O aviso envíase de forma anónima a través de repetidores Nostr públicos: só o lugar e o seu estado, nunca a túa posición. Enviar?",
+  "place": "Move o mapa ata que o + quede sobre o lugar e toca de novo.",
+  "name": "Nome (opcional, amósase publicamente)",
+  "send": "Enviar",
+  "cancel": "Cancelar",
+  "addinfo": "A posición e o nome fanse públicos. O lugar aparece no mapa despois de 3 confirmacións en polo menos 2 días.",
+  "sent": "Enviado. Grazas!",
+  "failed": "Non se puido enviar. Téntao de novo máis tarde."
+ },
+ "landing": {
+  "how": "Como funciona",
+  "open": "Abrir o mapa",
+  "near": "Máis próximo",
+  "places": "lugares no mapa",
+  "counties": "condados con datos",
+  "updated": "datos actualizados",
+  "install": "Instálase como aplicación en Android e iPhone, directamente desde o navegador.",
+  "s": [
+   [
+    "Abrir o mapa",
+    "Ou toca «Máis próximo». A túa posición só se usa no teléfono."
+   ],
+   [
+    "Ver os detalles",
+    "O que di OpenStreetMap sobre o lugar e o que comunicaron visitantes recentes."
+   ],
+   [
+    "Ir alí",
+    "Un botón abre a túa aplicación de navegación."
+   ],
+   [
+    "Deixa un aviso",
+    "Comunica o estado cun toque, de forma anónima, sen conta."
+   ]
+  ],
+  "why": "Por que",
+  "cards": [
+   [
+    "➕",
+    "Falta algo?",
+    "Engade o lugar no mapa. Todo o mundo o verá despois de 3 confirmacións en polo menos 2 días."
+   ],
+   [
+    "🔐",
+    "Sen rastrexo",
+    "Sen contas nin anuncios. Un aviso só contén o lugar e o seu estado."
+   ],
+   [
+    "📴",
+    "Instalable",
+    "A aplicación e os datos das zonas que visitaches quedan no teléfono. O mapa de fondo precisa internet."
+   ]
+  ],
+  "q": "Preguntas",
+  "faq": [
+   [
+    "De onde veñen os datos?",
+    "De OpenStreetMap (© colaboradores de OSM, ODbL), descargados automaticamente condado a condado. Podes corrixir erros directamente en OpenStreetMap."
+   ],
+   [
+    "Que sae do meu teléfono?",
+    "A aplicación non envía a túa posición. O mapa de fondo cárgase desde os servidores de OpenStreetMap, que ven a zona que consultas. Un aviso envíase de forma anónima a través de repetidores Nostr públicos, só despois de que ti o aceptes."
+   ],
+   [
+    "Canto custa?",
+    "Nada. Código aberto, Apache-2.0."
+   ]
+  ],
+  "jump": "Ir a",
+  "code": "Código fonte",
+  "family": "Da mesma familia"
+ }
+}

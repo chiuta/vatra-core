@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Àwọn fọ́tò: Wikimedia Commons · dátà láti {d}",
+  "c_compare": "🔀 Fi wé fọ́tò òde òní",
+  "c_mine": "Ìgbà náà àti ìsinsìnyí",
+  "c_info": "Yan fọ́tò àtijọ́ kan (bíi láti inú àwo-orin fọ́tò ìdílé) àti ọ̀kan ti òní láti ibi kan náà. Àwọn fọ́tò kì í kúrò lórí fóònù.",
+  "c_old": "Fọ́tò àtijọ́",
+  "c_new": "Fọ́tò òní",
+  "c_slide": "Ohun ìfàsẹ́yìn-síwájú ìgbà náà – ìsinsìnyí",
+  "m_none": "Ojú-ibi náà kò sí ní àgbègbè ìjọba ìbílẹ̀ tí a mọ̀ (tàbí dátà kò tíì dé).",
+  "m_noemail": "Kò sí ímeèlì tí a mọ̀. Pè wọ́n tàbí wo ojúlé wẹ́ẹ̀bù.",
+  "m_old": "Àwọn àlàyé ìkànsí jẹ́ ti ọdún 2020: ṣàyẹ̀wò àdírẹ́sì náà kí o tó firánṣẹ́.",
+  "m_category": "Irú ìṣòro",
+  "m_text": "Ṣàpèjúwe ìṣòro náà",
+  "m_name": "Orúkọ rẹ (pọn dandan)",
+  "m_open": "✉️ Ṣí ímeèlì náà",
+  "m_copy": "📋 Da ọ̀rọ̀ náà kọ",
+  "m_need": "Kọ àpèjúwe àti orúkọ rẹ sínú rẹ̀.",
+  "m_after": "So fọ́tò mọ́ ọn, fi àdírẹ́sì rẹ kún un, kí o sì tẹ Firánṣẹ́ nínú ètò ímeèlì rẹ.",
+  "m_copied": "A ti dà á kọ.",
+  "m_info": "Ìwọ ni o máa fi ímeèlì náà ránṣẹ́, tí a kọ ní èdè Romanian; áàpù náà kì í fi nǹkan kan ránṣẹ́ tàbí tọ́jú rẹ̀ sórí sáfà kankan. Àwọn ìwé ẹ̀bẹ̀ tí kò ní orúkọ kì í gba èsì.",
+  "near": "📍 Tó súnmọ́ jù",
+  "add": "Fi ibi kan kún un",
+  "loading": "Ó ń gbé jáde…",
+  "inview": "Àwọn ibi {n} tó hàn",
+  "nodata": "Kò tíì sí dátà fún àgbègbè yìí.",
+  "nofile": "Dátà kò sí lárọ̀ọ́wọ́tó báyìí.",
+  "nearnone": "Kò sí nǹkan tí a mọ̀ nítòsí.",
+  "noloc": "Kò sí ipò rẹ: fi ọwọ́ gbé máàpù náà.",
+  "walk": "Ìrìn ìṣẹ́jú ~{n}",
+  "opennow": "Ó ṣí báyìí",
+  "closednow": "Ó ti pa báyìí",
+  "f_open": "Ó ṣí báyìí",
+  "reported": "a jábọ̀ rẹ̀ {t}",
+  "noreport": "Kò sí ìjábọ̀ láìpẹ́.",
+  "go": "🧭 Mú mi lọ sí ibẹ̀",
+  "fix": "Tún un ṣe nínú OpenStreetMap",
+  "foot": "Orísun: OpenStreetMap · dátà láti {d} · pàjáwìrì: 112",
+  "added": "Àwọn olùmúlò ló fi kún un",
+  "pending": "Ó ń dúró de ìmúdájú",
+  "confirm": "✅ Mo jẹ́rìí pé ó wà",
+  "consent": "A máa fi ìjábọ̀ náà ránṣẹ́ láìsí orúkọ nípasẹ̀ àwọn relay Nostr gbangba: ibi náà àti ipò rẹ̀ nìkan, kì í ṣe ibi tí o wà. Ṣé kí a firánṣẹ́?",
+  "place": "Gbé máàpù náà títí + yóò fi bọ́ sórí ibi náà, lẹ́yìn náà tún tẹ̀ ẹ́.",
+  "name": "Orúkọ (kò pọn dandan, yóò hàn sí gbogbo ènìyàn)",
+  "send": "Firánṣẹ́",
+  "cancel": "Fagilé",
+  "addinfo": "Ipò náà àti orúkọ náà yóò di ti gbangba. Ibi náà yóò hàn lórí máàpù lẹ́yìn ìmúdájú 3 ní ó kéré tán ọjọ́ 2.",
+  "sent": "A ti firánṣẹ́. A dúpẹ́!",
+  "failed": "Kò ṣeé firánṣẹ́. Tún gbìyànjú nígbà mìíràn."
+ },
+ "landing": {
+  "how": "Bí ó ṣe ń ṣiṣẹ́",
+  "open": "Ṣí máàpù",
+  "near": "Tó súnmọ́ jù",
+  "places": "àwọn ibi lórí máàpù",
+  "counties": "àwọn county tí ó ní dátà",
+  "updated": "dátà tí a sọ di tuntun",
+  "install": "Ó ń fi ara rẹ̀ sórí Android àti iPhone bí áàpù, tààrà láti inú aṣàwákiri.",
+  "s": [
+   [
+    "Ṣí máàpù",
+    "Tàbí tẹ “Tó súnmọ́ jù”. Orí fóònù nìkan ni a ti ń lo ipò rẹ."
+   ],
+   [
+    "Wo àlàyé",
+    "Ohun tí OpenStreetMap sọ nípa ibi náà àti ohun tí àwọn tó ṣèbẹ̀wò láìpẹ́ jábọ̀."
+   ],
+   [
+    "Lọ síbẹ̀",
+    "Bọ́tìnì kan ṣoṣo ń ṣí áàpù atọ́nà rẹ."
+   ],
+   [
+    "Fi ọ̀rọ̀ kan sílẹ̀",
+    "Jábọ̀ ipò rẹ̀ pẹ̀lú ìtẹ̀ kan, láìsí orúkọ, láìsí àkáǹtì."
+   ]
+  ],
+  "why": "Ìdí",
+  "cards": [
+   [
+    "➕",
+    "Ṣé nǹkan kan sọnù?",
+    "Fi ibi náà kún máàpù. Gbogbo ènìyàn yóò rí i lẹ́yìn ìmúdájú 3 ní ó kéré tán ọjọ́ 2."
+   ],
+   [
+    "🔐",
+    "Kò sí ìtọpinpin",
+    "Kò sí àkáǹtì, kò sí ìpolówó. Ibi náà àti ipò rẹ̀ nìkan ni ìjábọ̀ kan ní."
+   ],
+   [
+    "📴",
+    "Ó ṣeé fi sórí ẹ̀rọ",
+    "Áàpù náà àti dátà àwọn àgbègbè tí o ti ṣèbẹ̀wò sí máa ń wà lórí fóònù. Máàpù ẹ̀yìn nílò íńtánẹ́ẹ̀tì."
+   ]
+  ],
+  "q": "Àwọn ìbéèrè",
+  "faq": [
+   [
+    "Níbo ni dátà náà ti wá?",
+    "Láti OpenStreetMap (© àwọn olùkópa OSM, ODbL), tí a ń gbà sílẹ̀ fúnrarẹ̀ ní county kan lẹ́yìn òmíràn. O lè ṣàtúnṣe àwọn àṣìṣe tààrà nínú OpenStreetMap."
+   ],
+   [
+    "Kí ló ń kúrò lórí fóònù mi?",
+    "Áàpù náà kì í fi ipò rẹ ránṣẹ́. Máàpù ẹ̀yìn ń wá láti àwọn sáfà OpenStreetMap, tí wọ́n lè rí àgbègbè tí o ń wò. Ìjábọ̀ máa ń lọ láìsí orúkọ nípasẹ̀ àwọn relay Nostr gbangba, lẹ́yìn tí o bá gbà nìkan."
+   ],
+   [
+    "Èló ni owó rẹ̀?",
+    "Kò sí owó. Orísun ṣíṣí, Apache-2.0."
+   ]
+  ],
+  "jump": "Fò lọ sí",
+  "code": "Kóòdù orísun",
+  "family": "Ìdílé kan náà"
+ }
+}

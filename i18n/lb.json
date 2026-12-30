@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotoen: Wikimedia Commons · Date vum {d}",
+  "c_compare": "🔀 Mat enger Foto vun haut vergläichen",
+  "c_mine": "Fréier an haut",
+  "c_info": "Wielt eng al Foto (zum Beispill aus dem Familljenalbum) an eng vun haut vun der selwechter Plaz. D'Fotoe bleiwen um Telefon.",
+  "c_old": "Al Foto",
+  "c_new": "Foto vun haut",
+  "c_slide": "Schieber fréier – haut",
+  "m_none": "De Punkt läit an kenger bekannter Gemeng (oder d'Date sinn nach net ukomm).",
+  "m_noemail": "Keng E-Mail bekannt. Rufft un oder kuckt um Website.",
+  "m_old": "D'Kontakter stame vun 2020: kontrolléiert d'Adress, ier Dir schéckt.",
+  "m_category": "Zort vu Problem",
+  "m_text": "Beschreift de Problem",
+  "m_name": "Ären Numm (obligatoresch)",
+  "m_open": "✉️ D'E-Mail opmaachen",
+  "m_copy": "📋 Den Text kopéieren",
+  "m_need": "Fëllt d'Beschreiwung an Ären Numm aus.",
+  "m_after": "Hänkt eng Foto un, setzt Är Adress derbäi an dréckt an Ärem Mailprogramm op Schécken.",
+  "m_copied": "Kopéiert.",
+  "m_info": "D'E-Mail gëtt vun Iech geschéckt, op Rumänesch geschriwwen; d'App schéckt a späichert näischt op engem Server. Anonym Petitioune kréie keng Äntwert.",
+  "near": "📍 Am nootsten",
+  "add": "Eng Plaz derbäisetzen",
+  "loading": "Lueden…",
+  "inview": "{n} Plazen am Bild",
+  "nodata": "Nach keng Date fir dës Géigend.",
+  "nofile": "D'Date sinn am Moment net disponibel.",
+  "nearnone": "Näischt Bekanntes an der Géigend.",
+  "noloc": "Keng Positioun: réckelt d'Kaart mat der Hand.",
+  "walk": "~{n} Min. ze Fouss",
+  "opennow": "Elo op",
+  "closednow": "Elo zou",
+  "f_open": "Elo op",
+  "reported": "gemellt {t}",
+  "noreport": "Keng rezent Meldung.",
+  "go": "🧭 Bréngt mech dohin",
+  "fix": "An OpenStreetMap verbesseren",
+  "foot": "Quell: OpenStreetMap · Date vum {d} · Noutfäll: 112",
+  "added": "Vun de Benotzer derbäigesat",
+  "pending": "Waart op Bestätegung",
+  "confirm": "✅ Ech bestätegen, datt et se gëtt",
+  "consent": "D'Meldung gëtt anonym iwwer ëffentlech Nostr-Relais geschéckt: nëmmen d'Plaz an hiren Zoustand, ni Är Positioun. Schécken?",
+  "place": "Réckelt d'Kaart, bis den + op der Plaz läit, an tippt dann nach eng Kéier.",
+  "name": "Numm (fakultativ, gëtt ëffentlech gewisen)",
+  "send": "Schécken",
+  "cancel": "Ofbriechen",
+  "addinfo": "D'Positioun an den Numm ginn ëffentlech. D'Plaz erschéngt op der Kaart no 3 Bestätegungen un op d'mannst 2 Deeg.",
+  "sent": "Geschéckt. Merci!",
+  "failed": "Konnt net geschéckt ginn. Probéiert méi spéit nach eng Kéier."
+ },
+ "landing": {
+  "how": "Wéi et funktionéiert",
+  "open": "D'Kaart opmaachen",
+  "near": "Am nootsten",
+  "places": "Plazen op der Kaart",
+  "counties": "Kreeser mat Daten",
+  "updated": "Date aktualiséiert",
+  "install": "Léisst sech als App op Android an iPhone installéieren, direkt aus dem Browser.",
+  "s": [
+   [
+    "D'Kaart opmaachen",
+    "Oder tippt op „Am nootsten“. Är Positioun gëtt nëmmen um Telefon benotzt."
+   ],
+   [
+    "D'Detailer kucken",
+    "Wat OpenStreetMap iwwer d'Plaz seet a wat Visiteure viru kuerzem gemellt hunn."
+   ],
+   [
+    "Dohi goen",
+    "Ee Knäppche mécht Är Navigatiouns-App op."
+   ],
+   [
+    "E Wuert hannerloossen",
+    "Mellt den Zoustand mat engem Tipp, anonym, ouni Kont."
+   ]
+  ],
+  "why": "Firwat",
+  "cards": [
+   [
+    "➕",
+    "Feelt eppes?",
+    "Setzt d'Plaz op d'Kaart derbäi. Jiddereen gesäit se no 3 Bestätegungen un op d'mannst 2 Deeg."
+   ],
+   [
+    "🔐",
+    "Keen Tracking",
+    "Keng Konten, keng Reklammen. Eng Meldung enthält nëmmen d'Plaz an hiren Zoustand."
+   ],
+   [
+    "📴",
+    "Installéierbar",
+    "D'App an d'Date vun de Géigenden, déi Dir besicht hutt, bleiwen um Telefon. D'Hannergrondkaart brauch Internet."
+   ]
+  ],
+  "q": "Froen",
+  "faq": [
+   [
+    "Vu wou kommen d'Daten?",
+    "Vun OpenStreetMap (© OSM-Contributeuren, ODbL), automatesch Krees fir Krees erofgelueden. Dir kënnt Feeler direkt an OpenStreetMap verbesseren."
+   ],
+   [
+    "Wat verléisst mäin Telefon?",
+    "D'App schéckt Är Positioun net. D'Hannergrondkaart gëtt vun den OpenStreetMap-Servere gelueden, déi d'Géigend gesinn, déi Dir kuckt. Eng Meldung geet anonym iwwer ëffentlech Nostr-Relais, eréischt nodeems Dir zougestëmmt hutt."
+   ],
+   [
+    "Wat kascht et?",
+    "Näischt. Open Source, Apache-2.0."
+   ]
+  ],
+  "jump": "Sprange bei",
+  "code": "Quellcode",
+  "family": "Déi selwecht Famill"
+ }
+}

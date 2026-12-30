@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Myndir: Wikimedia Commons · gögn frá {d}",
+  "c_compare": "🔀 Bera saman við mynd frá í dag",
+  "c_mine": "Þá og nú",
+  "c_info": "Veldu gamla mynd (t.d. úr fjölskyldualbúminu) og aðra frá í dag, tekna á sama stað. Myndirnar fara ekki úr símanum.",
+  "c_old": "Gömul mynd",
+  "c_new": "Mynd frá í dag",
+  "c_slide": "Sleði þá – nú",
+  "m_none": "Punkturinn er ekki í þekktu sveitarfélagi (eða gögnin hafa ekki borist enn).",
+  "m_noemail": "Ekkert netfang þekkt. Hringdu eða skoðaðu vefsíðuna.",
+  "m_old": "Tengiliðaupplýsingarnar eru frá 2020: athugaðu netfangið áður en þú sendir.",
+  "m_category": "Tegund vandamáls",
+  "m_text": "Lýstu vandamálinu",
+  "m_name": "Nafnið þitt (nauðsynlegt)",
+  "m_open": "✉️ Opna tölvupóstinn",
+  "m_copy": "📋 Afrita textann",
+  "m_need": "Fylltu út lýsinguna og nafnið þitt.",
+  "m_after": "Hengdu við mynd, bættu við heimilisfanginu þínu og ýttu á Senda í póstforritinu.",
+  "m_copied": "Afritað.",
+  "m_info": "Þú sendir tölvupóstinn og hann er skrifaður á rúmensku; appið sendir ekkert og geymir ekkert á neinum netþjóni. Nafnlausum erindum er ekki svarað.",
+  "near": "📍 Næsta",
+  "add": "Bæta við stað",
+  "loading": "Hleð…",
+  "inview": "{n} staðir á skjánum",
+  "nodata": "Engin gögn fyrir þetta svæði enn.",
+  "nofile": "Gögn eru ekki tiltæk eins og er.",
+  "nearnone": "Ekkert þekkt í nágrenninu.",
+  "noloc": "Engin staðsetning: færðu kortið handvirkt.",
+  "walk": "~{n} mín. gangur",
+  "opennow": "Opið núna",
+  "closednow": "Lokað núna",
+  "f_open": "Opið núna",
+  "reported": "tilkynnt {t}",
+  "noreport": "Engin nýleg tilkynning.",
+  "go": "🧭 Vísa mér þangað",
+  "fix": "Laga það í OpenStreetMap",
+  "foot": "Heimild: OpenStreetMap · gögn frá {d} · neyðarnúmer: 112",
+  "added": "Bætt við af notendum",
+  "pending": "Bíður staðfestingar",
+  "confirm": "✅ Ég staðfesti að þetta er til",
+  "consent": "Tilkynningin er send nafnlaust um opinbera Nostr-miðlara: aðeins staðurinn og ástand hans, aldrei staðsetning þín. Senda?",
+  "place": "Færðu kortið þar til + er á staðnum og ýttu svo aftur.",
+  "name": "Nafn (valfrjálst, birt opinberlega)",
+  "send": "Senda",
+  "cancel": "Hætta við",
+  "addinfo": "Staðsetningin og nafnið verða opinber. Staðurinn birtist á kortinu eftir 3 staðfestingar á að minnsta kosti 2 dögum.",
+  "sent": "Sent. Takk fyrir!",
+  "failed": "Ekki tókst að senda. Reyndu aftur síðar."
+ },
+ "landing": {
+  "how": "Hvernig þetta virkar",
+  "open": "Opna kortið",
+  "near": "Næsta",
+  "places": "staðir á kortinu",
+  "counties": "sýslur með gögn",
+  "updated": "gögn uppfærð",
+  "install": "Setja má þetta upp sem app á Android og iPhone, beint úr vafranum.",
+  "s": [
+   [
+    "Opna kortið",
+    "Eða ýttu á „Næsta“. Staðsetning þín er aðeins notuð í símanum."
+   ],
+   [
+    "Sjá nánar",
+    "Það sem OpenStreetMap segir um staðinn og það sem nýlegir gestir hafa tilkynnt."
+   ],
+   [
+    "Farðu þangað",
+    "Einn hnappur opnar leiðsöguappið þitt."
+   ],
+   [
+    "Skildu eftir skilaboð",
+    "Tilkynntu ástandið með einni snertingu, nafnlaust, án aðgangs."
+   ]
+  ],
+  "why": "Hvers vegna",
+  "cards": [
+   [
+    "➕",
+    "Vantar eitthvað?",
+    "Bættu staðnum á kortið. Allir sjá hann eftir 3 staðfestingar á að minnsta kosti 2 dögum."
+   ],
+   [
+    "🔐",
+    "Engin rakning",
+    "Engir aðgangar, engar auglýsingar. Tilkynning inniheldur aðeins staðinn og ástand hans."
+   ],
+   [
+    "📴",
+    "Uppsetjanlegt",
+    "Appið og gögn um svæði sem þú hefur skoðað geymast í símanum. Bakgrunnskortið þarf nettengingu."
+   ]
+  ],
+  "q": "Spurningar",
+  "faq": [
+   [
+    "Hvaðan koma gögnin?",
+    "Úr OpenStreetMap (© OSM contributors, ODbL), sótt sjálfkrafa sýslu fyrir sýslu. Þú getur leiðrétt villur beint í OpenStreetMap."
+   ],
+   [
+    "Hvað fer úr símanum mínum?",
+    "Appið sendir ekki staðsetningu þína. Bakgrunnskortið hleðst frá netþjónum OpenStreetMap, sem sjá svæðið sem þú skoðar. Tilkynning fer nafnlaust um opinbera Nostr-miðlara, aðeins eftir að þú samþykkir."
+   ],
+   [
+    "Hvað kostar þetta?",
+    "Ekkert. Opinn hugbúnaður, Apache-2.0."
+   ]
+  ],
+  "jump": "Fara í",
+  "code": "Frumkóði",
+  "family": "Sama fjölskylda"
+ }
+}

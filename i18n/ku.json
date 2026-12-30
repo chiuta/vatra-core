@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Wêne: Wikimedia Commons · daneyên ji {d}",
+  "c_compare": "🔀 Bi wêneyekî îro re bide ber hev",
+  "c_mine": "Wê demê û niha",
+  "c_info": "Wêneyekî kevn (mînak ji albûma malbatê) û yekî îro yê ji heman cihî hilbijêre. Wêne di telefonê de dimînin.",
+  "c_old": "Wêneyê kevn",
+  "c_new": "Wêneyê îro",
+  "c_slide": "Şemitoka wê demê – niha",
+  "m_none": "Xal ne di komuneke naskirî de ye (an jî dane hîn negihîştine).",
+  "m_noemail": "E-nameyeke naskirî tune. Telefon bike an li malperê binêre.",
+  "m_old": "Agahiyên têkiliyê ji sala 2020an in: berî şandinê navnîşanê kontrol bike.",
+  "m_category": "Cureyê pirsgirêkê",
+  "m_text": "Pirsgirêkê rave bike",
+  "m_name": "Navê te (pêwîst e)",
+  "m_open": "✉️ E-nameyê veke",
+  "m_copy": "📋 Nivîsê kopî bike",
+  "m_need": "Ravekirin û navê xwe binivîse.",
+  "m_after": "Wêneyek pê ve bike, navnîşana xwe lê zêde bike û di bernameya xwe ya e-nameyan de li Bişîne bitikîne.",
+  "m_copied": "Hat kopîkirin.",
+  "m_info": "E-name ji aliyê te ve tê şandin û bi romanî tê nivîsandin; sepan tiştekî li ser ti serverî naşîne û tomar nake. Daxwaznameyên bênav bersivê nagirin.",
+  "near": "📍 Ya herî nêzîk",
+  "add": "Cihekî lê zêde bike",
+  "loading": "Tê barkirin…",
+  "inview": "{n} cih li ber çavan in",
+  "nodata": "Ji bo vê herêmê hîn dane tune.",
+  "nofile": "Dane niha nayên bidestxistin.",
+  "nearnone": "Li nêzîk tiştekî naskirî tune.",
+  "noloc": "Cih tune: nexşeyê bi destan bilivîne.",
+  "walk": "~{n} deqîqe bi peyatî",
+  "opennow": "Niha vekirî ye",
+  "closednow": "Niha girtî ye",
+  "f_open": "Niha vekirî ye",
+  "reported": "{t} hat ragihandin",
+  "noreport": "Ragihandineke nû tune.",
+  "go": "🧭 Min bibe wir",
+  "fix": "Di OpenStreetMap de rast bike",
+  "foot": "Çavkanî: OpenStreetMap · daneyên ji {d} · rewşên awarte: 112",
+  "added": "Ji aliyê bikarhêneran ve hat zêdekirin",
+  "pending": "Li benda piştrastkirinê ye",
+  "confirm": "✅ Ez piştrast dikim ku heye",
+  "consent": "Ragihandin bê nav bi rêya relayên Nostr ên giştî tê şandin: tenê cih û rewşa wî, qet ne cihê te. Bila bê şandin?",
+  "place": "Nexşeyê bilivîne heta ku + li ser cih be, paşê dîsa bitikîne.",
+  "name": "Nav (ne mecbûrî ye, ji her kesî re tê nîşandan)",
+  "send": "Bişîne",
+  "cancel": "Betal bike",
+  "addinfo": "Cihê xalê û nav giştî dibin. Cih piştî 3 piştrastkirinên di kêmî 2 rojan de li ser nexşeyê xuya dibe.",
+  "sent": "Hat şandin. Spas!",
+  "failed": "Nehat şandin. Paşê dîsa biceribîne."
+ },
+ "landing": {
+  "how": "Çawa dixebite",
+  "open": "Nexşeyê veke",
+  "near": "Ya herî nêzîk",
+  "places": "cih li ser nexşeyê",
+  "counties": "parêzgehên bi dane",
+  "updated": "dane hatin nûkirin",
+  "install": "Li Android û iPhone rasterast ji gerokê wek sepanekê tê sazkirin.",
+  "s": [
+   [
+    "Nexşeyê veke",
+    "An li “Ya herî nêzîk” bitikîne. Cihê te tenê di telefonê de tê bikaranîn."
+   ],
+   [
+    "Hûrguliyan bibîne",
+    "Tiştê ku OpenStreetMap li ser cih dibêje û tiştê ku serdanvanên dawî ragihandine."
+   ],
+   [
+    "Here wir",
+    "Bişkokek sepana te ya rêberiyê vedike."
+   ],
+   [
+    "Peyvekê bihêle",
+    "Rewşê bi tikandinekê ragihîne, bê nav û bê hesab."
+   ]
+  ],
+  "why": "Çima",
+  "cards": [
+   [
+    "➕",
+    "Tiştek kêm e?",
+    "Cih li ser nexşeyê zêde bike. Piştî 3 piştrastkirinên di kêmî 2 rojan de her kes wî dibîne."
+   ],
+   [
+    "🔐",
+    "Bê şopandin",
+    "Bê hesab, bê reklam. Ragihandin tenê cih û rewşa wî dihewîne."
+   ],
+   [
+    "📴",
+    "Tê sazkirin",
+    "Sepan û daneyên herêmên ku te serdan kirine di telefonê de dimînin. Nexşeya paşxaneyê înternet dixwaze."
+   ]
+  ],
+  "q": "Pirs",
+  "faq": [
+   [
+    "Dane ji ku tên?",
+    "Ji OpenStreetMap (© beşdarên OSM, ODbL), bi awayekî otomatîk parêzgeh bi parêzgeh tên daxistin. Tu dikarî xeletiyan rasterast di OpenStreetMap de rast bikî."
+   ],
+   [
+    "Çi ji telefona min derdikeve?",
+    "Sepan cihê te naşîne. Nexşeya paşxaneyê ji serverên OpenStreetMap tê barkirin, ew herêma ku tu lê dinêrî dibînin. Ragihandin bê nav bi rêya relayên Nostr ên giştî diçe, tenê piştî ku tu razî bibî."
+   ],
+   [
+    "Bihayê wê çi ye?",
+    "Tiştek. Çavkaniya vekirî, Apache-2.0."
+   ]
+  ],
+  "jump": "Bibaze bo",
+  "code": "Koda çavkaniyê",
+  "family": "Ji heman malbatê"
+ }
+}

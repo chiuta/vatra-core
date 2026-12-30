@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Izithombe: Wikimedia Commons · idatha yangomhla ka-{d}",
+  "c_compare": "🔀 Qhathanisa nesithombe sanamuhla",
+  "c_mine": "Ngaleso sikhathi namanje",
+  "c_info": "Khetha isithombe esidala (isibonelo esivela ku-albhamu yomndeni) nesinye sanamuhla endaweni efanayo. Izithombe zihlala ocingweni.",
+  "c_old": "Isithombe esidala",
+  "c_new": "Isithombe sanamuhla",
+  "c_slide": "Isilayida sangaleso sikhathi – namanje",
+  "m_none": "Iphuzu alikho ku-commune eyaziwayo (noma idatha ayikafiki).",
+  "m_noemail": "Ayikho i-imeyili eyaziwayo. Shaya ucingo noma uhlole iwebhusayithi.",
+  "m_old": "Imininingwane yokuxhumana ingeyango-2020: hlola ikheli ngaphambi kokuthumela.",
+  "m_category": "Uhlobo lwenkinga",
+  "m_text": "Chaza inkinga",
+  "m_name": "Igama lakho (liyadingeka)",
+  "m_open": "✉️ Vula i-imeyili",
+  "m_copy": "📋 Kopisha umbhalo",
+  "m_need": "Gcwalisa incazelo negama lakho.",
+  "m_after": "Namathisela isithombe, ungeze ikheli lakho bese ucindezela u-Thumela kuhlelo lwakho lwe-imeyili.",
+  "m_copied": "Kukopishiwe.",
+  "m_info": "I-imeyili ithunyelwa nguwe, ibhalwe ngesiRomania; i-app ayithumeli futhi ayigcini lutho kunoma iyiphi iseva. Izikhalazo ezingenagama aziphendulwa.",
+  "near": "📍 Eseduze kakhulu",
+  "add": "Engeza indawo",
+  "loading": "Iyalayisha…",
+  "inview": "izindawo ezibonakalayo: {n}",
+  "nodata": "Ayikabikho idatha yale ndawo.",
+  "nofile": "Idatha ayitholakali okwamanje.",
+  "nearnone": "Akukho okwaziwayo eduze.",
+  "noloc": "Indawo yakho ayitholakali: hambisa imephu ngesandla.",
+  "walk": "~imizuzu engu-{n} ngezinyawo",
+  "opennow": "Kuvuliwe manje",
+  "closednow": "Kuvaliwe manje",
+  "f_open": "Kuvuliwe manje",
+  "reported": "kubikwe {t}",
+  "noreport": "Awukho umbiko wakamuva.",
+  "go": "🧭 Ngiyise lapho",
+  "fix": "Kulungise ku-OpenStreetMap",
+  "foot": "Umthombo: OpenStreetMap · idatha yangomhla ka-{d} · izimo eziphuthumayo: 112",
+  "added": "Kungezwe abasebenzisi",
+  "pending": "Kulindwe ukuqinisekiswa",
+  "confirm": "✅ Ngiyaqinisekisa ukuthi ikhona",
+  "consent": "Umbiko uthunyelwa ngaphandle kwegama ngama-relay e-Nostr omphakathi: indawo nesimo sayo kuphela, hhayi neze indawo okuyo. Uthumele?",
+  "place": "Hambisa imephu kuze kube uphawu + luhlala phezu kwendawo, bese uthepha futhi.",
+  "name": "Igama (alidingeki, liboniswa emphakathini)",
+  "send": "Thumela",
+  "cancel": "Khansela",
+  "addinfo": "Indawo negama kuba sesidlangalaleni. Indawo ivela emephini ngemuva kokuqinisekiswa okungu-3 ezinsukwini okungenani ezi-2.",
+  "sent": "Kuthunyelwe. Siyabonga!",
+  "failed": "Akukwazanga ukuthunyelwa. Zama futhi ngemuva kwesikhathi."
+ },
+ "landing": {
+  "how": "Isebenza kanjani",
+  "open": "Vula imephu",
+  "near": "Eseduze kakhulu",
+  "places": "izindawo ezisemephini",
+  "counties": "izifunda ezinedatha",
+  "updated": "idatha ibuyekeziwe",
+  "install": "Ifakeka njenge-app ku-Android naku-iPhone, iqonde nqo isuka kusiphequluli.",
+  "s": [
+   [
+    "Vula imephu",
+    "Noma thepha “Eseduze kakhulu”. Indawo okuyo isetshenziswa ocingweni kuphela."
+   ],
+   [
+    "Bona imininingwane",
+    "Okushiwo yi-OpenStreetMap ngale ndawo nalokho okubikwe yizivakashi zakamuva."
+   ],
+   [
+    "Ya lapho",
+    "Inkinobho eyodwa ivula i-app yakho yezinkomba."
+   ],
+   [
+    "Shiya izwi",
+    "Bika isimo ngokuthepha kanye, ngaphandle kwegama, ngaphandle kwe-akhawunti."
+   ]
+  ],
+  "why": "Kungani",
+  "cards": [
+   [
+    "➕",
+    "Kukhona okushodayo?",
+    "Engeza indawo emephini. Wonke umuntu uyibona ngemuva kokuqinisekiswa okungu-3 ezinsukwini okungenani ezi-2."
+   ],
+   [
+    "🔐",
+    "Akukho ukulandelelwa",
+    "Awekho ama-akhawunti, azikho izikhangiso. Umbiko uphatha indawo nesimo sayo kuphela."
+   ],
+   [
+    "📴",
+    "Iyafakeka",
+    "I-app nedatha yezindawo ozivakashele kuhlala ocingweni. Imephu engemuva idinga i-inthanethi."
+   ]
+  ],
+  "q": "Imibuzo",
+  "faq": [
+   [
+    "Idatha ivelaphi?",
+    "Ivela ku-OpenStreetMap (© abanikeli be-OSM, ODbL), ilandwa ngokuzenzakalela isifunda ngesifunda. Ungalungisa amaphutha ngqo ku-OpenStreetMap."
+   ],
+   [
+    "Yini ephuma ocingweni lwami?",
+    "I-app ayiyithumeli indawo okuyo. Imephu engemuva ilayishwa kumaseva e-OpenStreetMap, wona abona indawo oyibukayo. Umbiko uhamba ngaphandle kwegama ngama-relay e-Nostr omphakathi, kuphela ngemuva kokuvuma kwakho."
+   ],
+   [
+    "Kubiza malini?",
+    "Akubizi lutho. Umthombo ovulekile, Apache-2.0."
+   ]
+  ],
+  "jump": "Gxumela ku-",
+  "code": "Ikhodi yomthombo",
+  "family": "Umndeni owodwa"
+ }
+}
