@@ -8,7 +8,7 @@ const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem(C.id + ':' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(C.id + ':' + k, JSON.stringify(v)); } catch {} }
 };
-let lang = store.get('lang', (navigator.language || 'ro').split('-')[0]);
+let lang = store.get('lang', (navigator.language || 'ro').split('-')[0].replace(/^fil$/, 'tl').replace(/^n[on]$/, 'nb'));
 if (!L10N[lang]) lang = 'en';
 const t = (k, v = {}) => (L10N[lang][k] ?? L10N.en[k] ?? L10N.ro[k] ?? k).replace(/\{(\w+)\}/g, (_, n) => v[n] ?? '');
 const app = k => C.i18n?.[lang]?.[k] ?? (lang === 'ro' ? null : C.i18n?.en?.[k]) ?? C[k];            // text propriu aplicației

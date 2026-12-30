@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Bilder: Wikimedia Commons · data fra {d}",
+  "c_compare": "🔀 Sammenlign med et bilde fra i dag",
+  "c_mine": "Før og nå",
+  "c_info": "Velg et gammelt bilde (for eksempel fra familiealbumet) og ett fra i dag tatt fra samme sted. Bildene blir på telefonen.",
+  "c_old": "Gammelt bilde",
+  "c_new": "Bilde fra i dag",
+  "c_slide": "Glidebryter før – nå",
+  "m_none": "Punktet ligger ikke i en kjent kommune (eller dataene har ikke kommet ennå).",
+  "m_noemail": "Ingen kjent e-postadresse. Ring eller sjekk nettstedet.",
+  "m_old": "Kontaktopplysningene er fra 2020: kontroller adressen før du sender.",
+  "m_category": "Type problem",
+  "m_text": "Beskriv problemet",
+  "m_name": "Navnet ditt (obligatorisk)",
+  "m_open": "✉️ Åpne e-posten",
+  "m_copy": "📋 Kopier teksten",
+  "m_need": "Fyll inn beskrivelsen og navnet ditt.",
+  "m_after": "Legg ved et bilde, skriv inn adressen din og trykk Send i e-postprogrammet.",
+  "m_copied": "Kopiert.",
+  "m_info": "E-posten sendes av deg, skrevet på rumensk; appen sender og lagrer ingenting på noen server. Anonyme henvendelser får ikke svar.",
+  "near": "📍 Nærmeste",
+  "add": "Legg til et sted",
+  "loading": "Laster…",
+  "inview": "{n} steder i utsnittet",
+  "nodata": "Ingen data for dette området ennå.",
+  "nofile": "Data er ikke tilgjengelige akkurat nå.",
+  "nearnone": "Ingenting kjent i nærheten.",
+  "noloc": "Ingen posisjon: flytt kartet for hånd.",
+  "walk": "~{n} min å gå",
+  "opennow": "Åpent nå",
+  "closednow": "Stengt nå",
+  "f_open": "Åpent nå",
+  "reported": "rapportert {t}",
+  "noreport": "Ingen nylig rapport.",
+  "go": "🧭 Vis vei dit",
+  "fix": "Rett det i OpenStreetMap",
+  "foot": "Kilde: OpenStreetMap · data fra {d} · nødnummer: 112",
+  "added": "Lagt til av brukere",
+  "pending": "Venter på bekreftelse",
+  "confirm": "✅ Jeg bekrefter at det finnes",
+  "consent": "Rapporten sendes anonymt gjennom offentlige Nostr-reléer: bare stedet og tilstanden, aldri posisjonen din. Sende?",
+  "place": "Flytt kartet til + ligger på stedet, og trykk igjen.",
+  "name": "Navn (valgfritt, vises offentlig)",
+  "send": "Send",
+  "cancel": "Avbryt",
+  "addinfo": "Posisjonen og navnet blir offentlige. Stedet vises på kartet etter 3 bekreftelser på minst 2 forskjellige dager.",
+  "sent": "Sendt. Takk!",
+  "failed": "Kunne ikke sende. Prøv igjen senere."
+ },
+ "landing": {
+  "how": "Slik virker det",
+  "open": "Åpne kartet",
+  "near": "Nærmeste",
+  "places": "steder på kartet",
+  "counties": "fylker med data",
+  "updated": "data oppdatert",
+  "install": "Installeres som app på Android og iPhone, rett fra nettleseren.",
+  "s": [
+   [
+    "Åpne kartet",
+    "Eller trykk «Nærmeste». Posisjonen din brukes bare på telefonen."
+   ],
+   [
+    "Se detaljene",
+    "Hva OpenStreetMap sier om stedet, og hva nylige besøkende har rapportert."
+   ],
+   [
+    "Dra dit",
+    "Én knapp åpner navigasjonsappen din."
+   ],
+   [
+    "Legg igjen en beskjed",
+    "Rapporter tilstanden med ett trykk, anonymt, uten konto."
+   ]
+  ],
+  "why": "Hvorfor",
+  "cards": [
+   [
+    "➕",
+    "Mangler noe?",
+    "Legg stedet til på kartet. Alle ser det etter 3 bekreftelser på minst 2 forskjellige dager."
+   ],
+   [
+    "🔐",
+    "Ingen sporing",
+    "Ingen kontoer, ingen reklame. En rapport inneholder bare stedet og tilstanden."
+   ],
+   [
+    "📴",
+    "Kan installeres",
+    "Appen og data for områder du har besøkt, blir på telefonen. Bakgrunnskartet trenger internett."
+   ]
+  ],
+  "q": "Spørsmål",
+  "faq": [
+   [
+    "Hvor kommer dataene fra?",
+    "Fra OpenStreetMap (© OSM-bidragsyterne, ODbL), lastet ned automatisk fylke for fylke. Du kan rette feil direkte i OpenStreetMap."
+   ],
+   [
+    "Hva sendes fra telefonen min?",
+    "Appen sender ikke posisjonen din. Bakgrunnskartet lastes fra OpenStreetMaps servere, som ser hvilket område du ser på. En rapport sendes anonymt gjennom offentlige Nostr-reléer, og bare etter at du har samtykket."
+   ],
+   [
+    "Hva koster det?",
+    "Ingenting. Åpen kildekode, Apache-2.0."
+   ]
+  ],
+  "jump": "Hopp til",
+  "code": "Kildekode",
+  "family": "Samme familie"
+ }
+}

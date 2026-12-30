@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Mga larawan: Wikimedia Commons · datos mula {d}",
+  "c_compare": "🔀 Ihambing sa larawan ngayon",
+  "c_mine": "Noon at ngayon",
+  "c_info": "Pumili ng lumang larawan (halimbawa mula sa album ng pamilya) at isa ngayon mula sa parehong puwesto. Mananatili ang mga larawan sa telepono.",
+  "c_old": "Lumang larawan",
+  "c_new": "Larawan ngayon",
+  "c_slide": "Slider na noon – ngayon",
+  "m_none": "Ang punto ay wala sa kilalang komuna (o hindi pa dumating ang datos).",
+  "m_noemail": "Walang kilalang e-mail. Tumawag o tingnan ang website.",
+  "m_old": "Mula pa noong 2020 ang mga contact: suriin ang address bago magpadala.",
+  "m_category": "Uri ng problema",
+  "m_text": "Ilarawan ang problema",
+  "m_name": "Pangalan mo (kailangan)",
+  "m_open": "✉️ Buksan ang e-mail",
+  "m_copy": "📋 Kopyahin ang teksto",
+  "m_need": "Punan ang paglalarawan at ang iyong pangalan.",
+  "m_after": "Maglakip ng larawan, idagdag ang iyong address at pindutin ang Ipadala sa iyong mail program.",
+  "m_copied": "Nakopya na.",
+  "m_info": "Ikaw ang magpapadala ng e-mail, na nakasulat sa Romanian; walang ipinapadala o iniimbak ang app sa anumang server. Hindi sinasagot ang mga petisyong walang pangalan.",
+  "near": "📍 Pinakamalapit",
+  "add": "Magdagdag ng lugar",
+  "loading": "Naglo-load…",
+  "inview": "{n} lugar ang nakikita",
+  "nodata": "Wala pang datos para sa lugar na ito.",
+  "nofile": "Hindi available ang datos ngayon.",
+  "nearnone": "Walang kilalang malapit.",
+  "noloc": "Walang lokasyon: igalaw ang mapa nang mano-mano.",
+  "walk": "~{n} min na lakad",
+  "opennow": "Bukas ngayon",
+  "closednow": "Sarado ngayon",
+  "f_open": "Bukas ngayon",
+  "reported": "iniulat {t}",
+  "noreport": "Walang bagong ulat.",
+  "go": "🧭 Dalhin mo ako roon",
+  "fix": "Ayusin sa OpenStreetMap",
+  "foot": "Pinagmulan: OpenStreetMap · datos mula {d} · mga emergency: 112",
+  "added": "Idinagdag ng mga user",
+  "pending": "Naghihintay ng kumpirmasyon",
+  "confirm": "✅ Kinukumpirma kong mayroon nito",
+  "consent": "Ipinapadala nang hindi nagpapakilala ang ulat sa mga pampublikong Nostr relay: ang lugar lamang at ang kalagayan nito, hindi kailanman ang posisyon mo. Ipadala?",
+  "place": "Igalaw ang mapa hanggang nasa lugar ang +, saka i-tap muli.",
+  "name": "Pangalan (opsyonal, ipapakita sa publiko)",
+  "send": "Ipadala",
+  "cancel": "Kanselahin",
+  "addinfo": "Magiging pampubliko ang posisyon at pangalan. Lalabas ang lugar sa mapa pagkatapos ng 3 kumpirmasyon sa hindi bababa sa 2 araw.",
+  "sent": "Naipadala na. Salamat!",
+  "failed": "Hindi maipadala. Subukan muli mamaya."
+ },
+ "landing": {
+  "how": "Paano ito gumagana",
+  "open": "Buksan ang mapa",
+  "near": "Pinakamalapit",
+  "places": "mga lugar sa mapa",
+  "counties": "mga county na may datos",
+  "updated": "na-update ang datos",
+  "install": "Nai-install bilang app sa Android at iPhone, direkta mula sa browser.",
+  "s": [
+   [
+    "Buksan ang mapa",
+    "O i-tap ang “Pinakamalapit”. Sa telepono lang ginagamit ang iyong posisyon."
+   ],
+   [
+    "Tingnan ang mga detalye",
+    "Ang sinasabi ng OpenStreetMap tungkol sa lugar at ang iniulat ng mga kamakailang bisita."
+   ],
+   [
+    "Pumunta roon",
+    "Isang button lang ang magbubukas ng iyong navigation app."
+   ],
+   [
+    "Mag-iwan ng mensahe",
+    "Iulat ang kalagayan sa isang tap, nang hindi nagpapakilala, walang account."
+   ]
+  ],
+  "why": "Bakit",
+  "cards": [
+   [
+    "➕",
+    "May kulang?",
+    "Idagdag ang lugar sa mapa. Makikita ito ng lahat pagkatapos ng 3 kumpirmasyon sa hindi bababa sa 2 araw."
+   ],
+   [
+    "🔐",
+    "Walang pagsubaybay",
+    "Walang account, walang ads. Ang lugar at kalagayan nito lamang ang laman ng ulat."
+   ],
+   [
+    "📴",
+    "Mai-install",
+    "Nananatili sa telepono ang app at ang datos ng mga lugar na binisita mo. Kailangan ng internet ang background na mapa."
+   ]
+  ],
+  "q": "Mga tanong",
+  "faq": [
+   [
+    "Saan nagmumula ang datos?",
+    "Mula sa OpenStreetMap (© OSM contributors, ODbL), awtomatikong dina-download bawat county. Maaari mong itama ang mga mali direkta sa OpenStreetMap."
+   ],
+   [
+    "Ano ang lumalabas sa telepono ko?",
+    "Hindi ipinapadala ng app ang iyong posisyon. Naglo-load ang background na mapa mula sa mga server ng OpenStreetMap, na nakikita ang lugar na tinitingnan mo. Ang ulat ay ipinapadala nang hindi nagpapakilala sa mga pampublikong Nostr relay, at pagkatapos mo lang pumayag."
+   ],
+   [
+    "Magkano ito?",
+    "Libre. Open source, Apache-2.0."
+   ]
+  ],
+  "jump": "Lumipat sa",
+  "code": "Source code",
+  "family": "Kaparehong pamilya"
+ }
+}

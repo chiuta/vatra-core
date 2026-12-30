@@ -175,7 +175,7 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr
 <div class="win"><div class="bar"><i></i><i></i><i></i><code>${c.id}.fediverse.ro/app</code></div><div class="screen"><button class="poster" id="live" aria-label="${esc(c.name)}"><img src="app/icon.svg" alt="">${F('live')}<span>▶ ${F('start')}</span></button></div></div>
 </header>
 </div></div>
-<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>53</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
+<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>57</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
 ${layers ? `<section class="alt"><div class="wrap"><h2>${k('family')}</h2><div class="apps">${layers.map(([id, n]) => `<a class="rv" href="https://${id}.fediverse.ro/"><img src="${logo(id)}" alt="" width="72" height="72" loading="lazy">${esc(n)}</a>`).join('')}</div></div></section>` : ''}
 <section${layers ? '' : ' class="alt"'}><div class="wrap"><h2>${F('all')}</h2><div class="cards" ${at('cards')}</div></div></section>
 <section id="how"><div class="wrap"><h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol><p style="text-align:center;color:var(--mut)">${k('install')}</p></div></section>
@@ -224,7 +224,7 @@ function reveal() { for (const e of document.querySelectorAll('.rv:not(.in)')) s
 // aceeași cheie ca în aplicație, ca limba aleasă să se păstreze
 let saved = null; try { saved = JSON.parse(localStorage.getItem(ID + ':lang')); } catch {}
 $('lang').onchange = e => { try { localStorage.setItem(ID + ':lang', JSON.stringify(e.target.value)); } catch {} set(e.target.value); };
-set(saved || (navigator.language || 'ro').split('-')[0]);
+set(saved || (navigator.language || 'ro').split('-')[0].replace(/^fil$/, 'tl').replace(/^n[on]$/, 'nb'));
 for (const b of document.querySelectorAll('[data-share]')) b.onclick = () => VatraFedi.share(NAME + ' — ' + P[lang].tagline + '\\n${site}\\n#${tag}${tag === 'VatraRO' ? '' : ' #VatraRO'}', lang);
 VatraFedi.panel($('posts'), ${JSON.stringify(tag)}, lang);
 // harta vie pornește doar la cerere, ca pagina să rămână ușoară
