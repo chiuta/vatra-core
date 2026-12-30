@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto: Wikimedia Commons · dades del {d}",
+  "c_compare": "🔀 Compara amb una foto d'avui",
+  "c_mine": "Abans i ara",
+  "c_info": "Trieu una foto antiga (per exemple, d'un àlbum familiar) i una d'avui feta al mateix lloc. Les fotos es queden al telèfon.",
+  "c_old": "Foto antiga",
+  "c_new": "Foto d'avui",
+  "c_slide": "Control lliscant abans – ara",
+  "m_none": "El punt no és en cap comuna coneguda (o les dades encara no han arribat).",
+  "m_noemail": "No es coneix cap adreça electrònica. Truqueu o consulteu el web.",
+  "m_old": "Contacte del 2020: comproveu l'adreça abans d'enviar.",
+  "m_category": "Tipus de problema",
+  "m_text": "Descriviu el problema",
+  "m_name": "El vostre nom (obligatori)",
+  "m_open": "✉️ Obre el correu",
+  "m_copy": "📋 Copia el text",
+  "m_need": "Ompliu la descripció i el vostre nom.",
+  "m_after": "Adjunteu una foto, afegiu la vostra adreça i premeu Envia al programa de correu.",
+  "m_copied": "Copiat.",
+  "m_info": "El correu l'envieu vosaltres, escrit en romanès; l'aplicació no envia ni desa res en cap servidor. Les peticions anònimes no es responen.",
+  "near": "📍 El més proper",
+  "add": "Afegeix un lloc",
+  "loading": "S'està carregant…",
+  "inview": "{n} llocs a la vista",
+  "nodata": "Aquesta zona encara no té dades.",
+  "nofile": "Les dades no estan disponibles ara mateix.",
+  "nearnone": "No es coneix res a prop.",
+  "noloc": "Sense ubicació: moveu el mapa a mà.",
+  "walk": "uns {n} min a peu",
+  "opennow": "Obert ara",
+  "closednow": "Tancat ara",
+  "f_open": "Obert ara",
+  "reported": "informat {t}",
+  "noreport": "No hi ha cap avís recent.",
+  "go": "🧭 Porta-m'hi",
+  "fix": "Corregeix a OpenStreetMap",
+  "foot": "Font: OpenStreetMap · dades del {d} · urgències: 112",
+  "added": "Afegit per usuaris",
+  "pending": "Pendent de confirmacions",
+  "confirm": "✅ Confirmo que existeix",
+  "consent": "L'avís s'envia anònimament a través de relés Nostr públics: només el lloc i l'estat, mai la vostra ubicació. Voleu enviar-lo?",
+  "place": "Moveu el mapa fins que el signe + quedi sobre el lloc i torneu a tocar.",
+  "name": "Nom (opcional, visible públicament)",
+  "send": "Envia",
+  "cancel": "Cancel·la",
+  "addinfo": "La ubicació i el nom es faran públics. El lloc apareix al mapa després de 3 confirmacions en almenys 2 dies.",
+  "sent": "Enviat. Gràcies!",
+  "failed": "No s'ha pogut enviar. Torneu-ho a provar més tard."
+ },
+ "landing": {
+  "how": "Com funciona",
+  "open": "Obre el mapa",
+  "near": "El més proper",
+  "places": "llocs al mapa",
+  "counties": "districtes amb dades",
+  "updated": "dades actualitzades",
+  "install": "S'instal·la com una aplicació a Android i iPhone, directament des del navegador.",
+  "s": [
+   [
+    "Obre el mapa",
+    "O toqueu «El més proper». La vostra ubicació només s'usa al telèfon."
+   ],
+   [
+    "Vegeu els detalls",
+    "El que OpenStreetMap diu del lloc i el que han informat els visitants recents."
+   ],
+   [
+    "Aneu-hi",
+    "Un botó obre la vostra aplicació de navegació."
+   ],
+   [
+    "Deixeu un missatge",
+    "Informeu de l'estat amb un toc, anònimament, sense compte."
+   ]
+  ],
+  "why": "Per què",
+  "cards": [
+   [
+    "➕",
+    "Hi falta res?",
+    "Afegiu el lloc al mapa. Tothom el veu després de 3 confirmacions en almenys 2 dies."
+   ],
+   [
+    "🔐",
+    "Sense rastreig",
+    "Sense compte, sense anuncis. L'avís només conté el lloc i el seu estat."
+   ],
+   [
+    "📴",
+    "Instal·lable",
+    "L'aplicació i les dades de les zones vistes es queden al telèfon. El mapa de fons necessita internet."
+   ]
+  ],
+  "q": "Preguntes",
+  "faq": [
+   [
+    "D'on surten les dades?",
+    "D'OpenStreetMap (© col·laboradors d'OSM, ODbL), baixades automàticament per districtes. Podeu corregir els errors directament a OpenStreetMap."
+   ],
+   [
+    "Què surt del meu telèfon?",
+    "L'aplicació no envia la vostra ubicació. El mapa de fons ve dels servidors d'OpenStreetMap, que veuen la zona que mireu. Els avisos s'envien anònimament per relés Nostr públics, només si hi consentiu."
+   ],
+   [
+    "Quant costa?",
+    "Res. Codi obert, Apache-2.0."
+   ]
+  ],
+  "jump": "Vés a",
+  "code": "Codi font",
+  "family": "La mateixa família"
+ }
+}
