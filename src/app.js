@@ -198,7 +198,7 @@ $('near').onclick = () => navigator.geolocation?.getCurrentPosition(async pos =>
 
 function texts() {
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'yi' || lang === 'ar' ? 'rtl' : 'ltr';
+  document.documentElement.dir = ['yi', 'ar', 'fa', 'ur'].includes(lang) ? 'rtl' : 'ltr';
   document.title = C.name + ' — ' + app('tagline');
   $('brand').textContent = C.icon + ' ' + C.name; $('brand').href = '../';
   $('near').textContent = t('near'); const addLabel = C.mail ? app('mail').title : C.compare ? t('c_mine') : t('add');

@@ -175,7 +175,7 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr
 <div class="win"><div class="bar"><i></i><i></i><i></i><code>${c.id}.fediverse.ro/app</code></div><div class="screen"><button class="poster" id="live" aria-label="${esc(c.name)}"><img src="app/icon.svg" alt="">${F('live')}<span>▶ ${F('start')}</span></button></div></div>
 </header>
 </div></div>
-<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>43</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
+<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>45</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
 ${layers ? `<section class="alt"><div class="wrap"><h2>${k('family')}</h2><div class="apps">${layers.map(([id, n]) => `<a class="rv" href="https://${id}.fediverse.ro/"><img src="${logo(id)}" alt="" width="72" height="72" loading="lazy">${esc(n)}</a>`).join('')}</div></div></section>` : ''}
 <section${layers ? '' : ' class="alt"'}><div class="wrap"><h2>${F('all')}</h2><div class="cards" ${at('cards')}</div></div></section>
 <section id="how"><div class="wrap"><h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol><p style="text-align:center;color:var(--mut)">${k('install')}</p></div></section>
@@ -210,7 +210,7 @@ function set(l) {
   lang = P[l] ? l : 'en';
   const p = P[lang], h = render(p, esc);
   document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'yi' || lang === 'ar' ? 'rtl' : 'ltr';
+  document.documentElement.dir = ['yi', 'ar', 'fa', 'ur'].includes(lang) ? 'rtl' : 'ltr';
   document.title = NAME + ' — ' + p.tagline;
   for (const e of document.querySelectorAll('[data-t]')) e.textContent = p[e.dataset.t];
   for (const e of document.querySelectorAll('[data-f]')) e.textContent = p.f[e.dataset.f];
