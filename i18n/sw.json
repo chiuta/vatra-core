@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Picha: Wikimedia Commons · data ya {d}",
+  "c_compare": "🔀 Linganisha na picha ya leo",
+  "c_mine": "Zamani na sasa",
+  "c_info": "Chagua picha ya zamani (tuseme kutoka albamu ya familia) na ya leo kutoka mahali hapohapo. Picha zinabaki kwenye simu.",
+  "c_old": "Picha ya zamani",
+  "c_new": "Picha ya leo",
+  "c_slide": "Kitelezi cha zamani – sasa",
+  "m_none": "Eneo hili halimo katika kata inayojulikana (au data bado haijafika).",
+  "m_noemail": "Hakuna barua pepe inayojulikana. Piga simu au angalia tovuti.",
+  "m_old": "Mawasiliano ni ya 2020: hakiki anwani kabla ya kutuma.",
+  "m_category": "Aina ya tatizo",
+  "m_text": "Eleza tatizo",
+  "m_name": "Jina lako (lazima)",
+  "m_open": "✉️ Fungua barua pepe",
+  "m_copy": "📋 Nakili maandishi",
+  "m_need": "Jaza maelezo na jina lako.",
+  "m_after": "Ambatisha picha, ongeza anwani yako na ubonyeze Tuma katika programu yako ya barua.",
+  "m_copied": "Imenakiliwa.",
+  "m_info": "Barua pepe inatumwa na wewe, imeandikwa kwa Kiromania; programu haitumi wala kuhifadhi chochote kwenye seva. Maombi yasiyo na jina hayajibiwi.",
+  "near": "📍 Iliyo karibu",
+  "add": "Ongeza mahali",
+  "loading": "Inapakia…",
+  "inview": "Mahali {n} yanaonekana",
+  "nodata": "Bado hakuna data ya eneo hili.",
+  "nofile": "Data haipatikani kwa sasa.",
+  "nearnone": "Hakuna kinachojulikana karibu.",
+  "noloc": "Mahali ulipo hapajapatikana: sogeza ramani kwa mkono.",
+  "walk": "Takriban dakika {n} kwa miguu",
+  "opennow": "Imefunguliwa sasa",
+  "closednow": "Imefungwa sasa",
+  "f_open": "Imefunguliwa sasa",
+  "reported": "iliripotiwa {t}",
+  "noreport": "Hakuna ripoti ya karibuni.",
+  "go": "🧭 Nipeleke huko",
+  "fix": "Irekebishe katika OpenStreetMap",
+  "foot": "Chanzo: OpenStreetMap · data ya {d} · dharura: 112",
+  "added": "Imeongezwa na watumiaji",
+  "pending": "Inasubiri uthibitisho",
+  "confirm": "✅ Nathibitisha ipo",
+  "consent": "Ripoti inatumwa bila jina kupitia vituo vya umma vya Nostr: mahali na hali yake tu, kamwe si ulipo. Itumwe?",
+  "place": "Sogeza ramani hadi + iwe juu ya mahali, kisha gusa tena.",
+  "name": "Jina (si lazima, litaonekana na wote)",
+  "send": "Tuma",
+  "cancel": "Ghairi",
+  "addinfo": "Mahali na jina vinakuwa vya umma. Mahali panaonekana kwenye ramani baada ya uthibitisho 3 katika angalau siku 2.",
+  "sent": "Imetumwa. Asante!",
+  "failed": "Haikuweza kutumwa. Jaribu tena baadaye."
+ },
+ "landing": {
+  "how": "Inavyofanya kazi",
+  "open": "Fungua ramani",
+  "near": "Iliyo karibu",
+  "places": "mahali kwenye ramani",
+  "counties": "kaunti zenye data",
+  "updated": "data ilisasishwa",
+  "install": "Inasakinishwa kama programu kwenye Android na iPhone, moja kwa moja kutoka kivinjari.",
+  "s": [
+   [
+    "Fungua ramani",
+    "Au gusa “Iliyo karibu”. Mahali ulipo panatumika kwenye simu tu."
+   ],
+   [
+    "Tazama maelezo",
+    "OpenStreetMap inasema nini kuhusu mahali na wageni wa karibuni waliripoti nini."
+   ],
+   [
+    "Nenda huko",
+    "Kitufe kimoja kinafungua programu yako ya uelekezaji."
+   ],
+   [
+    "Acha ujumbe",
+    "Ripoti hali kwa mguso mmoja, bila jina, bila akaunti."
+   ]
+  ],
+  "why": "Kwa nini",
+  "cards": [
+   [
+    "➕",
+    "Kuna kinachokosekana?",
+    "Ongeza mahali kwenye ramani. Kila mtu atapaona baada ya uthibitisho 3 katika angalau siku 2."
+   ],
+   [
+    "🔐",
+    "Hakuna ufuatiliaji",
+    "Hakuna akaunti wala matangazo. Ripoti ina mahali na hali yake tu."
+   ],
+   [
+    "📴",
+    "Inasakinishika",
+    "Programu na data ya maeneo uliyotembelea vinabaki kwenye simu. Ramani ya nyuma inahitaji intaneti."
+   ]
+  ],
+  "q": "Maswali",
+  "faq": [
+   [
+    "Data inatoka wapi?",
+    "Kutoka OpenStreetMap (© wachangiaji wa OSM, ODbL), inapakuliwa kiotomatiki kaunti kwa kaunti. Unaweza kurekebisha makosa moja kwa moja katika OpenStreetMap."
+   ],
+   [
+    "Nini kinatoka kwenye simu yangu?",
+    "Programu haitumi mahali ulipo. Ramani ya nyuma inapakiwa kutoka seva za OpenStreetMap, ambazo zinaona eneo unalotazama. Ripoti inatumwa bila jina kupitia vituo vya Nostr, baada ya ridhaa yako tu."
+   ],
+   [
+    "Inagharimu kiasi gani?",
+    "Hakuna. Chanzo huria, Apache-2.0."
+   ]
+  ],
+  "jump": "Ruka hadi",
+  "code": "Msimbo chanzo",
+  "family": "Familia moja"
+ }
+}
