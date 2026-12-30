@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto: Wikimedia Commons · data per {d}",
+  "c_compare": "🔀 Bandingkan dengan foto hari ini",
+  "c_mine": "Dulu dan sekarang",
+  "c_info": "Pilih foto lama (misalnya dari album keluarga) dan foto hari ini dari titik yang sama. Foto tetap di ponsel.",
+  "c_old": "Foto lama",
+  "c_new": "Foto hari ini",
+  "c_slide": "Penggeser dulu – sekarang",
+  "m_none": "Titik ini tidak berada di desa yang dikenal (atau datanya belum masuk).",
+  "m_noemail": "Email tidak diketahui. Telepon atau periksa situs webnya.",
+  "m_old": "Kontak berasal dari tahun 2020: periksa alamat sebelum mengirim.",
+  "m_category": "Jenis masalah",
+  "m_text": "Jelaskan masalahnya",
+  "m_name": "Nama Anda (wajib)",
+  "m_open": "✉️ Buka email",
+  "m_copy": "📋 Salin teks",
+  "m_need": "Isi deskripsi dan nama Anda.",
+  "m_after": "Lampirkan foto, tambahkan alamat Anda, lalu tekan Kirim di program email.",
+  "m_copied": "Disalin.",
+  "m_info": "Email dikirim oleh Anda, ditulis dalam bahasa Rumania; aplikasi tidak mengirim atau menyimpan apa pun di server. Petisi anonim tidak dijawab.",
+  "near": "📍 Terdekat",
+  "add": "Tambah tempat",
+  "loading": "Memuat…",
+  "inview": "{n} tempat terlihat",
+  "nodata": "Belum ada data untuk area ini.",
+  "nofile": "Data saat ini tidak tersedia.",
+  "nearnone": "Tidak ada yang diketahui di sekitar.",
+  "noloc": "Tanpa lokasi: geser peta secara manual.",
+  "walk": "~{n} menit berjalan kaki",
+  "opennow": "Buka sekarang",
+  "closednow": "Tutup sekarang",
+  "f_open": "Buka sekarang",
+  "reported": "dilaporkan {t}",
+  "noreport": "Tidak ada laporan terbaru.",
+  "go": "🧭 Antar saya ke sana",
+  "fix": "Perbaiki di OpenStreetMap",
+  "foot": "Sumber: OpenStreetMap · data per {d} · darurat: 112",
+  "added": "Ditambahkan pengguna",
+  "pending": "Menunggu konfirmasi",
+  "confirm": "✅ Saya konfirmasi ini ada",
+  "consent": "Laporan dikirim secara anonim lewat relai Nostr publik: hanya tempat dan kondisinya, tidak pernah posisi Anda. Kirim?",
+  "place": "Geser peta sampai tanda + berada di tempatnya, lalu ketuk lagi.",
+  "name": "Nama (opsional, ditampilkan publik)",
+  "send": "Kirim",
+  "cancel": "Batal",
+  "addinfo": "Posisi dan nama menjadi publik. Tempat muncul di peta setelah 3 konfirmasi pada sedikitnya 2 hari.",
+  "sent": "Terkirim. Terima kasih!",
+  "failed": "Gagal mengirim. Coba lagi nanti."
+ },
+ "landing": {
+  "how": "Cara kerjanya",
+  "open": "Buka peta",
+  "near": "Terdekat",
+  "places": "tempat di peta",
+  "counties": "kabupaten dengan data",
+  "updated": "data diperbarui",
+  "install": "Terpasang sebagai aplikasi di Android dan iPhone, langsung dari peramban.",
+  "s": [
+   [
+    "Buka peta",
+    "Atau ketuk “Terdekat”. Posisi Anda hanya dipakai di ponsel."
+   ],
+   [
+    "Lihat detailnya",
+    "Apa kata OpenStreetMap tentang tempat itu dan apa yang dilaporkan pengunjung terakhir."
+   ],
+   [
+    "Pergi ke sana",
+    "Satu tombol membuka aplikasi navigasi Anda."
+   ],
+   [
+    "Tinggalkan pesan",
+    "Laporkan kondisinya dengan satu ketukan, anonim, tanpa akun."
+   ]
+  ],
+  "why": "Mengapa",
+  "cards": [
+   [
+    "➕",
+    "Ada yang kurang?",
+    "Tambahkan tempat di peta. Semua orang melihatnya setelah 3 konfirmasi pada sedikitnya 2 hari."
+   ],
+   [
+    "🔐",
+    "Tanpa pelacakan",
+    "Tanpa akun, tanpa iklan. Laporan hanya berisi tempat dan kondisinya."
+   ],
+   [
+    "📴",
+    "Bisa dipasang",
+    "Aplikasi dan data area yang Anda kunjungi tetap di ponsel. Peta latar memerlukan internet."
+   ]
+  ],
+  "q": "Pertanyaan",
+  "faq": [
+   [
+    "Dari mana datanya?",
+    "Dari OpenStreetMap (© kontributor OSM, ODbL), diunduh otomatis per kabupaten. Anda bisa memperbaiki kesalahan langsung di OpenStreetMap."
+   ],
+   [
+    "Apa yang keluar dari ponsel saya?",
+    "Aplikasi tidak mengirim posisi Anda. Peta latar dimuat dari server OpenStreetMap, yang melihat area yang Anda buka. Laporan dikirim anonim lewat relai Nostr publik, hanya setelah Anda setuju."
+   ],
+   [
+    "Berapa biayanya?",
+    "Gratis. Sumber terbuka, Apache-2.0."
+   ]
+  ],
+  "jump": "Lompat ke",
+  "code": "Kode sumber",
+  "family": "Satu keluarga"
+ }
+}
