@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto: Wikimedia Commons · data pada {d}",
+  "c_compare": "🔀 Bandingkan dengan foto hari ini",
+  "c_mine": "Dulu dan kini",
+  "c_info": "Pilih foto lama (contohnya daripada album keluarga) dan foto hari ini di tempat yang sama. Foto kekal dalam telefon.",
+  "c_old": "Foto lama",
+  "c_new": "Foto hari ini",
+  "c_slide": "Gelangsar dulu – kini",
+  "m_none": "Titik ini bukan dalam komun yang diketahui (atau data belum tiba).",
+  "m_noemail": "Tiada e-mel diketahui. Telefon atau lihat laman web.",
+  "m_old": "Butiran hubungan dari 2020: semak alamat sebelum menghantar.",
+  "m_category": "Jenis masalah",
+  "m_text": "Huraikan masalah",
+  "m_name": "Nama anda (wajib)",
+  "m_open": "✉️ Buka e-mel",
+  "m_copy": "📋 Salin teks",
+  "m_need": "Isi huraian dan nama anda.",
+  "m_after": "Lampirkan foto, tambah alamat anda dan tekan Hantar dalam program e-mel anda.",
+  "m_copied": "Disalin.",
+  "m_info": "Anda yang menghantar e-mel itu, ditulis dalam bahasa Romania; aplikasi tidak menghantar atau menyimpan apa-apa di mana-mana pelayan. Petisyen tanpa nama tidak dijawab.",
+  "near": "📍 Terdekat",
+  "add": "Tambah tempat",
+  "loading": "Memuatkan…",
+  "inview": "{n} tempat dalam paparan",
+  "nodata": "Kawasan ini belum ada data.",
+  "nofile": "Data tidak tersedia buat masa ini.",
+  "nearnone": "Tiada apa-apa diketahui berdekatan.",
+  "noloc": "Tiada lokasi: gerakkan peta secara manual.",
+  "walk": "kira-kira {n} minit berjalan kaki",
+  "opennow": "Buka sekarang",
+  "closednow": "Tutup sekarang",
+  "f_open": "Buka sekarang",
+  "reported": "dilaporkan {t}",
+  "noreport": "Tiada laporan terkini.",
+  "go": "🧭 Bawa saya ke sana",
+  "fix": "Betulkan di OpenStreetMap",
+  "foot": "Sumber: OpenStreetMap · data pada {d} · kecemasan: 112",
+  "added": "Ditambah oleh pengguna",
+  "pending": "Menunggu pengesahan",
+  "confirm": "✅ Saya sahkan ia wujud",
+  "consent": "Laporan dihantar tanpa nama melalui geganti Nostr awam: hanya tempat dan keadaan, tidak sekali-kali lokasi anda. Hantar?",
+  "place": "Gerakkan peta sehingga tanda + berada di atas tempat itu, kemudian ketik sekali lagi.",
+  "name": "Nama (pilihan, dipaparkan kepada umum)",
+  "send": "Hantar",
+  "cancel": "Batal",
+  "addinfo": "Lokasi dan nama akan menjadi umum. Tempat itu muncul di peta selepas 3 pengesahan dalam sekurang-kurangnya 2 hari.",
+  "sent": "Dihantar. Terima kasih!",
+  "failed": "Tidak dapat menghantar. Cuba lagi nanti."
+ },
+ "landing": {
+  "how": "Cara ia berfungsi",
+  "open": "Buka peta",
+  "near": "Terdekat",
+  "places": "tempat di peta",
+  "counties": "daerah yang ada data",
+  "updated": "data dikemas kini",
+  "install": "Dipasang sebagai aplikasi pada Android dan iPhone, terus dari pelayar.",
+  "s": [
+   [
+    "Buka peta",
+    "Atau ketik “Terdekat”. Lokasi anda digunakan dalam telefon sahaja."
+   ],
+   [
+    "Lihat butiran",
+    "Apa yang OpenStreetMap katakan tentang tempat itu dan apa yang dilaporkan pelawat terkini."
+   ],
+   [
+    "Pergi ke sana",
+    "Satu butang membuka aplikasi navigasi anda."
+   ],
+   [
+    "Tinggalkan mesej",
+    "Laporkan keadaan dengan satu ketikan, tanpa nama, tanpa akaun."
+   ]
+  ],
+  "why": "Mengapa",
+  "cards": [
+   [
+    "➕",
+    "Ada yang tertinggal?",
+    "Tambah tempat itu ke peta. Semua orang melihatnya selepas 3 pengesahan dalam sekurang-kurangnya 2 hari."
+   ],
+   [
+    "🔐",
+    "Tiada penjejakan",
+    "Tiada akaun, tiada iklan. Laporan hanya mengandungi tempat dan keadaannya."
+   ],
+   [
+    "📴",
+    "Boleh dipasang",
+    "Aplikasi dan data kawasan yang anda lihat kekal dalam telefon. Peta latar memerlukan internet."
+   ]
+  ],
+  "q": "Soalan",
+  "faq": [
+   [
+    "Dari mana datangnya data?",
+    "Daripada OpenStreetMap (© penyumbang OSM, ODbL), dimuat turun automatik mengikut daerah. Anda boleh membetulkan ralat terus di OpenStreetMap."
+   ],
+   [
+    "Apa yang keluar dari telefon saya?",
+    "Aplikasi tidak menghantar lokasi anda. Peta latar datang dari pelayan OpenStreetMap, jadi mereka nampak kawasan yang anda lihat. Laporan dihantar tanpa nama melalui geganti Nostr awam, hanya jika anda bersetuju."
+   ],
+   [
+    "Berapa harganya?",
+    "Percuma. Sumber terbuka, Apache-2.0."
+   ]
+  ],
+  "jump": "Terus ke",
+  "code": "Kod sumber",
+  "family": "Keluarga yang sama"
+ }
+}

@@ -175,7 +175,7 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr
 <div class="win"><div class="bar"><i></i><i></i><i></i><code>${c.id}.fediverse.ro/app</code></div><div class="screen"><button class="poster" id="live" aria-label="${esc(c.name)}"><img src="app/icon.svg" alt="">${F('live')}<span>▶ ${F('start')}</span></button></div></div>
 </header>
 </div></div>
-<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>49</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
+<div class="trust"><div class="wrap">${layers ? `<div><b>${layers.length}</b>🗺️</div><div><b>51</b>🌍</div><div><b>0 €</b>Apache-2.0</div>` : `<div><b id="n">…</b>${k('places')}</div><div><b id="j">…</b>${k('counties')}</div><div><b id="d">…</b>${k('updated')}</div>`}</div></div>
 ${layers ? `<section class="alt"><div class="wrap"><h2>${k('family')}</h2><div class="apps">${layers.map(([id, n]) => `<a class="rv" href="https://${id}.fediverse.ro/"><img src="${logo(id)}" alt="" width="72" height="72" loading="lazy">${esc(n)}</a>`).join('')}</div></div></section>` : ''}
 <section${layers ? '' : ' class="alt"'}><div class="wrap"><h2>${F('all')}</h2><div class="cards" ${at('cards')}</div></div></section>
 <section id="how"><div class="wrap"><h2>${k('how')}</h2><ol class="steps" ${at('steps')}</ol><p style="text-align:center;color:var(--mut)">${k('install')}</p></div></section>
