@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Nuotraukos: Wikimedia Commons · duomenys {d}",
+  "c_compare": "🔀 Palyginti su šiandienos nuotrauka",
+  "c_mine": "Tada ir dabar",
+  "c_info": "Pasirinkite seną nuotrauką (pvz., iš šeimos albumo) ir šiandienos nuotrauką iš tos pačios vietos. Nuotraukos lieka telefone.",
+  "c_old": "Sena nuotrauka",
+  "c_new": "Šiandienos nuotrauka",
+  "c_slide": "Slankiklis tada – dabar",
+  "m_none": "Taškas nėra žinomoje seniūnijoje (arba duomenys dar negauti).",
+  "m_noemail": "El. paštas nežinomas. Paskambinkite arba žiūrėkite svetainėje.",
+  "m_old": "Kontaktai 2020 m.: prieš siųsdami patikrinkite adresą.",
+  "m_category": "Problemos tipas",
+  "m_text": "Aprašykite problemą",
+  "m_name": "Jūsų vardas (būtina)",
+  "m_open": "✉️ Atverti laišką",
+  "m_copy": "📋 Kopijuoti tekstą",
+  "m_need": "Įrašykite aprašymą ir savo vardą.",
+  "m_after": "Pridėkite nuotrauką, savo adresą ir pašto programoje spauskite „Siųsti“.",
+  "m_copied": "Nukopijuota.",
+  "m_info": "Laišką siunčiate jūs patys, rumunų kalba; programėlė nieko nesiunčia ir nesaugo serveriuose. Į anoniminius kreipimusis neatsakoma.",
+  "near": "📍 Arčiausiai",
+  "add": "Pridėti vietą",
+  "loading": "Įkeliama…",
+  "inview": "{n} vietų rodinyje",
+  "nodata": "Šios vietovės duomenų dar nėra.",
+  "nofile": "Duomenys šiuo metu nepasiekiami.",
+  "nearnone": "Netoliese nieko nežinoma.",
+  "noloc": "Vieta nenustatyta: pastumkite žemėlapį patys.",
+  "walk": "~{n} min. pėsčiomis",
+  "opennow": "Dabar atidaryta",
+  "closednow": "Dabar uždaryta",
+  "f_open": "Dabar atidaryta",
+  "reported": "pranešta {t}",
+  "noreport": "Naujų pranešimų nėra.",
+  "go": "🧭 Vesk mane ten",
+  "fix": "Pataisyti OpenStreetMap",
+  "foot": "Šaltinis: OpenStreetMap · duomenys {d} · pagalbos numeris: 112",
+  "added": "Pridėta naudotojų",
+  "pending": "Laukia patvirtinimo",
+  "confirm": "✅ Patvirtinu, kad yra",
+  "consent": "Pranešimas siunčiamas anonimiškai per viešas Nostr retransliacijas: tik vieta ir jos būklė, niekada jūsų buvimo vieta. Siųsti?",
+  "place": "Stumkite žemėlapį, kol + atsidurs ant vietos, ir bakstelėkite dar kartą.",
+  "name": "Pavadinimas (neprivaloma, rodomas viešai)",
+  "send": "Siųsti",
+  "cancel": "Atšaukti",
+  "addinfo": "Vieta ir pavadinimas taps vieši. Vieta atsiras žemėlapyje po 3 patvirtinimų bent 2 skirtingomis dienomis.",
+  "sent": "Išsiųsta. Ačiū!",
+  "failed": "Nepavyko išsiųsti. Bandykite vėliau."
+ },
+ "landing": {
+  "how": "Kaip tai veikia",
+  "open": "Atverti žemėlapį",
+  "near": "Arčiausiai",
+  "places": "vietų žemėlapyje",
+  "counties": "apskritys su duomenimis",
+  "updated": "duomenys atnaujinti",
+  "install": "Įdiegiama kaip programėlė „Android“ ir „iPhone“ tiesiai iš naršyklės.",
+  "s": [
+   [
+    "Atverti žemėlapį",
+    "Arba bakstelėkite „Arčiausiai“. Jūsų buvimo vieta naudojama tik telefone."
+   ],
+   [
+    "Žiūrėti informaciją",
+    "Ką apie vietą sako OpenStreetMap ir ką pranešė neseniai lankęsi žmonės."
+   ],
+   [
+    "Eikite ten",
+    "Vienas mygtukas atveria navigacijos programėlę."
+   ],
+   [
+    "Palikite žinutę",
+    "Praneškite būklę vienu bakstelėjimu, anonimiškai, be paskyros."
+   ]
+  ],
+  "why": "Kodėl",
+  "cards": [
+   [
+    "➕",
+    "Ko nors trūksta?",
+    "Pridėkite vietą žemėlapyje. Visi ją matys po 3 patvirtinimų bent 2 skirtingomis dienomis."
+   ],
+   [
+    "🔐",
+    "Jokio sekimo",
+    "Jokių paskyrų ir reklamų. Pranešime yra tik vieta ir jos būklė."
+   ],
+   [
+    "📴",
+    "Įdiegiama",
+    "Programėlė ir lankytų vietovių duomenys lieka telefone. Foniniam žemėlapiui reikia interneto."
+   ]
+  ],
+  "q": "Klausimai",
+  "faq": [
+   [
+    "Iš kur duomenys?",
+    "Iš OpenStreetMap (© OSM talkininkai, ODbL), automatiškai atsisiunčiami pagal apskritis. Klaidas galite taisyti tiesiai OpenStreetMap."
+   ],
+   [
+    "Kas išeina iš mano telefono?",
+    "Programėlė nesiunčia jūsų buvimo vietos. Foninis žemėlapis įkeliamas iš OpenStreetMap serverių, kurie mato žiūrimą plotą. Pranešimas siunčiamas anonimiškai per viešas Nostr retransliacijas tik jums sutikus."
+   ],
+   [
+    "Kiek kainuoja?",
+    "Nieko. Atvirasis kodas, Apache-2.0."
+   ]
+  ],
+  "jump": "Pereiti į",
+  "code": "Išeitinis kodas",
+  "family": "Ta pati šeima"
+ }
+}

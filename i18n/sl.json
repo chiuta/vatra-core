@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotografije: Wikimedia Commons · podatki z dne {d}",
+  "c_compare": "🔀 Primerjaj z današnjo fotografijo",
+  "c_mine": "Nekoč in danes",
+  "c_info": "Izberite staro fotografijo (npr. iz družinskega albuma) in današnjo z istega mesta. Fotografije ostanejo v telefonu.",
+  "c_old": "Stara fotografija",
+  "c_new": "Današnja fotografija",
+  "c_slide": "Drsnik nekoč – danes",
+  "m_none": "Točka ni v znani občini (ali podatki še niso prispeli).",
+  "m_noemail": "E-pošta ni znana. Pokličite ali preverite spletno stran.",
+  "m_old": "Stiki so iz leta 2020: pred pošiljanjem preverite naslov.",
+  "m_category": "Vrsta težave",
+  "m_text": "Opišite težavo",
+  "m_name": "Vaše ime (obvezno)",
+  "m_open": "✉️ Odpri e-pošto",
+  "m_copy": "📋 Kopiraj besedilo",
+  "m_need": "Izpolnite opis in svoje ime.",
+  "m_after": "Priložite fotografijo, dodajte naslov in v poštnem programu pritisnite Pošlji.",
+  "m_copied": "Kopirano.",
+  "m_info": "E-pošto pošljete sami, v romunščini; aplikacija ne pošilja in ne shranjuje ničesar na strežnik. Na anonimne vloge ni odgovora.",
+  "near": "📍 Najbližje",
+  "add": "Dodaj kraj",
+  "loading": "Nalaganje…",
+  "inview": "{n} krajev v pogledu",
+  "nodata": "Za to območje še ni podatkov.",
+  "nofile": "Podatki trenutno niso na voljo.",
+  "nearnone": "V bližini ni znanih krajev.",
+  "noloc": "Ni lokacije: premaknite zemljevid ročno.",
+  "walk": "~{n} min peš",
+  "opennow": "Zdaj odprto",
+  "closednow": "Zdaj zaprto",
+  "f_open": "Zdaj odprto",
+  "reported": "sporočeno {t}",
+  "noreport": "Ni nedavnih sporočil.",
+  "go": "🧭 Pelji me tja",
+  "fix": "Popravite v OpenStreetMap",
+  "foot": "Vir: OpenStreetMap · podatki z dne {d} · klic v sili: 112",
+  "added": "Dodali uporabniki",
+  "pending": "Čaka na potrditev",
+  "confirm": "✅ Potrjujem, da obstaja",
+  "consent": "Sporočilo se pošlje anonimno prek javnih relejev Nostr: samo kraj in njegovo stanje, nikoli vaš položaj. Pošljem?",
+  "place": "Premikajte zemljevid, da bo + na kraju, in znova tapnite.",
+  "name": "Ime (neobvezno, javno prikazano)",
+  "send": "Pošlji",
+  "cancel": "Prekliči",
+  "addinfo": "Položaj in ime postaneta javna. Kraj se pokaže na zemljevidu po 3 potrditvah v vsaj 2 dneh.",
+  "sent": "Poslano. Hvala!",
+  "failed": "Pošiljanje ni uspelo. Poskusite pozneje."
+ },
+ "landing": {
+  "how": "Kako deluje",
+  "open": "Odpri zemljevid",
+  "near": "Najbližje",
+  "places": "krajev na zemljevidu",
+  "counties": "okrožij s podatki",
+  "updated": "podatki posodobljeni",
+  "install": "Namesti se kot aplikacija na Android in iPhone neposredno iz brskalnika.",
+  "s": [
+   [
+    "Odpri zemljevid",
+    "Ali tapnite „Najbližje“. Vaš položaj se uporablja le v telefonu."
+   ],
+   [
+    "Oglejte si podrobnosti",
+    "Kaj o kraju pravi OpenStreetMap in kaj so sporočili nedavni obiskovalci."
+   ],
+   [
+    "Pojdite tja",
+    "En gumb odpre vašo navigacijo."
+   ],
+   [
+    "Pustite sporočilo",
+    "Sporočite stanje z enim dotikom, anonimno in brez računa."
+   ]
+  ],
+  "why": "Zakaj",
+  "cards": [
+   [
+    "➕",
+    "Kaj manjka?",
+    "Dodajte kraj na zemljevid. Vsi ga vidijo po 3 potrditvah v vsaj 2 dneh."
+   ],
+   [
+    "🔐",
+    "Brez sledenja",
+    "Brez računov in oglasov. Sporočilo vsebuje le kraj in njegovo stanje."
+   ],
+   [
+    "📴",
+    "Namestljivo",
+    "Aplikacija in podatki obiskanih območij ostanejo v telefonu. Za podlago zemljevida je potreben internet."
+   ]
+  ],
+  "q": "Vprašanja",
+  "faq": [
+   [
+    "Od kod so podatki?",
+    "Iz OpenStreetMap (© sodelavci OSM, ODbL), samodejno preneseni po okrožjih. Napake lahko popravite neposredno v OpenStreetMap."
+   ],
+   [
+    "Kaj zapusti moj telefon?",
+    "Aplikacija ne pošilja vašega položaja. Podlaga zemljevida se nalaga s strežnikov OpenStreetMap, ki vidijo prikazano območje. Sporočilo gre anonimno prek javnih relejev Nostr le z vašim soglasjem."
+   ],
+   [
+    "Koliko stane?",
+    "Nič. Odprta koda, Apache-2.0."
+   ]
+  ],
+  "jump": "Skoči na",
+  "code": "Izvorna koda",
+  "family": "Ista družina"
+ }
+}

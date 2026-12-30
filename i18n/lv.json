@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotoattēli: Wikimedia Commons · dati no {d}",
+  "c_compare": "🔀 Salīdzināt ar šodienas foto",
+  "c_mine": "Toreiz un tagad",
+  "c_info": "Izvēlies vecu foto (piemēram, no ģimenes albuma) un šodienas foto no tās pašas vietas. Fotoattēli paliek tālrunī.",
+  "c_old": "Vecs foto",
+  "c_new": "Šodienas foto",
+  "c_slide": "Slīdnis toreiz – tagad",
+  "m_none": "Punkts neatrodas zināmā pagastā (vai dati vēl nav saņemti).",
+  "m_noemail": "E-pasts nav zināms. Zvani vai skaties vietnē.",
+  "m_old": "Kontakti ir no 2020. gada: pirms sūtīšanas pārbaudi adresi.",
+  "m_category": "Problēmas veids",
+  "m_text": "Apraksti problēmu",
+  "m_name": "Tavs vārds (obligāti)",
+  "m_open": "✉️ Atvērt e-pastu",
+  "m_copy": "📋 Kopēt tekstu",
+  "m_need": "Aizpildi aprakstu un savu vārdu.",
+  "m_after": "Pievieno foto, pieraksti adresi un e-pasta programmā spied „Sūtīt”.",
+  "m_copied": "Nokopēts.",
+  "m_info": "E-pastu sūti tu pats, rumāņu valodā; lietotne neko nesūta un neglabā serveros. Uz anonīmiem iesniegumiem neatbild.",
+  "near": "📍 Tuvākais",
+  "add": "Pievienot vietu",
+  "loading": "Ielādē…",
+  "inview": "{n} vietas skatā",
+  "nodata": "Par šo apgabalu datu vēl nav.",
+  "nofile": "Dati pašlaik nav pieejami.",
+  "nearnone": "Tuvumā nekas nav zināms.",
+  "noloc": "Nav atrašanās vietas: pārbīdi karti pats.",
+  "walk": "~{n} min kājām",
+  "opennow": "Atvērts",
+  "closednow": "Slēgts",
+  "f_open": "Atvērts",
+  "reported": "ziņots {t}",
+  "noreport": "Nesenu ziņojumu nav.",
+  "go": "🧭 Ved mani turp",
+  "fix": "Labot OpenStreetMap",
+  "foot": "Avots: OpenStreetMap · dati no {d} · ārkārtas tālrunis: 112",
+  "added": "Pievienojuši lietotāji",
+  "pending": "Gaida apstiprinājumu",
+  "confirm": "✅ Apstiprinu, ka tas pastāv",
+  "consent": "Ziņojums tiek sūtīts anonīmi caur publiskiem Nostr retranslatoriem: tikai vieta un tās stāvoklis, nekad tava atrašanās vieta. Sūtīt?",
+  "place": "Bīdi karti, līdz + ir uz vietas, un pieskaries vēlreiz.",
+  "name": "Nosaukums (neobligāts, redzams publiski)",
+  "send": "Sūtīt",
+  "cancel": "Atcelt",
+  "addinfo": "Atrašanās vieta un nosaukums kļūst publiski. Vieta parādās kartē pēc 3 apstiprinājumiem vismaz 2 dažādās dienās.",
+  "sent": "Nosūtīts. Paldies!",
+  "failed": "Neizdevās nosūtīt. Mēģini vēlāk."
+ },
+ "landing": {
+  "how": "Kā tas darbojas",
+  "open": "Atvērt karti",
+  "near": "Tuvākais",
+  "places": "vietas kartē",
+  "counties": "apriņķi ar datiem",
+  "updated": "dati atjaunināti",
+  "install": "Instalējas kā lietotne Android un iPhone tieši no pārlūka.",
+  "s": [
+   [
+    "Atvērt karti",
+    "Vai pieskaries „Tuvākais”. Tava atrašanās vieta tiek izmantota tikai tālrunī."
+   ],
+   [
+    "Skatīt informāciju",
+    "Ko par vietu saka OpenStreetMap un ko ziņojuši nesenie apmeklētāji."
+   ],
+   [
+    "Dodies turp",
+    "Viena poga atver navigācijas lietotni."
+   ],
+   [
+    "Atstāj ziņu",
+    "Ziņo par stāvokli ar vienu pieskārienu, anonīmi un bez konta."
+   ]
+  ],
+  "why": "Kāpēc",
+  "cards": [
+   [
+    "➕",
+    "Vai kaut kā trūkst?",
+    "Pievieno vietu kartē. Visi to redzēs pēc 3 apstiprinājumiem vismaz 2 dažādās dienās."
+   ],
+   [
+    "🔐",
+    "Bez izsekošanas",
+    "Bez kontiem un reklāmām. Ziņojumā ir tikai vieta un tās stāvoklis."
+   ],
+   [
+    "📴",
+    "Instalējama",
+    "Lietotne un apmeklēto apgabalu dati paliek tālrunī. Fona kartei vajag internetu."
+   ]
+  ],
+  "q": "Jautājumi",
+  "faq": [
+   [
+    "No kurienes ir dati?",
+    "No OpenStreetMap (© OSM veidotāji, ODbL), lejupielādēti automātiski pa apriņķiem. Kļūdas var labot tieši OpenStreetMap."
+   ],
+   [
+    "Kas aiziet no mana tālruņa?",
+    "Lietotne nesūta tavu atrašanās vietu. Fona karte tiek ielādēta no OpenStreetMap serveriem, kas redz aplūkoto apgabalu. Ziņojums aiziet anonīmi caur publiskiem Nostr retranslatoriem tikai ar tavu piekrišanu."
+   ],
+   [
+    "Cik tas maksā?",
+    "Neko. Atvērtais kods, Apache-2.0."
+   ]
+  ],
+  "jump": "Pāriet uz",
+  "code": "Pirmkods",
+  "family": "Tā pati saime"
+ }
+}

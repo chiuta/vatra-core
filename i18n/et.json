@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotod: Wikimedia Commons · andmed seisuga {d}",
+  "c_compare": "🔀 Võrdle tänase fotoga",
+  "c_mine": "Siis ja praegu",
+  "c_info": "Vali vana foto (näiteks perealbumist) ja tänane foto samast kohast. Fotod jäävad telefoni.",
+  "c_old": "Vana foto",
+  "c_new": "Tänane foto",
+  "c_slide": "Liugur siis – praegu",
+  "m_none": "Punkt ei asu tuntud vallas (või pole andmed veel saabunud).",
+  "m_noemail": "E-post pole teada. Helista või vaata veebilehte.",
+  "m_old": "Kontaktid on aastast 2020: kontrolli aadressi enne saatmist.",
+  "m_category": "Probleemi liik",
+  "m_text": "Kirjelda probleemi",
+  "m_name": "Sinu nimi (kohustuslik)",
+  "m_open": "✉️ Ava e-kiri",
+  "m_copy": "📋 Kopeeri tekst",
+  "m_need": "Täida kirjeldus ja oma nimi.",
+  "m_after": "Lisa foto ja oma aadress ning vajuta meiliprogrammis „Saada”.",
+  "m_copied": "Kopeeritud.",
+  "m_info": "E-kirja saadad sina, rumeenia keeles; rakendus ei saada ega salvesta serverisse midagi. Anonüümsetele pöördumistele ei vastata.",
+  "near": "📍 Lähim",
+  "add": "Lisa koht",
+  "loading": "Laadin…",
+  "inview": "{n} kohta vaates",
+  "nodata": "Selle piirkonna kohta andmed veel puuduvad.",
+  "nofile": "Andmed pole praegu saadaval.",
+  "nearnone": "Lähedal pole midagi teada.",
+  "noloc": "Asukoht puudub: liiguta kaarti käsitsi.",
+  "walk": "~{n} min jalgsi",
+  "opennow": "Praegu avatud",
+  "closednow": "Praegu suletud",
+  "f_open": "Praegu avatud",
+  "reported": "teatatud {t}",
+  "noreport": "Värskeid teateid pole.",
+  "go": "🧭 Vii mind sinna",
+  "fix": "Paranda OpenStreetMapis",
+  "foot": "Allikas: OpenStreetMap · andmed seisuga {d} · hädaabi: 112",
+  "added": "Kasutajate lisatud",
+  "pending": "Ootab kinnitust",
+  "confirm": "✅ Kinnitan, et see on olemas",
+  "consent": "Teade saadetakse anonüümselt avalike Nostr-releede kaudu: ainult koht ja selle seisund, mitte kunagi sinu asukoht. Saadan?",
+  "place": "Liiguta kaarti, kuni + on koha peal, ja puuduta uuesti.",
+  "name": "Nimi (valikuline, avalikult nähtav)",
+  "send": "Saada",
+  "cancel": "Loobu",
+  "addinfo": "Asukoht ja nimi muutuvad avalikuks. Koht ilmub kaardile pärast 3 kinnitust vähemalt 2 eri päeval.",
+  "sent": "Saadetud. Aitäh!",
+  "failed": "Saatmine ei õnnestunud. Proovi hiljem uuesti."
+ },
+ "landing": {
+  "how": "Kuidas see töötab",
+  "open": "Ava kaart",
+  "near": "Lähim",
+  "places": "kohta kaardil",
+  "counties": "maakonda andmetega",
+  "updated": "andmed uuendatud",
+  "install": "Paigaldub rakendusena Androidi ja iPhone’i otse brauserist.",
+  "s": [
+   [
+    "Ava kaart",
+    "Või puuduta „Lähim”. Sinu asukohta kasutatakse ainult telefonis."
+   ],
+   [
+    "Vaata üksikasju",
+    "Mida OpenStreetMap selle koha kohta ütleb ja mida hiljutised külastajad on teatanud."
+   ],
+   [
+    "Mine sinna",
+    "Üks nupp avab navigatsioonirakenduse."
+   ],
+   [
+    "Jäta sõnum",
+    "Teata seisundist ühe puudutusega, anonüümselt ja kontota."
+   ]
+  ],
+  "why": "Miks",
+  "cards": [
+   [
+    "➕",
+    "Midagi puudu?",
+    "Lisa koht kaardile. Kõik näevad seda pärast 3 kinnitust vähemalt 2 eri päeval."
+   ],
+   [
+    "🔐",
+    "Jälitamist pole",
+    "Ei kontosid ega reklaame. Teade sisaldab ainult kohta ja selle seisundit."
+   ],
+   [
+    "📴",
+    "Paigaldatav",
+    "Rakendus ja külastatud piirkondade andmed jäävad telefoni. Taustakaart vajab internetti."
+   ]
+  ],
+  "q": "Küsimused",
+  "faq": [
+   [
+    "Kust andmed pärinevad?",
+    "OpenStreetMapist (© OSM-i kaastöötajad, ODbL), laaditakse automaatselt maakonniti. Vigu saab parandada otse OpenStreetMapis."
+   ],
+   [
+    "Mis mu telefonist välja läheb?",
+    "Rakendus ei saada sinu asukohta. Taustakaart laaditakse OpenStreetMapi serveritest, mis näevad vaadatavat ala. Teade saadetakse anonüümselt avalike Nostr-releede kaudu ja ainult sinu nõusolekul."
+   ],
+   [
+    "Mis see maksab?",
+    "Mitte midagi. Avatud lähtekood, Apache-2.0."
+   ]
+  ],
+  "jump": "Hüppa",
+  "code": "Lähtekood",
+  "family": "Sama pere"
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Grianghraif: Wikimedia Commons · sonraí ó {d}",
+  "c_compare": "🔀 Cuir i gcomparáid le grianghraf ón lá inniu",
+  "c_mine": "Anallód agus anois",
+  "c_info": "Roghnaigh seanghrianghraf (ó albam an teaghlaigh, mar shampla) agus ceann ón lá inniu ón áit chéanna. Fanann na grianghraif ar an bhfón.",
+  "c_old": "Seanghrianghraf",
+  "c_new": "Grianghraf an lae inniu",
+  "c_slide": "Sleamhnán anallód – anois",
+  "m_none": "Níl an pointe i gcomharsanacht aitheanta (nó níor tháinig na sonraí fós).",
+  "m_noemail": "Níl ríomhphost ar eolas. Cuir glaoch nó féach ar an suíomh.",
+  "m_old": "Is ó 2020 na sonraí teagmhála: seiceáil an seoladh roimh sheoladh.",
+  "m_category": "Cineál na faidhbe",
+  "m_text": "Déan cur síos ar an bhfadhb",
+  "m_name": "D’ainm (riachtanach)",
+  "m_open": "✉️ Oscail an ríomhphost",
+  "m_copy": "📋 Cóipeáil an téacs",
+  "m_need": "Líon isteach an cur síos agus d’ainm.",
+  "m_after": "Ceangail grianghraf, cuir do sheoladh leis agus brúigh Seol i do chlár ríomhphoist.",
+  "m_copied": "Cóipeáilte.",
+  "m_info": "Is tusa a sheolann an ríomhphost, i Rómáinis; ní sheolann ná ní stórálann an aip aon rud ar fhreastalaí. Ní fhreagraítear achainíocha gan ainm.",
+  "near": "📍 Is gaire",
+  "add": "Cuir áit leis",
+  "loading": "Á lódáil…",
+  "inview": "{n} áit le feiceáil",
+  "nodata": "Níl sonraí don cheantar seo fós.",
+  "nofile": "Níl na sonraí ar fáil faoi láthair.",
+  "nearnone": "Níl aon rud ar eolas in aice láimhe.",
+  "noloc": "Gan suíomh: bog an léarscáil de láimh.",
+  "walk": "~{n} nóim. de shiúl",
+  "opennow": "Ar oscailt anois",
+  "closednow": "Dúnta anois",
+  "f_open": "Ar oscailt anois",
+  "reported": "tuairiscithe {t}",
+  "noreport": "Níl tuairisc le déanaí ann.",
+  "go": "🧭 Tabhair ann mé",
+  "fix": "Ceartaigh é in OpenStreetMap",
+  "foot": "Foinse: OpenStreetMap · sonraí ó {d} · éigeandálaí: 112",
+  "added": "Curtha leis ag úsáideoirí",
+  "pending": "Ag fanacht le deimhniú",
+  "confirm": "✅ Deimhním go bhfuil sé ann",
+  "consent": "Seoltar an tuairisc gan ainm trí athsheachadáin phoiblí Nostr: an áit agus a staid amháin, riamh do shuíomh féin. Seol?",
+  "place": "Bog an léarscáil go dtí go mbeidh + ar an áit, ansin tapáil arís.",
+  "name": "Ainm (roghnach, le feiceáil go poiblí)",
+  "send": "Seol",
+  "cancel": "Cealaigh",
+  "addinfo": "Déantar an suíomh agus an t-ainm poiblí. Taispeántar an áit ar an léarscáil tar éis 3 dheimhniú ar 2 lá ar a laghad.",
+  "sent": "Seolta. Go raibh maith agat!",
+  "failed": "Níorbh fhéidir seoladh. Bain triail eile as ar ball."
+ },
+ "landing": {
+  "how": "Conas a oibríonn sé",
+  "open": "Oscail an léarscáil",
+  "near": "Is gaire",
+  "places": "áit ar an léarscáil",
+  "counties": "contae le sonraí",
+  "updated": "sonraí nuashonraithe",
+  "install": "Suiteáiltear mar aip ar Android agus iPhone, díreach ón mbrabhsálaí.",
+  "s": [
+   [
+    "Oscail an léarscáil",
+    "Nó tapáil “Is gaire”. Úsáidtear do shuíomh ar an bhfón amháin."
+   ],
+   [
+    "Féach na sonraí",
+    "A bhfuil ag OpenStreetMap faoin áit agus a thuairiscigh cuairteoirí le déanaí."
+   ],
+   [
+    "Téigh ann",
+    "Osclaíonn cnaipe amháin d’aip loingseoireachta."
+   ],
+   [
+    "Fág focal",
+    "Tuairiscigh an staid le tapáil amháin, gan ainm, gan chuntas."
+   ]
+  ],
+  "why": "Cén fáth",
+  "cards": [
+   [
+    "➕",
+    "Rud éigin ar iarraidh?",
+    "Cuir an áit ar an léarscáil. Feiceann cách í tar éis 3 dheimhniú ar 2 lá ar a laghad."
+   ],
+   [
+    "🔐",
+    "Gan rianú",
+    "Gan chuntais, gan fhógraí. Níl i dtuairisc ach an áit agus a staid."
+   ],
+   [
+    "📴",
+    "Insuiteáilte",
+    "Fanann an aip agus sonraí na gceantar a thug tú cuairt orthu ar an bhfón. Teastaíonn idirlíon don léarscáil chúlra."
+   ]
+  ],
+  "q": "Ceisteanna",
+  "faq": [
+   [
+    "Cad as a dtagann na sonraí?",
+    "Ó OpenStreetMap (© rannpháirtithe OSM, ODbL), íoslódáilte go huathoibríoch contae ar chontae. Is féidir botúin a cheartú go díreach in OpenStreetMap."
+   ],
+   [
+    "Cad a fhágann m’fhón?",
+    "Ní sheolann an aip do shuíomh. Lódáiltear an léarscáil chúlra ó fhreastalaithe OpenStreetMap, a fheiceann an ceantar a bhfuil tú ag féachaint air. Téann tuairisc gan ainm trí athsheachadáin phoiblí Nostr, le do thoiliú amháin."
+   ],
+   [
+    "Cé mhéad a chosnaíonn sé?",
+    "Faic. Foinse oscailte, Apache-2.0."
+   ]
+  ],
+  "jump": "Léim go",
+  "code": "Cód foinseach",
+  "family": "An teaghlach céanna"
+ }
+}

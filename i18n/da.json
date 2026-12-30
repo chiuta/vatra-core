@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Fotos: Wikimedia Commons · data fra {d}",
+  "c_compare": "🔀 Sammenlign med et foto fra i dag",
+  "c_mine": "Dengang og nu",
+  "c_info": "Vælg et gammelt foto (fx fra familiealbummet) og et fra i dag fra samme sted. Fotoene bliver på telefonen.",
+  "c_old": "Gammelt foto",
+  "c_new": "Foto fra i dag",
+  "c_slide": "Skyder: dengang – nu",
+  "m_none": "Punktet ligger ikke i en kendt kommune (eller dataene er ikke kommet endnu).",
+  "m_noemail": "Ingen kendt e-mail. Ring eller se hjemmesiden.",
+  "m_old": "Kontaktoplysningerne er fra 2020: tjek adressen, før du sender.",
+  "m_category": "Type problem",
+  "m_text": "Beskriv problemet",
+  "m_name": "Dit navn (påkrævet)",
+  "m_open": "✉️ Åbn e-mailen",
+  "m_copy": "📋 Kopiér teksten",
+  "m_need": "Udfyld beskrivelsen og dit navn.",
+  "m_after": "Vedhæft et foto, tilføj din adresse, og tryk Send i dit mailprogram.",
+  "m_copied": "Kopieret.",
+  "m_info": "Du sender selv e-mailen, skrevet på rumænsk; appen sender og gemmer intet på nogen server. Anonyme henvendelser besvares ikke.",
+  "near": "📍 Nærmeste",
+  "add": "Tilføj et sted",
+  "loading": "Indlæser…",
+  "inview": "{n} steder i udsnittet",
+  "nodata": "Ingen data for dette område endnu.",
+  "nofile": "Data er ikke tilgængelige lige nu.",
+  "nearnone": "Intet kendt i nærheden.",
+  "noloc": "Ingen placering: flyt kortet manuelt.",
+  "walk": "ca. {n} min. til fods",
+  "opennow": "Åbent nu",
+  "closednow": "Lukket nu",
+  "f_open": "Åbent nu",
+  "reported": "indberettet {t}",
+  "noreport": "Ingen ny indberetning.",
+  "go": "🧭 Vis vej",
+  "fix": "Ret det i OpenStreetMap",
+  "foot": "Kilde: OpenStreetMap · data fra {d} · nødopkald: 112",
+  "added": "Tilføjet af brugere",
+  "pending": "Afventer bekræftelse",
+  "confirm": "✅ Jeg bekræfter, at det findes",
+  "consent": "Indberetningen sendes anonymt via offentlige Nostr-relæer: kun stedet og dets tilstand, aldrig din position. Send?",
+  "place": "Flyt kortet, indtil + står på stedet, og tryk igen.",
+  "name": "Navn (valgfrit, vises offentligt)",
+  "send": "Send",
+  "cancel": "Annuller",
+  "addinfo": "Positionen og navnet bliver offentlige. Stedet vises på kortet efter 3 bekræftelser på mindst 2 dage.",
+  "sent": "Sendt. Tak!",
+  "failed": "Kunne ikke sende. Prøv igen senere."
+ },
+ "landing": {
+  "how": "Sådan virker det",
+  "open": "Åbn kortet",
+  "near": "Nærmeste",
+  "places": "steder på kortet",
+  "counties": "amter med data",
+  "updated": "data opdateret",
+  "install": "Installeres som app på Android og iPhone direkte fra browseren.",
+  "s": [
+   [
+    "Åbn kortet",
+    "Eller tryk på „Nærmeste”. Din position bruges kun på telefonen."
+   ],
+   [
+    "Se detaljerne",
+    "Hvad OpenStreetMap siger om stedet, og hvad de seneste besøgende har indberettet."
+   ],
+   [
+    "Tag derhen",
+    "Én knap åbner din navigationsapp."
+   ],
+   [
+    "Læg en besked",
+    "Indberet tilstanden med ét tryk, anonymt og uden konto."
+   ]
+  ],
+  "why": "Hvorfor",
+  "cards": [
+   [
+    "➕",
+    "Mangler der noget?",
+    "Tilføj stedet på kortet. Alle ser det efter 3 bekræftelser på mindst 2 dage."
+   ],
+   [
+    "🔐",
+    "Ingen sporing",
+    "Ingen konti, ingen reklamer. En indberetning indeholder kun stedet og dets tilstand."
+   ],
+   [
+    "📴",
+    "Kan installeres",
+    "Appen og data for områder, du har besøgt, bliver på telefonen. Baggrundskortet kræver internet."
+   ]
+  ],
+  "q": "Spørgsmål",
+  "faq": [
+   [
+    "Hvor kommer dataene fra?",
+    "Fra OpenStreetMap (© OSM-bidragyderne, ODbL), hentet automatisk amt for amt. Du kan rette fejl direkte i OpenStreetMap."
+   ],
+   [
+    "Hvad forlader min telefon?",
+    "Appen sender ikke din position. Baggrundskortet hentes fra OpenStreetMaps servere, som ser det område, du kigger på. En indberetning sendes anonymt via offentlige Nostr-relæer, kun efter dit samtykke."
+   ],
+   [
+    "Hvad koster det?",
+    "Ingenting. Åben kildekode, Apache-2.0."
+   ]
+  ],
+  "jump": "Gå til",
+  "code": "Kildekode",
+  "family": "Samme familie"
+ }
+}

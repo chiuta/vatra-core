@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Kuvat: Wikimedia Commons · tiedot {d}",
+  "c_compare": "🔀 Vertaa nykyiseen kuvaan",
+  "c_mine": "Ennen ja nyt",
+  "c_info": "Valitse vanha valokuva (vaikkapa perhealbumista) ja tämänpäiväinen samasta paikasta. Kuvat pysyvät puhelimessa.",
+  "c_old": "Vanha kuva",
+  "c_new": "Tämän päivän kuva",
+  "c_slide": "Liukusäädin ennen – nyt",
+  "m_none": "Piste ei ole tunnetussa kunnassa (tai tiedot eivät ole vielä saapuneet).",
+  "m_noemail": "Sähköpostia ei tunneta. Soita tai katso verkkosivu.",
+  "m_old": "Yhteystiedot ovat vuodelta 2020: tarkista osoite ennen lähettämistä.",
+  "m_category": "Ongelman tyyppi",
+  "m_text": "Kuvaile ongelma",
+  "m_name": "Nimesi (pakollinen)",
+  "m_open": "✉️ Avaa sähköposti",
+  "m_copy": "📋 Kopioi teksti",
+  "m_need": "Täytä kuvaus ja nimesi.",
+  "m_after": "Liitä kuva, lisää osoitteesi ja paina sähköpostiohjelmassa Lähetä.",
+  "m_copied": "Kopioitu.",
+  "m_info": "Lähetät viestin itse, romaniaksi; sovellus ei lähetä eikä tallenna mitään millekään palvelimelle. Nimettömiin kirjelmiin ei vastata.",
+  "near": "📍 Lähin",
+  "add": "Lisää paikka",
+  "loading": "Ladataan…",
+  "inview": "{n} paikkaa näkymässä",
+  "nodata": "Alueelta ei ole vielä tietoja.",
+  "nofile": "Tiedot eivät ole juuri nyt saatavilla.",
+  "nearnone": "Lähellä ei tunneta mitään.",
+  "noloc": "Ei sijaintia: siirrä karttaa itse.",
+  "walk": "~{n} min kävellen",
+  "opennow": "Nyt auki",
+  "closednow": "Nyt kiinni",
+  "f_open": "Nyt auki",
+  "reported": "ilmoitettu {t}",
+  "noreport": "Ei tuoreita ilmoituksia.",
+  "go": "🧭 Vie minut sinne",
+  "fix": "Korjaa OpenStreetMapiin",
+  "foot": "Lähde: OpenStreetMap · tiedot {d} · hätänumero: 112",
+  "added": "Käyttäjien lisäämä",
+  "pending": "Odottaa vahvistusta",
+  "confirm": "✅ Vahvistan, että se on olemassa",
+  "consent": "Ilmoitus lähetetään nimettömästi julkisten Nostr-välityspalvelinten kautta: vain paikka ja sen tila, ei koskaan sijaintiasi. Lähetetäänkö?",
+  "place": "Siirrä karttaa, kunnes + on paikan kohdalla, ja napauta uudelleen.",
+  "name": "Nimi (valinnainen, näkyy julkisesti)",
+  "send": "Lähetä",
+  "cancel": "Peruuta",
+  "addinfo": "Sijainti ja nimi julkaistaan. Paikka näkyy kartalla 3 vahvistuksen jälkeen vähintään 2 eri päivänä.",
+  "sent": "Lähetetty. Kiitos!",
+  "failed": "Lähetys ei onnistunut. Yritä myöhemmin uudelleen."
+ },
+ "landing": {
+  "how": "Näin se toimii",
+  "open": "Avaa kartta",
+  "near": "Lähin",
+  "places": "paikkaa kartalla",
+  "counties": "maakuntaa, joista on tietoja",
+  "updated": "tiedot päivitetty",
+  "install": "Asentuu sovellukseksi Androidiin ja iPhoneen suoraan selaimesta.",
+  "s": [
+   [
+    "Avaa kartta",
+    "Tai napauta ”Lähin”. Sijaintiasi käytetään vain puhelimessa."
+   ],
+   [
+    "Katso tiedot",
+    "Mitä OpenStreetMap kertoo paikasta ja mitä viimeaikaiset kävijät ovat ilmoittaneet."
+   ],
+   [
+    "Mene sinne",
+    "Yksi painike avaa navigointisovelluksen."
+   ],
+   [
+    "Jätä viesti",
+    "Ilmoita tila yhdellä napautuksella, nimettömästi ja ilman tiliä."
+   ]
+  ],
+  "why": "Miksi",
+  "cards": [
+   [
+    "➕",
+    "Puuttuuko jotain?",
+    "Lisää paikka kartalle. Kaikki näkevät sen 3 vahvistuksen jälkeen vähintään 2 eri päivänä."
+   ],
+   [
+    "🔐",
+    "Ei seurantaa",
+    "Ei tilejä, ei mainoksia. Ilmoituksessa on vain paikka ja sen tila."
+   ],
+   [
+    "📴",
+    "Asennettava",
+    "Sovellus ja käymiesi alueiden tiedot pysyvät puhelimessa. Taustakartta vaatii internetin."
+   ]
+  ],
+  "q": "Kysymyksiä",
+  "faq": [
+   [
+    "Mistä tiedot ovat peräisin?",
+    "OpenStreetMapista (© OSM:n tekijät, ODbL), ladataan automaattisesti maakunta kerrallaan. Virheet voi korjata suoraan OpenStreetMapiin."
+   ],
+   [
+    "Mitä puhelimestani lähtee?",
+    "Sovellus ei lähetä sijaintiasi. Taustakartta ladataan OpenStreetMapin palvelimilta, jotka näkevät katsomasi alueen. Ilmoitus lähtee nimettömästi julkisten Nostr-välittimien kautta vain suostumuksellasi."
+   ],
+   [
+    "Mitä se maksaa?",
+    "Ei mitään. Avoin lähdekoodi, Apache-2.0."
+   ]
+  ],
+  "jump": "Siirry",
+  "code": "Lähdekoodi",
+  "family": "Samaa perhettä"
+ }
+}

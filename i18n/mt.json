@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Ritratti: Wikimedia Commons · data minn {d}",
+  "c_compare": "🔀 Qabbel ma’ ritratt tal-lum",
+  "c_mine": "Dak iż-żmien u llum",
+  "c_info": "Agħżel ritratt qadim (ngħidu aħna mill-album tal-familja) u ieħor tal-lum mill-istess post. Ir-ritratti jibqgħu fuq it-telefon.",
+  "c_old": "Ritratt qadim",
+  "c_new": "Ritratt tal-lum",
+  "c_slide": "Slajder dak iż-żmien – llum",
+  "m_none": "Il-punt mhux f’lokalità magħrufa (jew id-data għadha ma waslitx).",
+  "m_noemail": "Email mhux magħrufa. Ċempel jew iċċekkja s-sit.",
+  "m_old": "Il-kuntatti huma tal-2020: iċċekkja l-indirizz qabel tibgħat.",
+  "m_category": "Tip ta’ problema",
+  "m_text": "Iddeskrivi l-problema",
+  "m_name": "Ismek (meħtieġ)",
+  "m_open": "✉️ Iftaħ l-email",
+  "m_copy": "📋 Ikkopja t-test",
+  "m_need": "Imla d-deskrizzjoni u ismek.",
+  "m_after": "Waħħal ritratt, żid l-indirizz tiegħek u agħfas Ibgħat fil-programm tal-email.",
+  "m_copied": "Ikkupjat.",
+  "m_info": "L-email tibgħatha int, miktuba bir-Rumen; l-app ma tibgħat u ma taħżen xejn fuq server. Petizzjonijiet anonimi ma jiġux imwieġba.",
+  "near": "📍 L-eqreb",
+  "add": "Żid post",
+  "loading": "Qed jillowdja…",
+  "inview": "{n} postijiet fil-veduta",
+  "nodata": "Għad m’hemmx data għal din iż-żona.",
+  "nofile": "Id-data mhix disponibbli bħalissa.",
+  "nearnone": "M’hemm xejn magħruf fil-qrib.",
+  "noloc": "Bla lokalità: ċaqlaq il-mappa b’idejk.",
+  "walk": "~{n} min mixi",
+  "opennow": "Miftuħ issa",
+  "closednow": "Magħluq issa",
+  "f_open": "Miftuħ issa",
+  "reported": "irrappurtat {t}",
+  "noreport": "M’hemmx rapport riċenti.",
+  "go": "🧭 Ħudni hemm",
+  "fix": "Ikkoreġih f’OpenStreetMap",
+  "foot": "Sors: OpenStreetMap · data minn {d} · emerġenzi: 112",
+  "added": "Miżjud mill-utenti",
+  "pending": "Qed jistenna konferma",
+  "confirm": "✅ Nikkonferma li jeżisti",
+  "consent": "Ir-rapport jintbagħat b’mod anonimu permezz ta’ relays pubbliċi Nostr: il-post u l-istat tiegħu biss, qatt il-pożizzjoni tiegħek. Nibagħtu?",
+  "place": "Ċaqlaq il-mappa sakemm + ikun fuq il-post, imbagħad erġa’ agħfas.",
+  "name": "Isem (mhux obbligatorju, jidher pubblikament)",
+  "send": "Ibgħat",
+  "cancel": "Ikkanċella",
+  "addinfo": "Il-pożizzjoni u l-isem isiru pubbliċi. Il-post jidher fuq il-mappa wara 3 konfermi f’mill-inqas jumejn.",
+  "sent": "Intbagħat. Grazzi!",
+  "failed": "Ma setax jintbagħat. Erġa’ pprova aktar tard."
+ },
+ "landing": {
+  "how": "Kif jaħdem",
+  "open": "Iftaħ il-mappa",
+  "near": "L-eqreb",
+  "places": "postijiet fuq il-mappa",
+  "counties": "kontej bid-data",
+  "updated": "data aġġornata",
+  "install": "Jiġi installat bħala app fuq Android u iPhone, dritt mill-browser.",
+  "s": [
+   [
+    "Iftaħ il-mappa",
+    "Jew agħfas “L-eqreb”. Il-pożizzjoni tiegħek tintuża fuq it-telefon biss."
+   ],
+   [
+    "Ara d-dettalji",
+    "X’jgħid OpenStreetMap dwar il-post u x’irrappurtaw il-viżitaturi riċenti."
+   ],
+   [
+    "Mur hemm",
+    "Buttuna waħda tiftaħ l-app tan-navigazzjoni."
+   ],
+   [
+    "Ħalli kelma",
+    "Irrapporta l-istat b’tektika waħda, anonimament, bla kont."
+   ]
+  ],
+  "why": "Għaliex",
+  "cards": [
+   [
+    "➕",
+    "Hemm xi ħaġa nieqsa?",
+    "Żid il-post fuq il-mappa. Kulħadd jarah wara 3 konfermi f’mill-inqas jumejn."
+   ],
+   [
+    "🔐",
+    "Bla traċċar",
+    "Bla kontijiet, bla reklami. Rapport fih biss il-post u l-istat tiegħu."
+   ],
+   [
+    "📴",
+    "Jista’ jiġi installat",
+    "L-app u d-data taż-żoni li żort jibqgħu fuq it-telefon. Il-mappa tal-isfond teħtieġ internet."
+   ]
+  ],
+  "q": "Mistoqsijiet",
+  "faq": [
+   [
+    "Minn fejn tiġi d-data?",
+    "Minn OpenStreetMap (© kontributuri OSM, ODbL), imniżżla awtomatikament kontea b’kontea. Tista’ tikkoreġi żbalji direttament f’OpenStreetMap."
+   ],
+   [
+    "X’joħroġ mit-telefon tiegħi?",
+    "L-app ma tibgħatx il-pożizzjoni tiegħek. Il-mappa tal-isfond tiġi minn servers ta’ OpenStreetMap, li jaraw iż-żona li qed tara. Rapport imur anonimament permezz ta’ relays pubbliċi Nostr, biss bil-kunsens tiegħek."
+   ],
+   [
+    "Kemm tiswa?",
+    "Xejn. Sors miftuħ, Apache-2.0."
+   ]
+  ],
+  "jump": "Aqbeż għal",
+  "code": "Kodiċi tas-sors",
+  "family": "L-istess familja"
+ }
+}

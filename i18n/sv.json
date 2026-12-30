@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foton: Wikimedia Commons · data från {d}",
+  "c_compare": "🔀 Jämför med ett foto från i dag",
+  "c_mine": "Då och nu",
+  "c_info": "Välj ett gammalt foto (t.ex. ur familjealbumet) och ett från i dag från samma plats. Fotona stannar i telefonen.",
+  "c_old": "Gammalt foto",
+  "c_new": "Foto från i dag",
+  "c_slide": "Reglage då – nu",
+  "m_none": "Punkten ligger inte i en känd kommun (eller så har data inte kommit än).",
+  "m_noemail": "Ingen känd e-post. Ring eller kolla webbplatsen.",
+  "m_old": "Kontaktuppgifterna är från 2020: kontrollera adressen innan du skickar.",
+  "m_category": "Typ av problem",
+  "m_text": "Beskriv problemet",
+  "m_name": "Ditt namn (obligatoriskt)",
+  "m_open": "✉️ Öppna e-posten",
+  "m_copy": "📋 Kopiera texten",
+  "m_need": "Fyll i beskrivningen och ditt namn.",
+  "m_after": "Bifoga ett foto, lägg till din adress och tryck Skicka i ditt e-postprogram.",
+  "m_copied": "Kopierat.",
+  "m_info": "Du skickar själv e-posten, skriven på rumänska; appen skickar och sparar inget på någon server. Anonyma skrivelser besvaras inte.",
+  "near": "📍 Närmaste",
+  "add": "Lägg till en plats",
+  "loading": "Laddar…",
+  "inview": "{n} platser i vyn",
+  "nodata": "Inga data för området ännu.",
+  "nofile": "Data är inte tillgängliga just nu.",
+  "nearnone": "Inget känt i närheten.",
+  "noloc": "Ingen position: flytta kartan själv.",
+  "walk": "ca {n} min att gå",
+  "opennow": "Öppet nu",
+  "closednow": "Stängt nu",
+  "f_open": "Öppet nu",
+  "reported": "rapporterat {t}",
+  "noreport": "Ingen ny rapport.",
+  "go": "🧭 Visa vägen",
+  "fix": "Rätta det i OpenStreetMap",
+  "foot": "Källa: OpenStreetMap · data från {d} · nödnummer: 112",
+  "added": "Tillagt av användare",
+  "pending": "Väntar på bekräftelse",
+  "confirm": "✅ Jag bekräftar att den finns",
+  "consent": "Rapporten skickas anonymt via offentliga Nostr-reläer: bara platsen och dess skick, aldrig din position. Skicka?",
+  "place": "Flytta kartan tills + står på platsen och tryck igen.",
+  "name": "Namn (valfritt, visas offentligt)",
+  "send": "Skicka",
+  "cancel": "Avbryt",
+  "addinfo": "Positionen och namnet blir offentliga. Platsen visas på kartan efter 3 bekräftelser under minst 2 dagar.",
+  "sent": "Skickat. Tack!",
+  "failed": "Kunde inte skicka. Försök igen senare."
+ },
+ "landing": {
+  "how": "Så funkar det",
+  "open": "Öppna kartan",
+  "near": "Närmaste",
+  "places": "platser på kartan",
+  "counties": "län med data",
+  "updated": "data uppdaterade",
+  "install": "Installeras som app på Android och iPhone direkt från webbläsaren.",
+  "s": [
+   [
+    "Öppna kartan",
+    "Eller tryck på ”Närmaste”. Din position används bara i telefonen."
+   ],
+   [
+    "Se detaljerna",
+    "Vad OpenStreetMap säger om platsen och vad de senaste besökarna har rapporterat."
+   ],
+   [
+    "Ta dig dit",
+    "En knapp öppnar din navigeringsapp."
+   ],
+   [
+    "Lämna ett ord",
+    "Rapportera skicket med ett tryck, anonymt och utan konto."
+   ]
+  ],
+  "why": "Varför",
+  "cards": [
+   [
+    "➕",
+    "Saknas något?",
+    "Lägg till platsen på kartan. Alla ser den efter 3 bekräftelser under minst 2 dagar."
+   ],
+   [
+    "🔐",
+    "Ingen spårning",
+    "Inga konton, ingen reklam. En rapport innehåller bara platsen och dess skick."
+   ],
+   [
+    "📴",
+    "Installerbar",
+    "Appen och data för områden du besökt stannar i telefonen. Bakgrundskartan kräver internet."
+   ]
+  ],
+  "q": "Frågor",
+  "faq": [
+   [
+    "Var kommer data ifrån?",
+    "Från OpenStreetMap (© OSM:s bidragsgivare, ODbL), hämtade automatiskt län för län. Du kan rätta fel direkt i OpenStreetMap."
+   ],
+   [
+    "Vad lämnar min telefon?",
+    "Appen skickar inte din position. Bakgrundskartan hämtas från OpenStreetMaps servrar, som ser området du tittar på. En rapport går anonymt via offentliga Nostr-reläer, bara med ditt godkännande."
+   ],
+   [
+    "Vad kostar det?",
+    "Ingenting. Öppen källkod, Apache-2.0."
+   ]
+  ],
+  "jump": "Hoppa till",
+  "code": "Källkod",
+  "family": "Samma familj"
+ }
+}

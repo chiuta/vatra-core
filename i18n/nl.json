@@ -1,0 +1,114 @@
+{
+ "common": {
+  "c_foot": "Foto’s: Wikimedia Commons · gegevens van {d}",
+  "c_compare": "🔀 Vergelijk met een foto van nu",
+  "c_mine": "Toen en nu",
+  "c_info": "Kies een oude foto (bijv. uit het familiealbum) en een van nu vanaf dezelfde plek. De foto’s blijven op je telefoon.",
+  "c_old": "Oude foto",
+  "c_new": "Foto van nu",
+  "c_slide": "Schuifregelaar toen – nu",
+  "m_none": "Het punt ligt niet in een bekende gemeente (of de gegevens zijn nog niet binnen).",
+  "m_noemail": "Geen e-mailadres bekend. Bel of kijk op de website.",
+  "m_old": "De contactgegevens zijn uit 2020: controleer het adres voor je verzendt.",
+  "m_category": "Soort probleem",
+  "m_text": "Beschrijf het probleem",
+  "m_name": "Je naam (verplicht)",
+  "m_open": "✉️ E-mail openen",
+  "m_copy": "📋 Tekst kopiëren",
+  "m_need": "Vul de beschrijving en je naam in.",
+  "m_after": "Voeg een foto en je adres toe en druk op Verzenden in je mailprogramma.",
+  "m_copied": "Gekopieerd.",
+  "m_info": "Jij verstuurt de e-mail, geschreven in het Roemeens; de app verzendt niets en bewaart niets op een server. Anonieme verzoeken krijgen geen antwoord.",
+  "near": "📍 Dichtstbij",
+  "add": "Plek toevoegen",
+  "loading": "Laden…",
+  "inview": "{n} plekken in beeld",
+  "nodata": "Nog geen gegevens voor dit gebied.",
+  "nofile": "De gegevens zijn nu niet beschikbaar.",
+  "nearnone": "Niets bekend in de buurt.",
+  "noloc": "Geen locatie: verschuif de kaart zelf.",
+  "walk": "~{n} min lopen",
+  "opennow": "Nu open",
+  "closednow": "Nu gesloten",
+  "f_open": "Nu open",
+  "reported": "gemeld {t}",
+  "noreport": "Geen recente melding.",
+  "go": "🧭 Breng me erheen",
+  "fix": "Verbeter het in OpenStreetMap",
+  "foot": "Bron: OpenStreetMap · gegevens van {d} · noodnummer: 112",
+  "added": "Toegevoegd door gebruikers",
+  "pending": "Wacht op bevestiging",
+  "confirm": "✅ Ik bevestig dat het bestaat",
+  "consent": "De melding gaat anoniem via openbare Nostr-relays: alleen de plek en de toestand, nooit jouw positie. Verzenden?",
+  "place": "Verschuif de kaart tot de + op de plek staat en tik opnieuw.",
+  "name": "Naam (optioneel, openbaar zichtbaar)",
+  "send": "Verzenden",
+  "cancel": "Annuleren",
+  "addinfo": "De positie en de naam worden openbaar. De plek verschijnt op de kaart na 3 bevestigingen op minstens 2 dagen.",
+  "sent": "Verzonden. Dank je!",
+  "failed": "Verzenden mislukt. Probeer het later opnieuw."
+ },
+ "landing": {
+  "how": "Zo werkt het",
+  "open": "Kaart openen",
+  "near": "Dichtstbij",
+  "places": "plekken op de kaart",
+  "counties": "provincies met gegevens",
+  "updated": "gegevens bijgewerkt",
+  "install": "Te installeren als app op Android en iPhone, rechtstreeks vanuit de browser.",
+  "s": [
+   [
+    "Kaart openen",
+    "Of tik op „Dichtstbij”. Je positie wordt alleen op de telefoon gebruikt."
+   ],
+   [
+    "Bekijk de details",
+    "Wat OpenStreetMap over de plek zegt en wat recente bezoekers hebben gemeld."
+   ],
+   [
+    "Ga erheen",
+    "Eén knop opent je navigatie-app."
+   ],
+   [
+    "Laat iets achter",
+    "Meld de toestand met één tik, anoniem en zonder account."
+   ]
+  ],
+  "why": "Waarom",
+  "cards": [
+   [
+    "➕",
+    "Ontbreekt er iets?",
+    "Voeg de plek toe op de kaart. Iedereen ziet haar na 3 bevestigingen op minstens 2 dagen."
+   ],
+   [
+    "🔐",
+    "Geen tracking",
+    "Geen accounts, geen reclame. Een melding bevat alleen de plek en de toestand."
+   ],
+   [
+    "📴",
+    "Installeerbaar",
+    "De app en de gegevens van bezochte gebieden blijven op je telefoon. De achtergrondkaart heeft internet nodig."
+   ]
+  ],
+  "q": "Vragen",
+  "faq": [
+   [
+    "Waar komen de gegevens vandaan?",
+    "Uit OpenStreetMap (© OSM-bijdragers, ODbL), automatisch per provincie gedownload. Fouten kun je rechtstreeks in OpenStreetMap verbeteren."
+   ],
+   [
+    "Wat verlaat mijn telefoon?",
+    "De app verstuurt je positie niet. De achtergrondkaart komt van OpenStreetMap-servers, die zien welk gebied je bekijkt. Een melding gaat anoniem via openbare Nostr-relays, alleen na jouw akkoord."
+   ],
+   [
+    "Wat kost het?",
+    "Niets. Open source, Apache-2.0."
+   ]
+  ],
+  "jump": "Ga naar",
+  "code": "Broncode",
+  "family": "Dezelfde familie"
+ }
+}
